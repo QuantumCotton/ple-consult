@@ -1,6 +1,6 @@
 # PLE exam — consultant repository
 
-Private, temporary access for the consultant model Chris works with. Built Dec 28, 2026 by Prometheus. Start with **[OPENING-MESSAGE.md](OPENING-MESSAGE.md)**: three paragraphs on what we are doing, five on where it hurts and what we have done, two on why we believe it will work. Then ask questions.
+Public, temporary, built Dec 28, 2026 by Prometheus so the outside consultant model Chris works with can read it from anywhere (Chris's order, Dec 28). Start with **[OPENING-MESSAGE.md](OPENING-MESSAGE.md)**: three paragraphs on what we are doing, five on where it hurts and what we have done, two on why we believe it will work. Then ask questions.
 
 ## How the loop works
 
