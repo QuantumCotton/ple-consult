@@ -1,0 +1,116 @@
+{
+ "sheet_set": "MERIDIAN DATA CENTER PHASE 1 - DATA HALL 1 (7 sheets, MDC-2026-014)",
+ "units": "millimetres, project north = +Y, origin = SW inside corner, z from FF",
+ "notes_applied": [
+  {
+   "note": "A-101 N3 tile grid 600, origin SW; address = tile of SW corner",
+   "applied": "all equipment addressed/placed on the 600 grid; rows start tile D (x1800)"
+  },
+  {
+   "note": "A-101 N4 pitch class C: cold 1200 clear, hot 1800; wider aisle is hot; contained aisle is cold",
+   "applied": "aisles 1800/1200 alternating; CAC-BC over B-C (centre 12600), CAC-DE over D-E (7200)"
+  },
+  {
+   "note": "A-101 N5 cross aisle per ANSI/BICSI 16m cap; east edge common",
+   "applied": "CA bay x9600..11400 in all six rows (1800 empty), doors each side"
+  },
+  {
+   "note": "A-101 N6 bays accumulate from west end, not constant pitch; heavy=N1 800 distributor; dashed=spare",
+   "applied": "bay sequences per A-601 R2; SP/600/2-600 empty; N1 modelled in 600 bay per divider evidence"
+  },
+  {
+   "note": "A-101 N7 in-row CRAH full bay, tagged CRAH-<row>-<nn>, CHW consumers",
+   "applied": "18 in-row CRAH (3/row) at CU bays"
+  },
+  {
+   "note": "A-101 KN2 west service strip keeps trunks/risers",
+   "applied": "service mains in strip x 823..1564; entries at riser x1050 (E-101) and x6200 (M-101)"
+  },
+  {
+   "note": "A-301 N2/SN2: overhead space between 2600 and (deflector-460)",
+   "applied": "busway 2600..2747, CHW supply 2757..2925.3 (<=3030 ceiling-head standoff); tray in plenum"
+  },
+  {
+   "note": "A-301 SN3: under-floor tray top >=20mm below panel underside (TIA-942-B 8.6.2)",
+   "applied": "telecom tray plenum z -182..-55 (panel underside -35)"
+  },
+  {
+   "note": "A-301 SN4: columns 0..soffit hard obstructions",
+   "applied": "8 columns at grid (8400/16800/25200 x 4200/12600 hot+cold aisles, 25200x8400/16800), 600x600 z0..3600"
+  },
+  {
+   "note": "A-301 SN6: access floor panel 35, top +-0",
+   "applied": "panel -35..0; slab band -900..-700 top -900"
+  },
+  {
+   "note": "A-602 containment: roof 1400 wide, 55.5 thk, underside 2000, doors 60x2555.5",
+   "applied": "roofs x0..27000 both aisles (collars at piercing columns), doors in CA gap"
+  },
+  {
+   "note": "A-602 pathway: CT-1 683x127; BW-1 128x147 support 1500; CHW-1 DN100 OD114.3 ins 25",
+   "applied": "tray 683x127; busway 128x147; pipe coord OD 168.3 (M-101 N4)"
+  },
+  {
+   "note": "E-101 N6: 300 tray-busway on one axis (TIA-942 table)",
+   "applied": "tray plenum z-182 vs busway z2600: 2655mm vertical separation"
+  },
+  {
+   "note": "E-101 N7: 1800 above PDU dedicated, no piping (NFPA 70 110.26(E))",
+   "applied": "CHW headers offset to aisle side; 0 violations; PDU-top clearance 798mm"
+  },
+  {
+   "note": "E-101 N8: 900 working space at PDU front",
+   "applied": "PDUs front flush with row fronts; nothing placed within 900 in front"
+  },
+  {
+   "note": "M-101 N3: header along every row; pipe every CRAH incl perimeter gallery",
+   "applied": "6+6 row headers both pipes; SUP gallery y1050 over all 4 perimeter CRAHs (0mm)"
+  },
+  {
+   "note": "M-101 N4: DN100 OD114.3, ins 25, coord OD 168.3",
+   "applied": "all CHW modelled at 168.3"
+  },
+  {
+   "note": "F-101 N1/N8: 63 ceiling + 16 in-aisle heads; heads under containment roofs",
+   "applied": "63 ceiling (9x7 grid 3000/1500, deflector 3490) + 16 in-aisle (deflector 1890)"
+  },
+  {
+   "note": "F-101 N3: head hit by structure relocated to nearest clear tile",
+   "applied": "4 ceiling heads relocated off column solids; in-aisle head at x19275 (relocated)"
+  },
+  {
+   "note": "F-101 N5: 460 clear below every deflector",
+   "applied": "nothing between 3030..3490 (ceiling heads) nor 1430..1890 (in-aisle heads)"
+  }
+ ],
+ "counts_reconciled": {
+  "cabinets": {
+   "A-601 R2 QTY sum": 128,
+   "model": 128
+  },
+  "in-row CRAH": {
+   "M-101 R11": 18,
+   "model": 18
+  },
+  "perimeter CRAH": {
+   "A-601 R3": 4,
+   "model": 4
+  },
+  "PDUs": {
+   "A-601 R4": 6,
+   "model": 6
+  },
+  "ceiling heads": {
+   "F-101 R8": 63,
+   "model": 63
+  },
+  "in-aisle heads": {
+   "F-101 R8": 16,
+   "model": 16
+  },
+  "columns": {
+   "chains A-101": "3x + 4y lines",
+   "model": 8
+  }
+ }
+}

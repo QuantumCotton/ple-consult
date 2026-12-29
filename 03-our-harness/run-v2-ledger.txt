@@ -1,0 +1,13 @@
+[12-15 21:40:25] fresh workspace
+[12-15 21:40:26] key probe -> HTTP 200
+[12-15 21:40:26] fire #1
+[12-15 22:42:26] runner exited rc=3
+[12-15 22:42:46] fire #2
+[12-15 23:28:16] runner exited rc=3
+[12-15 23:28:36] fire #3
+[12-16 00:03:07] runner exited rc=3
+[12-16 00:03:27] fire #4
+[12-16 00:30:49] runner exited rc=0
+[12-16 00:30:49] DELIVERABLE PRESENT + completion declared — done
+[12-16 00:39:15] resume (standalone gate) — key probe HTTP 200 — model was graded 0.0 ERR_EXEC (imported sheetkit)
+[12-16 00:40:14] resume (standalone gate) — key probe HTTP 200 — model was graded 0.0 ERR_EXEC (imported sheetkit)

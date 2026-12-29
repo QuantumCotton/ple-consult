@@ -1,0 +1,511 @@
+{
+  "report": {
+    "task": "B",
+    "score": 0.0,
+    "exec_status": "ERR_CLASH",
+    "gate_0": {
+      "passed": true,
+      "status": "OK",
+      "reason": "",
+      "errors": [],
+      "n_errors": 0
+    },
+    "gates": {
+      "gate_1_no_hard_clash": false,
+      "gate_2_connectivity": {
+        "passed": false,
+        "unserved_rows": {},
+        "disconnected": {
+          "chw_pipe": "2 separate networks, largest 14 of 28 segments \u2014 a route has to be joined up"
+        },
+        "unreached_consumers": [],
+        "n_rows": 6,
+        "n_chw_consumers": 22,
+        "coverage": {
+          "A": {
+            "cable_tray": 1.0,
+            "busway": 1.0,
+            "chw_pipe": 1.0
+          },
+          "B": {
+            "cable_tray": 1.0,
+            "busway": 1.0,
+            "chw_pipe": 1.0
+          },
+          "C": {
+            "cable_tray": 1.0,
+            "busway": 1.0,
+            "chw_pipe": 1.0
+          },
+          "D": {
+            "cable_tray": 1.0,
+            "busway": 1.0,
+            "chw_pipe": 1.0
+          },
+          "E": {
+            "cable_tray": 1.0,
+            "busway": 1.0,
+            "chw_pipe": 1.0
+          },
+          "F": {
+            "cable_tray": 0.978,
+            "busway": 0.978,
+            "chw_pipe": 0.978
+          }
+        },
+        "reach_mm": 2500.0,
+        "min_coverage": 0.8,
+        "joint_tolerance_mm": 250.0
+      }
+    },
+    "recovery_confusion": {},
+    "semantics": {},
+    "violations_by_rule": {
+      "clear_height": {
+        "rule": "clear_height",
+        "source": "TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4",
+        "threshold": ">= 2600 mm",
+        "gradeable": true,
+        "n_checkable": 103,
+        "n_violations": 16,
+        "violations": [
+          {
+            "id": "1ig9_UN9TDd8kvfR9q5U9$",
+            "name": "HEAD-A01",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "3z7_lHvSr6Y9RaQ8bXyrz9",
+            "name": "HEAD-A02",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "1Bz2FSwdL7RO2F$uNbQo9t",
+            "name": "HEAD-A03",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "3ZU9rN12L9SAPWYrJwfW82",
+            "name": "HEAD-A04",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "2MUsYO_JjB1fxtFR81G7vJ",
+            "name": "HEAD-A05",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "3APEnMA2nC3PNyfHVrzxNM",
+            "name": "HEAD-A06",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "1tXOP5u9r188Kas8oRYC0g",
+            "name": "HEAD-A07",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "028aSTovb05BU1oXhGuVFU",
+            "name": "HEAD-A08",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "3NBiQxYlzEQ8dLh$1knFZG",
+            "name": "HEAD-A09",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "1sL6b3_1LBfBhNgAZirlFX",
+            "name": "HEAD-A10",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "29qpcRMFL8_vm76o8p_OHB",
+            "name": "HEAD-A11",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "0fCcM6bFTFahiVHScnfOYG",
+            "name": "HEAD-A12",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "32FiFilTXASQjoNgZWWJTT",
+            "name": "HEAD-A13",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "2wSXe98xvA7Q8tskFN9x4p",
+            "name": "HEAD-A14",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "1XcHKYDfL4Muz_ZlEFH3Dm",
+            "name": "HEAD-A15",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          },
+          {
+            "id": "2f5fqCPS5EMA3HDbyU9yEg",
+            "name": "HEAD-A16",
+            "detail": "underside at 1830mm above finished floor, needs 2600mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4)"
+          }
+        ]
+      },
+      "sprinkler_clearance": {
+        "rule": "sprinkler_clearance",
+        "source": "TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4 + Annex C",
+        "threshold": ">= 460 mm",
+        "gradeable": true,
+        "n_checkable": 79,
+        "n_violations": 0,
+        "violations": []
+      },
+      "sprinkler_obstruction_offset": {
+        "rule": "sprinkler_obstruction_offset",
+        "source": "NFPA 13 (2019, 2022) 10.2.7.2.1.3",
+        "threshold": "3x the obstruction, capped at 610 mm, within 450 mm below the deflector",
+        "gradeable": true,
+        "n_checkable": 79,
+        "n_violations": 0,
+        "violations": []
+      },
+      "wide_obstruction_needs_sprinkler": {
+        "rule": "wide_obstruction_needs_sprinkler",
+        "source": "NFPA 13 (2019, 2022) 9.5.5.3.1 / 10.2.7.4.2",
+        "threshold": "a head beneath any obstruction wider than 1200 mm",
+        "gradeable": true,
+        "n_checkable": 0,
+        "n_violations": 0,
+        "violations": []
+      },
+      "tray_stack_headroom": {
+        "rule": "tray_stack_headroom",
+        "source": "ANSI/TIA-569-B, cited in ANSI/TIA-942 7.3.2",
+        "threshold": ">= 300 mm between stacked runs",
+        "gradeable": true,
+        "n_checkable": 54,
+        "n_violations": 2,
+        "violations": [
+          {
+            "id": "0oTfzn$fjAYOjOWgapUtjP",
+            "name": "BUS-MAIN",
+            "detail": "10mm of access below CHW-SUP-MAIN (0mK3jx7Lr5yRbdi5ITxBCY), needs 300mm (ANSI/TIA-569-B, cited in ANSI/TIA-942 7.3.2)"
+          },
+          {
+            "id": "0eDlDqVe9D99tGObGfKSAX",
+            "name": "CHW-RET-MAIN",
+            "detail": "100mm of access below TRAY-STUB-A (2QxZ_zScj6Fx15UMF3H5zm), needs 300mm (ANSI/TIA-569-B, cited in ANSI/TIA-942 7.3.2)"
+          }
+        ]
+      },
+      "tray_below_tile": {
+        "rule": "tray_below_tile",
+        "source": "TIA-942-B-2017 8.6.2",
+        "threshold": ">= 20 mm",
+        "gradeable": true,
+        "n_checkable": 0,
+        "n_violations": 0,
+        "violations": []
+      },
+      "pdu_dedicated_space": {
+        "rule": "pdu_dedicated_space",
+        "source": "NFPA 70 (NEC) 110.26(E)(1)(a)",
+        "threshold": "no foreign piping within 1800 mm above a PDU",
+        "gradeable": true,
+        "n_checkable": 6,
+        "n_violations": 0,
+        "violations": []
+      },
+      "power_telecom_separation": {
+        "rule": "power_telecom_separation",
+        "source": "ANSI/TIA-942 7.3.1 Table 2",
+        "threshold": ">= 300 mm on at least one axis",
+        "gradeable": true,
+        "n_checkable": 13,
+        "n_violations": 0,
+        "violations": []
+      }
+    },
+    "advisory": {},
+    "violation_rate": 0.05389221556886228,
+    "checkable_pairs": 334,
+    "clash_count": 7,
+    "clashes": [
+      {
+        "a": "0mK3jx7Lr5yRbdi5ITxBCY",
+        "b": "0IJtmovhr8t8EZOf3v26ba",
+        "detail": "CHW-SUP-MAIN x CHW-SUP-STUB-D (bvh:1)"
+      },
+      {
+        "a": "0mK3jx7Lr5yRbdi5ITxBCY",
+        "b": "0q9UU7zBDAsOI2Fit92OqM",
+        "detail": "CHW-SUP-MAIN x CHW-SUP-STUB-B (bvh:1)"
+      },
+      {
+        "a": "0mK3jx7Lr5yRbdi5ITxBCY",
+        "b": "2IOfq6tbHEMP4czT5hqU_z",
+        "detail": "CHW-SUP-MAIN x CHW-SUP-STUB-C (bvh:1)"
+      },
+      {
+        "a": "0mK3jx7Lr5yRbdi5ITxBCY",
+        "b": "2MiVENGGLBlwtwk2m6gUez",
+        "detail": "CHW-SUP-MAIN x CHW-SUP-STUB-E (bvh:1)"
+      },
+      {
+        "a": "0mK3jx7Lr5yRbdi5ITxBCY",
+        "b": "37beF4b7T0zAOg7Eb290Mc",
+        "detail": "CHW-SUP-MAIN x CHW-SUP-STUB-F (bvh:1)"
+      },
+      {
+        "a": "0mK3jx7Lr5yRbdi5ITxBCY",
+        "b": "3ABQ3GTZ90iQMmnNAFFazU",
+        "detail": "CHW-SUP-MAIN x CHW-SUP-STUB-A (bvh:1)"
+      },
+      {
+        "a": "0mK3jx7Lr5yRbdi5ITxBCY",
+        "b": "3VuIyM88v2KxMFKo4fQBsK",
+        "detail": "CHW-SUP-MAIN x CHW-SUP-GALHDR (bvh:1)"
+      }
+    ],
+    "routed_length": {
+      "total_mm": 555227.5999999999,
+      "by_service": {
+        "cable_tray": 126948.0,
+        "busway": 126966.0,
+        "chw_pipe": 301313.5999999999
+      },
+      "l_opt_mm": 260601.59999999998
+    },
+    "objective": null,
+    "secondary": {
+      "length_detail": {
+        "service_share_of_l_opt": {
+          "cable_tray": 0.4871,
+          "busway": 0.4872,
+          "chw_pipe": 1.1562
+        },
+        "over_length_pct": 113.056,
+        "total_mm": 555227.5999999999,
+        "l_opt_mm": 260601.59999999998
+      },
+      "coverage_quality": {
+        "per_service": {
+          "cable_tray": {
+            "min": 0.978,
+            "mean": 0.9963
+          },
+          "busway": {
+            "min": 0.978,
+            "mean": 0.9963
+          },
+          "chw_pipe": {
+            "min": 0.978,
+            "mean": 0.9963
+          }
+        },
+        "rows_below_90pct": 0,
+        "n_rows": 6
+      },
+      "network_complexity": {
+        "segments_per_service": {
+          "cable_tray": 13,
+          "busway": 13,
+          "chw_pipe": 28
+        },
+        "components_per_service": {
+          "cable_tray": 1,
+          "busway": 1,
+          "chw_pipe": 2
+        },
+        "total_segments": 54
+      },
+      "clash_density": {
+        "clash_count": 7,
+        "per_100m_route": 1.2607
+      },
+      "violation_detail": {
+        "distinct_violating_rules": 2,
+        "worst_rule": "clear_height",
+        "worst_rule_count": 16,
+        "rule_counts": {
+          "clear_height": 16,
+          "tray_stack_headroom": 2
+        }
+      },
+      "extended": {
+        "achieved_clearances": {
+          "min_sprinkler_clearance_mm": {
+            "cable_tray": 3455.0,
+            "busway": null,
+            "chw_pipe": 474.7
+          },
+          "min_pdu_chw_clearance_mm": null,
+          "min_tray_busway_separation_mm": 2655.0
+        },
+        "underfloor_overhead_split": {
+          "cable_tray": {
+            "under_floor_mm": 126948.0,
+            "overhead_mm": 0.0,
+            "total_mm": 126948.0
+          },
+          "busway": {
+            "under_floor_mm": 0.0,
+            "overhead_mm": 126966.0,
+            "total_mm": 126966.0
+          },
+          "chw_pipe": {
+            "under_floor_mm": 148500.6,
+            "overhead_mm": 152813.0,
+            "total_mm": 301313.6
+          }
+        },
+        "elevation_bands": {
+          "cable_tray": {
+            "in_clear_height_band_mm": 0.0,
+            "above_band_mm": 0.0,
+            "under_floor_mm": 126948.0,
+            "fraction_in_band": 0.0
+          },
+          "busway": {
+            "in_clear_height_band_mm": 0.0,
+            "above_band_mm": 126966.0,
+            "under_floor_mm": 0.0,
+            "fraction_in_band": 0.0
+          },
+          "chw_pipe": {
+            "in_clear_height_band_mm": 0.0,
+            "above_band_mm": 152813.0,
+            "under_floor_mm": 148500.6,
+            "fraction_in_band": 0.0
+          }
+        },
+        "support_and_drops": {
+          "drop_count": 0,
+          "support_count": 0,
+          "drops": [],
+          "supports": []
+        },
+        "reconciliation": {
+          "log_present": true,
+          "log": {
+            "sheet_set": "MERIDIAN DATA CENTER PHASE 1 - DATA HALL 1 (7 sheets, MDC-2026-014)",
+            "units": "millimetres, project north = +Y, origin = SW inside corner, z from FF",
+            "notes_applied": [
+              {
+                "note": "A-101 N3 tile grid 600, origin SW; address = tile of SW corner",
+                "applied": "all equipment addressed/placed on the 600 grid; rows start tile D (x1800)"
+              },
+              {
+                "note": "A-101 N4 pitch class C: cold 1200 clear, hot 1800; wider aisle is hot; contained aisle is cold",
+                "applied": "aisles 1800/1200 alternating; CAC-BC over B-C (centre 12600), CAC-DE over D-E (7200)"
+              },
+              {
+                "note": "A-101 N5 cross aisle per ANSI/BICSI 16m cap; east edge common",
+                "applied": "CA bay x9600..11400 in all six rows (1800 empty), doors each side"
+              },
+              {
+                "note": "A-101 N6 bays accumulate from west end, not constant pitch; heavy=N1 800 distributor; dashed=spare",
+                "applied": "bay sequences per A-601 R2; SP/600/2-600 empty; N1 modelled in 600 bay per divider evidence"
+              },
+              {
+                "note": "A-101 N7 in-row CRAH full bay, tagged CRAH-<row>-<nn>, CHW consumers",
+                "applied": "18 in-row CRAH (3/row) at CU bays"
+              },
+              {
+                "note": "A-101 KN2 west service strip keeps trunks/risers",
+                "applied": "service mains in strip x 823..1564; entries at riser x1050 (E-101) and x6200 (M-101)"
+              },
+              {
+                "note": "A-301 N2/SN2: overhead space between 2600 and (deflector-460)",
+                "applied": "busway 2600..2747, CHW supply 2757..2925.3 (<=3030 ceiling-head standoff); tray in plenum"
+              },
+              {
+                "note": "A-301 SN3: under-floor tray top >=20mm below panel underside (TIA-942-B 8.6.2)",
+                "applied": "telecom tray plenum z -182..-55 (panel underside -35)"
+              },
+              {
+                "note": "A-301 SN4: columns 0..soffit hard obstructions",
+                "applied": "8 columns at grid (8400/16800/25200 x 4200/12600 hot+cold aisles, 25200x8400/16800), 600x600 z0..3600"
+              },
+              {
+                "note": "A-301 SN6: access floor panel 35, top +-0",
+                "applied": "panel -35..0; slab band -900..-700 top -900"
+              },
+              {
+                "note": "A-602 containment: roof 1400 wide, 55.5 thk, underside 2000, doors 60x2555.5",
+                "applied": "roofs x0..27000 both aisles (collars at piercing columns), doors in CA gap"
+              },
+              {
+                "note": "A-602 pathway: CT-1 683x127; BW-1 128x147 support 1500; CHW-1 DN100 OD114.3 ins 25",
+                "applied": "tray 683x127; busway 128x147; pipe coord OD 168.3 (M-101 N4)"
+              },
+              {
+                "note": "E-101 N6: 300 tray-busway on one axis (TIA-942 table)",
+                "applied": "tray plenum z-182 vs busway z2600: 2655mm vertical separation"
+              },
+              {
+                "note": "E-101 N7: 1800 above PDU dedicated, no piping (NFPA 70 110.26(E))",
+                "applied": "CHW headers offset to aisle side; 0 violations; PDU-top clearance 798mm"
+              },
+              {
+                "note": "E-101 N8: 900 working space at PDU front",
+                "applied": "PDUs front flush with row fronts; nothing placed within 900 in front"
+              },
+              {
+                "note": "M-101 N3: header along every row; pipe every CRAH incl perimeter gallery",
+                "applied": "6+6 row headers both pipes; SUP gallery y1050 over all 4 perimeter CRAHs (0mm)"
+              },
+              {
+                "note": "M-101 N4: DN100 OD114.3, ins 25, coord OD 168.3",
+                "applied": "all CHW modelled at 168.3"
+              },
+              {
+                "note": "F-101 N1/N8: 63 ceiling + 16 in-aisle heads; heads under containment roofs",
+                "applied": "63 ceiling (9x7 grid 3000/1500, deflector 3490) + 16 in-aisle (deflector 1890)"
+              },
+              {
+                "note": "F-101 N3: head hit by structure relocated to nearest clear tile",
+                "applied": "4 ceiling heads relocated off column solids; in-aisle head at x19275 (relocated)"
+              },
+              {
+                "note": "F-101 N5: 460 clear below every deflector",
+                "applied": "nothing between 3030..3490 (ceiling heads) nor 1430..1890 (in-aisle heads)"
+              }
+            ],
+            "counts_reconciled": {
+              "cabinets": {
+                "A-601 R2 QTY sum": 128,
+                "model": 128
+              },
+              "in-row CRAH": {
+                "M-101 R11": 18,
+                "model": 18
+              },
+              "perimeter CRAH": {
+                "A-601 R3": 4,
+                "model": 4
+              },
+              "PDUs": {
+                "A-601 R4": 6,
+                "model": 6
+              },
+              "ceiling heads": {
+                "F-101 R8": 63,
+                "model": 63
+              },
+              "in-aisle heads": {
+                "F-101 R8": 16,
+                "model": 16
+              },
+              "columns": {
+                "chains A-101": "3x + 4y lines",
+                "model": 8
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "task": "dc_model__hall_seed000_d000__mep_routing"
+}

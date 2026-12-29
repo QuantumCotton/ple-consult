@@ -1,0 +1,13 @@
+[12-09 06:52:30] refire #1 (last: [stall-guard] nudge fired [round 177] EL-JEFE call... [watchdog] round hung 603s — killing for resume )
+[12-09 09:50:06] quota wall — sleeping until 2026-12-09 19:52:05 (+90s)
+[12-10 10:15:10] refire #1 (last: [api error round 119: Error code: 429 - Usage limit reached for 5 hour. Your limit will reset at 2026-12-09 19:52:05] — )
+[12-10 10:40:41] refire #2 (last: [stall-guard] nudge fired [round 329] EL-JEFE call... [watchdog] round hung 622s — killing for resume )
+[12-10 11:12:12] refire #3 (last: [stall-guard] nudge fired [round 447] EL-JEFE call... [watchdog] round hung 618s — killing for resume )
+[12-10 11:49:43] refire #4 (last: [handoff] -> EL-JEFE: SLIM layer done - 261 elements clash-free, express_rules clean, 128 racks/21 CRA [round 607] EL-JE)
+[12-10 12:09:13] DELIVERABLE PRESENT (18209 bytes) — supervisor exits
+[12-10 22:12:20] DELIVERABLE PRESENT (22655 bytes) — supervisor exits
+[12-11 01:38:45] DELIVERABLE PRESENT (22531 bytes) — supervisor exits
+[12-11 18:26:13] DELIVERABLE PRESENT (22531 bytes) — supervisor exits
+[12-12 03:33:12] refire #1 (last: [EL-JEFE] bash: cd /tmp && tesseract /tmp/A101_plan_big.png stdout --psm 11 tsv 2>/dev/null | aw -> 1714 chars [round 20)
+[12-12 04:22:40] DELIVERABLE PRESENT (17643 bytes) — supervisor exits
+[12-12 04:22:43] DELIVERABLE PRESENT (17705 bytes) — supervisor exits

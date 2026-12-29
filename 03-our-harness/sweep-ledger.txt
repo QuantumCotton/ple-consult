@@ -1,0 +1,137 @@
+[12-10 22:02:20] backfeed-energization-reply: staging
+[12-10 22:02:20] backfeed-energization-reply: running (max 400 rounds)
+[12-10 22:12:07] backfeed-energization-reply: DELIVERED (Halbray_Backfeed_Reply.docx OpenProject_Work_Package_Halbray_Site_3.md build_letter.py ) rc=0 — archived
+[12-10 22:12:07] cooling-water-flush-plan: staging
+[12-10 22:12:07] cooling-water-flush-plan: running (max 400 rounds)
+[12-10 22:50:07] cooling-water-flush-plan: NO DELIVERABLE rc=3 — tail: [round 101] EL-JEFE call... [watchdog] round hung 609s — killing for resume 
+[12-10 22:50:07] data-center-site-model: staging
+[12-10 22:50:07] data-center-site-model: running (max 400 rounds)
+[12-10 23:01:07] data-center-site-model: NO DELIVERABLE rc=3 — tail: [round 16] EL-JEFE call... [watchdog] round hung 618s — killing for resume 
+[12-10 23:01:07] data-hall-device-takeoff: staging
+[12-10 23:01:07] data-hall-device-takeoff: running (max 400 rounds)
+[12-11 01:13:45] backfeed-energization-reply: staging
+[12-11 01:13:45] backfeed-energization-reply: running (max 400 rounds)
+[12-11 01:26:32] backfeed-energization-reply: DELIVERED (Halbray_Backfeed_Reply.docx OpenProject_Work_Package_Halbray_Site_3.md build_letter.py ) rc=0 — archived
+[12-11 01:26:32] cooling-water-flush-plan: staging
+[12-11 01:26:32] cooling-water-flush-plan: running (max 400 rounds)
+[12-11 03:26:02] cooling-water-flush-plan: watchdog kill (try 1) — refiring from checkpoint
+[12-11 04:20:22] cooling-water-flush-plan: watchdog kill (try 2) — refiring from checkpoint
+[12-11 06:34:12] cooling-water-flush-plan: watchdog kill (try 3) — refiring from checkpoint
+[12-11 06:34:32] cooling-water-flush-plan: NO DELIVERABLE rc=3 — tail: [round 138] EL-JEFE call... [watchdog] round hung 617s — killing for resume 
+[12-11 06:34:32] data-center-site-model: staging
+[12-11 06:34:32] data-center-site-model: running (max 400 rounds)
+[12-11 10:34:32] data-center-site-model: ended rc=124 with no deliverable (try 1) — refiring from checkpoint
+[12-11 14:34:52] data-center-site-model: ended rc=124 with no deliverable (try 2) — refiring from checkpoint
+[12-11 16:09:42] data-center-site-model: watchdog kill (try 3) — refiring from checkpoint
+[12-11 16:10:02] data-center-site-model: NO DELIVERABLE rc=3 — tail: [round 28] EL-JEFE call... [watchdog] round hung 625s — killing for resume 
+[12-11 16:10:02] data-hall-device-takeoff: staging
+[12-11 16:10:02] data-hall-device-takeoff: running (max 400 rounds)
+[12-11 17:04:28] data-hall-device-takeoff: ended rc=0 with no deliverable (try 1) — refiring from checkpoint
+[12-11 17:44:03] data-hall-device-takeoff: DELIVERED (submission submission.zip ) rc=0 — archived
+[12-11 17:44:03] data-hall-mep-routing-offset: staging
+[12-11 17:44:03] data-hall-mep-routing-offset: running (max 400 rounds)
+[12-11 19:27:07] data-hall-mep-routing-offset: DELIVERED (__pycache__ model.ifc reconciliation.json ) rc=0 — archived
+[12-11 19:27:07] division-26-specifications: staging
+[12-11 19:27:07] division-26-specifications: running (max 400 rounds)
+[12-11 22:08:36] division-26-specifications: ended rc=0 with no deliverable (try 1) — refiring from checkpoint
+[12-11 23:57:56] division-26-specifications: watchdog kill (try 2) — refiring from checkpoint
+[12-12 00:30:46] division-26-specifications: watchdog kill (try 3) — refiring from checkpoint
+[12-12 00:31:06] division-26-specifications: NO DELIVERABLE rc=3 — tail: [round 171] EL-JEFE call... [watchdog] round hung 600s — killing for resume 
+[12-12 00:31:06] emergency-spillway-check: staging
+[12-12 00:31:06] emergency-spillway-check: running (max 400 rounds)
+[12-12 01:08:36] emergency-spillway-check: watchdog kill (try 1) — refiring from checkpoint
+[12-12 01:24:38] emergency-spillway-check: DELIVERED (Memo_to_Callaway_Spillway_2026-10-31.docx ) rc=0 — archived
+[12-12 01:24:38] engineers-estimate-check: staging
+[12-12 01:24:38] engineers-estimate-check: running (max 400 rounds)
+[12-12 02:03:15] engineers-estimate-check: DELIVERED (Memo_to_Callaway_2026-10-31.docx solution.py ) rc=0 — archived
+[12-12 02:03:15] eor-review-corrections: staging
+[12-12 02:03:15] eor-review-corrections: running (max 400 rounds)
+[12-12 02:53:15] eor-review-corrections: watchdog kill (try 1) — refiring from checkpoint
+[12-12 03:33:05] eor-review-corrections: watchdog kill (try 2) — refiring from checkpoint
+[12-12 04:50:25] eor-review-corrections: watchdog kill (try 3) — refiring from checkpoint
+[12-12 04:50:45] eor-review-corrections: NO DELIVERABLE rc=3 — tail: [round 191] EL-JEFE call... [watchdog] round hung 600s — killing for resume 
+[12-12 04:50:45] fill-compaction-acceptance: staging
+[12-12 04:50:45] fill-compaction-acceptance: running (max 400 rounds)
+[12-12 05:15:18] fill-compaction-acceptance: DELIVERED (Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx __pycache__ solution.py ) rc=0 — archived
+[12-12 05:15:18] fire-solve-convergence: staging
+[12-12 05:15:18] fire-solve-convergence: running (max 400 rounds)
+[12-12 05:31:29] fire-solve-convergence: DELIVERED (CFDME-2025-041_transient_solve_disposition_revA.docx build_note.py ) rc=0 — archived
+[12-12 05:31:29] fire-test-validation-memo: staging
+[12-12 05:31:29] fire-test-validation-memo: running (max 400 rounds)
+[12-12 05:49:59] fire-test-validation-memo: watchdog kill (try 1) — refiring from checkpoint
+[12-12 06:06:49] fire-test-validation-memo: watchdog kill (try 2) — refiring from checkpoint
+[12-12 06:17:39] fire-test-validation-memo: watchdog kill (try 3) — refiring from checkpoint
+[12-12 06:17:59] fire-test-validation-memo: NO DELIVERABLE rc=3 — tail: [round 55] EL-JEFE call... [watchdog] round hung 612s — killing for resume 
+[12-12 06:17:59] footing-settlement-verification: staging
+[12-12 06:17:59] footing-settlement-verification: running (max 400 rounds)
+[12-12 06:58:59] footing-settlement-verification: DELIVERED (Thelbridge_Verification_Memo_Item051_BlockC.docx ) rc=3 — archived
+[12-12 06:58:59] foundation-strategy: staging
+[12-12 06:59:00] foundation-strategy: running (max 400 rounds)
+[12-12 07:34:30] foundation-strategy: watchdog kill (try 1) — refiring from checkpoint
+[12-12 08:00:20] foundation-strategy: watchdog kill (try 2) — refiring from checkpoint
+[12-12 08:11:10] foundation-strategy: watchdog kill (try 3) — refiring from checkpoint
+[12-12 08:11:30] foundation-strategy: NO DELIVERABLE rc=3 — tail: [round 145] EL-JEFE call... [watchdog] round hung 628s — killing for resume 
+[12-12 08:11:30] frame-extension-method: staging
+[12-12 08:11:30] frame-extension-method: running (max 400 rounds)
+[12-12 08:23:00] frame-extension-method: watchdog kill (try 1) — refiring from checkpoint
+[12-12 08:43:50] frame-extension-method: watchdog kill (try 2) — refiring from checkpoint
+[12-12 09:07:11] frame-extension-method: watchdog kill (try 3) — refiring from checkpoint
+[12-12 09:07:31] frame-extension-method: NO DELIVERABLE rc=3 — tail: [round 35] EL-JEFE call... [watchdog] round hung 606s — killing for resume 
+[12-12 09:07:31] heat-rejection-life-cycle-cost: staging
+[12-12 09:07:31] heat-rejection-life-cycle-cost: running (max 400 rounds)
+[12-12 09:25:38] heat-rejection-life-cycle-cost: ended rc=1 with no deliverable (try 1) — refiring from checkpoint
+[12-12 10:46:16] heat-rejection-life-cycle-cost: DELIVERED (CT_CALC_ANNEX.xlsx CT_CALC_CUP.xlsx CT_CALC_LAB.xlsx ) rc=0 — archived
+[12-12 10:46:16] landscape-sheet-revision: staging
+[12-12 10:46:16] landscape-sheet-revision: running (max 400 rounds)
+[12-12 11:21:58] landscape-sheet-revision: DELIVERED (L4_tree_count_verification.md Memo_Callaway_L4_StreetTrees_20261031.md Schedule_check_1130_resubmittal.md ) rc=0 — archived
+[12-12 11:21:58] les-mesh-resolution: staging
+[12-12 11:21:58] les-mesh-resolution: running (max 400 rounds)
+[12-12 11:35:46] les-mesh-resolution: DELIVERED (CFDME-2025-041_resolution_note_revA.docx ) rc=0 — archived
+[12-12 11:35:46] lv-cable-sizing: staging
+[12-12 11:35:46] lv-cable-sizing: running (max 400 rounds)
+[12-12 11:54:16] lv-cable-sizing: watchdog kill (try 1) — refiring from checkpoint
+[12-12 12:43:36] lv-cable-sizing: watchdog kill (try 2) — refiring from checkpoint
+[12-12 14:51:26] lv-cable-sizing: watchdog kill (try 3) — refiring from checkpoint
+[12-12 14:51:46] lv-cable-sizing: NO DELIVERABLE rc=3 — tail: [round 93] EL-JEFE call... [watchdog] round hung 623s — killing for resume 
+[12-12 14:51:46] mv-conveyance-study: staging
+[12-12 14:51:46] mv-conveyance-study: running (max 400 rounds)
+[12-12 16:20:47] mv-conveyance-study: watchdog kill (try 1) — refiring from checkpoint
+[12-12 17:47:37] mv-conveyance-study: watchdog kill (try 2) — refiring from checkpoint
+[12-12 18:09:57] mv-conveyance-study: watchdog kill (try 3) — refiring from checkpoint
+[12-12 18:10:17] mv-conveyance-study: NO DELIVERABLE rc=3 — tail: [round 180] EL-JEFE call... [watchdog] round hung 627s — killing for resume 
+[12-12 18:10:17] permission-to-operate-memo: staging
+[12-12 18:10:17] permission-to-operate-memo: running (max 400 rounds)
+[12-12 18:27:56] permission-to-operate-memo: DELIVERED (Corwyn_PTO_Memo.docx OpenProject_Work_Package_Corwyn_PXA-2023-0629.md WorkPackage_row.csv ) rc=0 — archived
+[12-12 18:27:56] pre-application-capacity-response: staging
+[12-12 18:27:56] pre-application-capacity-response: running (max 400 rounds)
+[12-12 18:29:33] pre-application-capacity-response: ended rc=1 with no deliverable (try 1) — refiring from checkpoint
+[12-12 19:05:33] pre-application-capacity-response: DELIVERED (ALN-108_PreApplication_Response.docx ) rc=0 — archived
+[12-12 19:05:33] roof-deck-design: staging
+[12-12 19:05:33] roof-deck-design: running (max 400 rounds)
+[12-12 20:11:03] roof-deck-design: watchdog kill (try 1) — refiring from checkpoint
+[12-12 20:39:53] roof-deck-design: watchdog kill (try 2) — refiring from checkpoint
+[12-12 21:25:13] roof-deck-design: watchdog kill (try 3) — refiring from checkpoint
+[12-12 21:25:33] roof-deck-design: NO DELIVERABLE rc=3 — tail: [round 111] EL-JEFE call... [watchdog] round hung 608s — killing for resume 
+[12-12 21:25:33] seismic-diaphragm-shear: staging
+[12-12 21:25:33] seismic-diaphragm-shear: running (max 400 rounds)
+[12-12 21:39:33] seismic-diaphragm-shear: watchdog kill (try 1) — refiring from checkpoint
+[12-12 22:15:23] seismic-diaphragm-shear: watchdog kill (try 2) — refiring from checkpoint
+[12-12 22:27:29] seismic-diaphragm-shear: ended rc=1 with no deliverable (try 3) — refiring from checkpoint
+[12-12 22:27:49] seismic-diaphragm-shear: NO DELIVERABLE rc=1 — tail:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ UnicodeDecodeError: 'utf-8' codec can't decode byte 0xfe in position 366: invalid start byte 
+[12-12 22:27:49] shoring-design-verification: staging
+[12-12 22:27:49] shoring-design-verification: running (max 400 rounds)
+[12-12 22:38:42] shoring-design-verification: DELIVERED (Thelbridge_Verification_Memo_Item048_BlockB.docx ) rc=0 — archived
+[12-12 22:38:42] solar-supplemental-review: staging
+[12-12 22:38:42] solar-supplemental-review: running (max 400 rounds)
+[12-12 22:59:12] solar-supplemental-review: watchdog kill (try 1) — refiring from checkpoint
+[12-12 23:06:28] solar-supplemental-review: DELIVERED (Bramwick_Commons_Screen_Memo.docx build_memo.py ) rc=0 — archived
+[12-12 23:06:28] solar-witness-test-package: staging
+[12-12 23:06:28] solar-witness-test-package: running (max 400 rounds)
+[12-12 23:50:50] solar-witness-test-package: DELIVERED (__pycache__ model.ifc solution.py ) rc=0 — archived
+[12-12 23:50:50] wind-diaphragm-shear: staging
+[12-12 23:50:51] wind-diaphragm-shear: running (max 400 rounds)
+[12-13 00:33:21] wind-diaphragm-shear: watchdog kill (try 1) — refiring from checkpoint
+[12-13 00:44:11] wind-diaphragm-shear: watchdog kill (try 2) — refiring from checkpoint
+[12-13 00:58:31] wind-diaphragm-shear: watchdog kill (try 3) — refiring from checkpoint
+[12-13 00:58:51] wind-diaphragm-shear: NO DELIVERABLE rc=3 — tail: [round 63] EL-JEFE call... [watchdog] round hung 620s — killing for resume 
+[12-13 00:58:51] SWEEP PASS COMPLETE
