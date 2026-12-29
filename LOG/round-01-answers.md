@@ -39,7 +39,7 @@ The whole architecture: intake → drawing reader with checkpointing → foundat
 
 ## 5. Independent check
 
-A separate agent (glm-5.3-flash, its own context, read-only) verified the three copies of the kit, the branch tree, the 14 entry files, and the absence of secrets. Its report is appended below when it lands.
+A separate agent (its own context, read-only, 5 tool calls, 77 s) verified: copy A (branch tree) 118/118, copy B (txt kit) 118/118, `diff -rq` A vs B no differences, A vs C only the two expected extras; the branch `prometheus-ple` at commit `d5446c5e` lists 119 blobs under `handoff/ple-coordination/` and **all 118** SHA256SUMS entries match the git blobs (not a sample — all); `SHA256SUMS` itself has no self-entry, so it was hashed directly and is identical in the branch, A and B; `entry/` holds exactly the 15 files the bundle ships (14 copied by `prepare.sh` plus `.gitignore`), `qa/` 13 files, `audit/preflight/` the 7 sheet folders plus `index.json`; secret scan 0 hits; nothing modified. Verdict: **ALL VERIFIED**.
 
 ## 6. Receipts for the run
 
