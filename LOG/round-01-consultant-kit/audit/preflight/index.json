@@ -1,0 +1,253 @@
+{
+  "A-101": {
+    "ocr_candidates": 587,
+    "below80": 154,
+    "regions": {
+      "equipment-plan": [
+        494,
+        {
+          "ink_px": 19414,
+          "wire_px": 23699,
+          "miss_px": 2570,
+          "extra_px": 1572,
+          "coverage": 0.867621,
+          "precision": 0.933668
+        }
+      ],
+      "aisle-end": [
+        68,
+        {
+          "ink_px": 3156,
+          "wire_px": 4903,
+          "miss_px": 96,
+          "extra_px": 551,
+          "coverage": 0.969582,
+          "precision": 0.88762
+        }
+      ]
+    }
+  },
+  "A-301": {
+    "ocr_candidates": 374,
+    "below80": 54,
+    "regions": {
+      "section": [
+        81,
+        {
+          "ink_px": 23933,
+          "wire_px": 11089,
+          "miss_px": 14476,
+          "extra_px": 2295,
+          "coverage": 0.395145,
+          "precision": 0.793038
+        }
+      ],
+      "floor": [
+        13,
+        {
+          "ink_px": 3289,
+          "wire_px": 2197,
+          "miss_px": 1415,
+          "extra_px": 148,
+          "coverage": 0.569778,
+          "precision": 0.932635
+        }
+      ],
+      "containment": [
+        25,
+        {
+          "ink_px": 1854,
+          "wire_px": 2977,
+          "miss_px": 58,
+          "extra_px": 188,
+          "coverage": 0.968716,
+          "precision": 0.936849
+        }
+      ],
+      "unit": [
+        33,
+        {
+          "ink_px": 1408,
+          "wire_px": 1625,
+          "miss_px": 204,
+          "extra_px": 2,
+          "coverage": 0.855114,
+          "precision": 0.998769
+        }
+      ]
+    }
+  },
+  "A-601": {
+    "ocr_candidates": 510,
+    "below80": 189,
+    "regions": {
+      "elevation": [
+        19,
+        {
+          "ink_px": 1362,
+          "wire_px": 1104,
+          "miss_px": 489,
+          "extra_px": 2,
+          "coverage": 0.640969,
+          "precision": 0.998188
+        }
+      ],
+      "sequence": [
+        49,
+        {
+          "ink_px": 2440,
+          "wire_px": 3151,
+          "miss_px": 154,
+          "extra_px": 263,
+          "coverage": 0.936885,
+          "precision": 0.916534
+        }
+      ],
+      "key-plan": [
+        24,
+        {
+          "ink_px": 2943,
+          "wire_px": 4458,
+          "miss_px": 113,
+          "extra_px": 197,
+          "coverage": 0.961604,
+          "precision": 0.95581
+        }
+      ]
+    }
+  },
+  "A-602": {
+    "ocr_candidates": 274,
+    "below80": 70,
+    "regions": {
+      "vertical-budget": [
+        40,
+        {
+          "ink_px": 6240,
+          "wire_px": 3700,
+          "miss_px": 2156,
+          "extra_px": 101,
+          "coverage": 0.654487,
+          "precision": 0.972703
+        }
+      ],
+      "types": [
+        23,
+        {
+          "ink_px": 1380,
+          "wire_px": 1630,
+          "miss_px": 33,
+          "extra_px": 0,
+          "coverage": 0.976087,
+          "precision": 1.0
+        }
+      ],
+      "key-plan": [
+        22,
+        {
+          "ink_px": 2971,
+          "wire_px": 4618,
+          "miss_px": 98,
+          "extra_px": 329,
+          "coverage": 0.967014,
+          "precision": 0.928757
+        }
+      ]
+    }
+  },
+  "E-101": {
+    "ocr_candidates": 243,
+    "below80": 72,
+    "regions": {
+      "plan": [
+        364,
+        {
+          "ink_px": 20252,
+          "wire_px": 22156,
+          "miss_px": 1803,
+          "extra_px": 859,
+          "coverage": 0.910972,
+          "precision": 0.961229
+        }
+      ],
+      "one-line": [
+        76,
+        {
+          "ink_px": 8841,
+          "wire_px": 9699,
+          "miss_px": 1444,
+          "extra_px": 0,
+          "coverage": 0.83667,
+          "precision": 1.0
+        }
+      ],
+      "clearance": [
+        53,
+        {
+          "ink_px": 1667,
+          "wire_px": 1485,
+          "miss_px": 195,
+          "extra_px": 1,
+          "coverage": 0.883023,
+          "precision": 0.999327
+        }
+      ]
+    }
+  },
+  "F-101": {
+    "ocr_candidates": 282,
+    "below80": 78,
+    "regions": {
+      "plan": [
+        556,
+        {
+          "ink_px": 22139,
+          "wire_px": 25613,
+          "miss_px": 1297,
+          "extra_px": 1220,
+          "coverage": 0.941416,
+          "precision": 0.952368
+        }
+      ],
+      "relocation": [
+        28,
+        {
+          "ink_px": 2347,
+          "wire_px": 1634,
+          "miss_px": 806,
+          "extra_px": 36,
+          "coverage": 0.656583,
+          "precision": 0.977968
+        }
+      ]
+    }
+  },
+  "M-101": {
+    "ocr_candidates": 265,
+    "below80": 69,
+    "regions": {
+      "plan": [
+        529,
+        {
+          "ink_px": 25961,
+          "wire_px": 32383,
+          "miss_px": 2590,
+          "extra_px": 1581,
+          "coverage": 0.900235,
+          "precision": 0.951178
+        }
+      ],
+      "detail": [
+        59,
+        {
+          "ink_px": 3283,
+          "wire_px": 4416,
+          "miss_px": 146,
+          "extra_px": 7,
+          "coverage": 0.955528,
+          "precision": 0.998415
+        }
+      ]
+    }
+  }
+}
