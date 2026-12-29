@@ -1,0 +1,62 @@
+{
+  "c7.edge_types_vocabulary": [
+    "output_schema",
+    "power_feed (substation"
+  ],
+  "c7.via_required": [
+    "output_schema",
+    "REQUIRED for power_feed"
+  ],
+  "c7.undirected_edges": [
+    "output_schema",
+    "u/v order is immaterial"
+  ],
+  "c7.busbar_rule": [
+    "brief_document",
+    "functions as a common bus"
+  ],
+  "c7.length_adequacy": [
+    "brief_document",
+    "no less than the greatest straight-line"
+  ],
+  "c7.join_tolerance": [
+    "brief_document",
+    "treated as joined where they lie within"
+  ],
+  "c7.attach_tolerance": [
+    "brief_document",
+    "drawn to within"
+  ],
+  "c5.gate_connectivity": [
+    "brief_document",
+    "isolated road segments shall not be credited"
+  ],
+  "c12.two_world": [
+    "brief_document",
+    "taken alone, shall fully comply"
+  ],
+  "c12.no_early_build": [
+    "brief_document",
+    "shall not be constructed in Phase 1 beyond"
+  ],
+  "c12.phase_tags": [
+    "output_schema",
+    "1 or 2 (required when phasing applies)"
+  ],
+  "l2.min_segment": [
+    "brief_document",
+    "no drawn segment may be shorter than 0.5 m"
+  ],
+  "c9.basins_not_screens": [
+    "brief_document",
+    "basins shall not be credited as screening"
+  ],
+  "c14.no_cross_phase": [
+    "brief_document",
+    "routed beneath the footprint of a building"
+  ],
+  "c15.phase1_cap": [
+    "brief_document",
+    "Phase 1 utility quantities are separately capped"
+  ]
+}

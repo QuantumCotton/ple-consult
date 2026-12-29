@@ -1,0 +1,306 @@
+{
+ "id": "p6_002",
+ "tier": 3,
+ "rev": 201,
+ "brief": "Design the schematic site layout for a two-hall data center campus on the parcel below (meters, local CRS). Two delineated wetlands flank a narrow upland corridor near the center of the site; the survey shows the corridor as the only practical route between the southern and northern developable areas. Program: two data halls (min 4,500 m2 each, aspect no greater than 2.5), one substation (min 1,000 m2), one diesel generator yard (min 500 m2), one cooling plant (min 800 m2), one landscape berm (min 300 m2), and stormwater retention. Utility power enters on the east lot line north of the eastern wetland. Residential receptors adjoin the site to the west (R1) and south (R2). Access is permitted only from the south street frontage. The campus is delivered in two phases: one data hall in Phase 1, the second (in the northern area) in Phase 2. Tag every building and utility line with its phase; each phase must independently comply. ADDENDUM (3D massing conditions): Required GROSS FLOOR AREAS (all storeys): DH_P1: 7 200 m2; DH_P2: 7 200 m2. Footprint minimums remain in force. Generator yards and fuel storage shall be screened from direct view from the marked viewpoints; screening is effective only where the intervening structure or berm is tall enough to intercept the line of sight (viewer eye height 1.7 m). Each building shall provide the gross floor area required by the program for its use (GFA = footprint area x storey count). No structure shall exceed 13.8 m in height above grade; berms and at-grade basins are exempt. For multi-storey uses, floor-to-floor height (building height divided by storey count) shall be between 3.2 m and 5.5 m. Data-hall rooftop mechanical plant is a noise source (sound power per program schedule) located at roof level; barrier credit applies only where an intervening structure is tall enough to break the line of sight from the roof to the receptor.",
+ "site": {
+  "crs": "local_meters",
+  "parcel": [
+   [
+    0,
+    0
+   ],
+   [
+    320,
+    0
+   ],
+   [
+    320,
+    280
+   ],
+   [
+    0,
+    280
+   ]
+  ],
+  "frontage_edge": [
+   0
+  ],
+  "receptors": [
+   {
+    "id": "R1",
+    "point": [
+     -25,
+     140
+    ],
+    "kind": "residential_receptor"
+   },
+   {
+    "id": "R2",
+    "point": [
+     160,
+     -30
+    ],
+    "kind": "residential_receptor"
+   }
+  ],
+  "utility_entries": [
+   {
+    "kind": "power",
+    "point": [
+     320,
+     195
+    ]
+   }
+  ],
+  "exclusions": [
+   {
+    "id": "WET1",
+    "kind": "wetland",
+    "buffer_m": 8.0,
+    "blocks_roads": true,
+    "polygon": [
+     [
+      15,
+      100
+     ],
+     [
+      150,
+      90
+     ],
+     [
+      160,
+      170
+     ],
+     [
+      25,
+      180
+     ]
+    ]
+   },
+   {
+    "id": "WET2",
+    "kind": "wetland",
+    "buffer_m": 8.0,
+    "blocks_roads": true,
+    "polygon": [
+     [
+      200,
+      60
+     ],
+     [
+      320,
+      55
+     ],
+     [
+      320,
+      150
+     ],
+     [
+      205,
+      160
+     ]
+    ]
+   }
+  ]
+ },
+ "program": [
+  {
+   "id": "DH_P1",
+   "type": "data_hall",
+   "min_area_m2": 4500,
+   "aspect_max": 2.5,
+   "count": 1,
+   "phase": 1,
+   "min_gfa_m2": 7200,
+   "sound_power_db": 83.5
+  },
+  {
+   "id": "DH_P2",
+   "type": "data_hall",
+   "min_area_m2": 4500,
+   "aspect_max": 2.5,
+   "count": 2,
+   "phase": 2,
+   "min_gfa_m2": 7200,
+   "sound_power_db": 83.5
+  },
+  {
+   "id": "SUB",
+   "type": "substation",
+   "min_area_m2": 1000,
+   "phase": 1
+  },
+  {
+   "id": "GEN",
+   "type": "generator_yard",
+   "min_area_m2": 500,
+   "sound_power_db": 106.0,
+   "phase": 1
+  },
+  {
+   "id": "CTP",
+   "type": "cooling_plant",
+   "min_area_m2": 800,
+   "sound_power_db": 100.0,
+   "phase": 1
+  },
+  {
+   "id": "BRM",
+   "type": "berm",
+   "min_area_m2": 300,
+   "phase": 1
+  },
+  {
+   "id": "RET",
+   "type": "stormwater_retention",
+   "min_area_m2": 100,
+   "phase": 1
+  }
+ ],
+ "constraints": [
+  {
+   "id": "c1",
+   "template": "setback_uniform",
+   "params": {
+    "theta_m": 18.0
+   },
+   "nl": "All structures shall be set back at least 18 m from every property line."
+  },
+  {
+   "id": "c2",
+   "template": "coverage_max",
+   "params": {
+    "rho": 0.151
+   },
+   "nl": "Total building coverage shall not exceed 15% of the lot area."
+  },
+  {
+   "id": "c3",
+   "template": "fire_separation",
+   "params": {
+    "theta_m": 28.0
+   },
+   "nl": "Diesel generation and fuel storage areas shall be located no closer than 28 m to any occupied structure."
+  },
+  {
+   "id": "c4",
+   "template": "retention_sizing",
+   "params": {
+    "kappa": 0.118
+   },
+   "nl": "Provide stormwater retention with surface area of at least 12% of total impervious area (building roofs plus paved roads)."
+  },
+  {
+   "id": "c5",
+   "template": "road_access_connected",
+   "params": {
+    "theta_m": 18.0,
+    "join_tol_m": 2.0
+   },
+   "nl": "Every occupied or hazardous-use structure must lie within 18 m of an access road that connects, without interruption, to the site entrance on the designated frontage."
+  },
+  {
+   "id": "c6",
+   "template": "gate_on_frontage",
+   "params": {
+    "tol_m": 2.0
+   },
+   "nl": ""
+  },
+  {
+   "id": "c7",
+   "template": "power_routing_v2",
+   "params": {
+    "tol_m": 5.0,
+    "join_tol_m": 2.0
+   },
+   "nl": ""
+  },
+  {
+   "id": "c8",
+   "template": "noise_at_receptor",
+   "params": {
+    "limit_db": 42.35
+   },
+   "nl": "Cumulative equipment noise at each identified residential receptor shall not exceed 42 dB(A); intervening structures may be credited as barriers."
+  },
+  {
+   "id": "c9",
+   "template": "screening_3d",
+   "params": {
+    "eye_m": 1.7
+   },
+   "nl": "Generator yards and fuel storage shall be screened from direct view from the marked viewpoints; screening is effective only where the intervening structure or berm is tall enough to intercept the line of sight (viewer eye height 1.7 m)."
+  },
+  {
+   "id": "c10",
+   "template": "exclusion_zone",
+   "params": {},
+   "nl": ""
+  },
+  {
+   "id": "c11",
+   "template": "phase_standalone",
+   "params": {},
+   "nl": "The Phase 1 scope, taken alone, must fully comply with every requirement of this brief; compliance may not depend on Phase 2 construction."
+  },
+  {
+   "id": "c12",
+   "template": "no_stranded_assets",
+   "params": {},
+   "nl": "Facilities constructed in an earlier phase shall remain in service, unaltered, at full build-out; accordingly, no utility line shall be routed beneath the footprint of a building of a different phase."
+  },
+  {
+   "id": "c13",
+   "template": "objective_cap",
+   "params": {
+    "cap": 473.0
+   },
+   "nl": "Total utility quantities are capped: the weighted sum of MV cable length (x1.0) and road length (x0.3) shall not exceed 473."
+  },
+  {
+   "id": "c14",
+   "template": "phase_objective_cap",
+   "params": {
+    "cap": 314.0,
+    "phase": 1
+   },
+   "nl": "Phase 1 utility quantities are separately capped: the weighted sum of Phase 1 medium-voltage length (x1.0) and Phase 1 roadway length (x0.3) shall not exceed 314."
+  },
+  {
+   "id": "c15",
+   "template": "gfa_min",
+   "params": {},
+   "nl": "Each building shall provide the gross floor area required by the program for its use (GFA = footprint area x storey count)."
+  },
+  {
+   "id": "c16",
+   "template": "height_max",
+   "params": {
+    "h_max_m": 13.8
+   },
+   "nl": "No structure shall exceed 13.8 m in height above grade; berms and at-grade basins are exempt."
+  },
+  {
+   "id": "c17",
+   "template": "storey_consistency",
+   "params": {
+    "f2f_min_m": 3.2,
+    "f2f_max_m": 5.5
+   },
+   "nl": "For multi-storey uses, floor-to-floor height (building height divided by storey count) shall be between 3.2 m and 5.5 m."
+  }
+ ],
+ "objective": {
+  "minimize": [
+   "mv_cable_length",
+   "road_length"
+  ],
+  "weights": {
+   "mv_cable_length": 1.0,
+   "road_length": 0.3
+  },
+  "reference_cost": 454.7
+ }
+}

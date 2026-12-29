@@ -1,0 +1,132 @@
+{
+ "C01": {
+  "tpc": 176199.39,
+  "type": "CEDB",
+  "options": {
+   "CEDB": {
+    "direct": 126081.11881139167,
+    "L": 822.1921916437786,
+    "size": "350",
+    "sets": 2,
+    "cable_per_ft": 99.53427999016856,
+    "section_per_ft_shared": 28.125409979314654,
+    "manholes": 1,
+    "manhole_each_shared": 10598.857961570906,
+    "terminations": 6938.2264896
+   }
+  }
+ },
+ "C02": {
+  "tpc": 163999.8,
+  "type": "CEDB",
+  "options": {
+   "CEDB": {
+    "direct": 117351.59232594474,
+    "L": 1024.8902380255165,
+    "size": "1000",
+    "sets": 1,
+    "cable_per_ft": 76.96003695636995,
+    "section_per_ft_shared": 21.111986817401295,
+    "manholes": 1,
+    "manhole_each_shared": 10598.857961570906,
+    "terminations": 3469.1132448
+   }
+  }
+ },
+ "C03": {
+  "tpc": 39844.09,
+  "type": "CEDB",
+  "options": {
+   "CEDB": {
+    "direct": 28510.81257403793,
+    "L": 328.0243893371345,
+    "size": "350",
+    "sets": 1,
+    "cable_per_ft": 49.76713999508428,
+    "section_per_ft_shared": 21.111986817401295,
+    "manholes": 0,
+    "manhole_each_shared": 10598.857961570906,
+    "terminations": 3469.1132448
+   }
+  }
+ },
+ "C04": {
+  "tpc": 88133.27,
+  "type": "OH",
+  "options": {
+   "CEDB": {
+    "direct": 93312.56452961793,
+    "L": 1166.19037896906,
+    "size": "250",
+    "sets": 1,
+    "cable_per_ft": 45.437060861121594,
+    "section_per_ft_shared": 21.111986817401295,
+    "manholes": 1,
+    "manhole_each_shared": 10598.857961570906,
+    "terminations": 3469.1132448
+   },
+   "OH": {
+    "direct": 63064.58735298908,
+    "L": 1166.19037896906,
+    "l_ug": 260.0,
+    "l_oh": 906.19037896906,
+    "poles": 5,
+    "size_oh": "1/0"
+   }
+  }
+ },
+ "C05": {
+  "tpc": 91679.0,
+  "type": "RMC",
+  "options": {
+   "RMC": {
+    "direct": 65601.76744316332,
+    "L": 322.80024783137947,
+    "size": "500",
+    "sets": 1
+   }
+  }
+ },
+ "C06": {
+  "tpc": 90663.01,
+  "type": "OH",
+  "options": {
+   "CEDB": {
+    "direct": 136599.45406402924,
+    "L": 1657.3774464496614,
+    "size": "250",
+    "sets": 1,
+    "cable_per_ft": 45.437060861121594,
+    "section_per_ft_shared": 21.111986817401295,
+    "manholes": 2,
+    "manhole_each_shared": 10598.857961570906,
+    "terminations": 3469.1132448
+   },
+   "OH": {
+    "direct": 64874.76359692168,
+    "L": 1657.3774464496614,
+    "l_ug": 180.0,
+    "l_oh": 1477.3774464496614,
+    "poles": 6,
+    "size_oh": "1/0"
+   }
+  }
+ },
+ "C07": {
+  "tpc": 72485.2,
+  "type": "CEDB",
+  "options": {
+   "CEDB": {
+    "direct": 51867.46457786823,
+    "L": 543.415126767741,
+    "size": "250",
+    "sets": 1,
+    "cable_per_ft": 45.437060861121594,
+    "section_per_ft_shared": 21.111986817401295,
+    "manholes": 1,
+    "manhole_each_shared": 10598.857961570906,
+    "terminations": 3469.1132448
+   }
+  }
+ }
+}

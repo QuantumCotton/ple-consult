@@ -1,0 +1,163 @@
+{
+ "ANNEX": {
+  "basic": {
+   "blowdown_kgal": 4551.29599506205,
+   "investment": 756000.0,
+   "kwh": 3761732.101818908,
+   "lcc": 7893796.5340341,
+   "makeup_kgal": 13675.67030435005,
+   "peak_kw": 572.7663796026759,
+   "pv_energy": 5983470.179683257,
+   "pv_om": 259401.48921044235,
+   "pv_water": 894924.8651404013
+  },
+  "cells": [
+   {
+    "boxes": 8001,
+    "capped": true,
+    "cells": 4,
+    "lb": 7564236.443930666,
+    "model": "CTX-0600-S"
+   },
+   {
+    "boxes": 657,
+    "capped": false,
+    "cells": 3,
+    "lb": 7581630.877257191,
+    "model": "CTX-0900-H"
+   },
+   {
+    "boxes": 8001,
+    "capped": true,
+    "cells": 3,
+    "lb": 7500400.341262429,
+    "model": "CTX-0900-S"
+   },
+   {
+    "boxes": 75,
+    "capped": false,
+    "cells": 4,
+    "lb": 7605892.194354886,
+    "model": "CTX-0900-S"
+   },
+   {
+    "boxes": 8001,
+    "capped": true,
+    "cells": 2,
+    "lb": 7440612.084231118,
+    "model": "CTX-1350-S"
+   }
+  ],
+  "lcc_basic": 7893796.5340341,
+  "lcc_lb": 7440612.084231118,
+  "method": "branch and bound over (model, cells) x design flow x setpoint floor x reset offset boxes; exact screens: packing MILP (H10+H11), N-1 per-cell flow and capability (H05), design capability (H02), MCC spare (H08), annual allocation (H07); per-box floor of the priced energy, demand and water; NS* = LCC(basic) - LCC_lb",
+  "n_boxes": 24735,
+  "ns_star": 453184.4498029826,
+  "threshold_lcc": 7578441.988572029
+ },
+ "CUP": {
+  "basic": {
+   "blowdown_kgal": 3158.0152433553453,
+   "investment": 756000.0,
+   "kwh": 2383190.642600988,
+   "lcc": 5889869.080710694,
+   "makeup_kgal": 9489.956120849844,
+   "peak_kw": 513.2068659138837,
+   "pv_energy": 4283191.654657644,
+   "pv_om": 229680.79708061533,
+   "pv_water": 620996.6289724348
+  },
+  "cells": [
+   {
+    "boxes": 8001,
+    "capped": true,
+    "cells": 4,
+    "lb": 5588790.797168499,
+    "model": "CTX-0600-S"
+   },
+   {
+    "boxes": 8001,
+    "capped": true,
+    "cells": 3,
+    "lb": 5521153.316557374,
+    "model": "CTX-0900-S"
+   },
+   {
+    "boxes": 117,
+    "capped": false,
+    "cells": 4,
+    "lb": 5666638.561072193,
+    "model": "CTX-0900-S"
+   },
+   {
+    "boxes": 1,
+    "capped": false,
+    "cells": 2,
+    "lb": Infinity,
+    "model": "CTX-1350-S"
+   }
+  ],
+  "lcc_basic": 5889869.080710694,
+  "lcc_lb": 5521153.316557374,
+  "method": "branch and bound over (model, cells) x design flow x setpoint floor x reset offset boxes; exact screens: packing MILP (H10+H11), N-1 per-cell flow and capability (H05), design capability (H02), MCC spare (H08), annual allocation (H07); per-box floor of the priced energy, demand and water; NS* = LCC(basic) - LCC_lb",
+  "n_boxes": 16120,
+  "ns_star": 368715.76415332034,
+  "threshold_lcc": 5646331.248402426
+ },
+ "LAB": {
+  "basic": {
+   "blowdown_kgal": 5006.415634271336,
+   "investment": 756000.0,
+   "kwh": 3596693.99470829,
+   "lcc": 8065793.1973576555,
+   "makeup_kgal": 15042.900223101547,
+   "peak_kw": 650.0073777537344,
+   "pv_energy": 6056281.267308385,
+   "pv_om": 269109.51458066044,
+   "pv_water": 984402.4154686095
+  },
+  "cells": [
+   {
+    "boxes": 8001,
+    "capped": true,
+    "cells": 4,
+    "lb": 7597400.949815362,
+    "model": "CTX-0600-S"
+   },
+   {
+    "boxes": 8001,
+    "capped": true,
+    "cells": 3,
+    "lb": 7536539.222600354,
+    "model": "CTX-0900-H"
+   },
+   {
+    "boxes": 8001,
+    "capped": true,
+    "cells": 3,
+    "lb": 7482122.373126177,
+    "model": "CTX-0900-S"
+   },
+   {
+    "boxes": 1135,
+    "capped": false,
+    "cells": 4,
+    "lb": 7658692.774374712,
+    "model": "CTX-0900-S"
+   },
+   {
+    "boxes": 1,
+    "capped": false,
+    "cells": 2,
+    "lb": Infinity,
+    "model": "CTX-1350-S"
+   }
+  ],
+  "lcc_basic": 8065793.1973576555,
+  "lcc_lb": 7482122.373126177,
+  "method": "branch and bound over (model, cells) x design flow x setpoint floor x reset offset boxes; exact screens: packing MILP (H10+H11), N-1 per-cell flow and capability (H05), design capability (H02), MCC spare (H08), annual allocation (H07); per-box floor of the priced energy, demand and water; NS* = LCC(basic) - LCC_lb",
+  "n_boxes": 25139,
+  "ns_star": 583670.8242314784,
+  "threshold_lcc": 7658458.218480932
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "gamma": 1.0,
+ "note": "O' is reporting only and never enters the score; O_base is the credit of the REPAIRED named naive baseline, buffered worse, and O_max the best credit demonstrated feasible, buffered better",
+ "circuits": {
+  "C1": {
+   "O_base": 0.316476,
+   "O_max": 0.717741,
+   "O_gold": 0.558865,
+   "O_best_demonstrated": 0.710635,
+   "cost_bound_usd": 8138.892
+  },
+  "C2": {
+   "O_base": 0.425776,
+   "O_max": 0.8115,
+   "O_gold": 0.702408,
+   "O_best_demonstrated": 0.803465,
+   "cost_bound_usd": 3445.9029
+  },
+  "C3": {
+   "O_base": 0.560128,
+   "O_max": 0.844608,
+   "O_gold": 0.768832,
+   "O_best_demonstrated": 0.836245,
+   "cost_bound_usd": 3745.4241
+  },
+  "C4": {
+   "O_base": 0.684551,
+   "O_max": 0.931716,
+   "O_gold": 0.922283,
+   "O_best_demonstrated": 0.922491,
+   "cost_bound_usd": 3810.9512
+  },
+  "C5": {
+   "O_base": 0.683716,
+   "O_max": 0.943262,
+   "O_gold": 0.932365,
+   "O_best_demonstrated": 0.933923,
+   "cost_bound_usd": 4110.5909
+  },
+  "C6": {
+   "O_base": 0.651611,
+   "O_max": 0.936992,
+   "O_gold": 0.789649,
+   "O_best_demonstrated": 0.927715,
+   "cost_bound_usd": 3800.0845
+  },
+  "C7": {
+   "O_base": 0.555804,
+   "O_max": 0.94867,
+   "O_gold": 0.939238,
+   "O_best_demonstrated": 0.939277,
+   "cost_bound_usd": 3687.7975
+  },
+  "C8": {
+   "O_base": 0.511128,
+   "O_max": 0.947303,
+   "O_gold": 0.937881,
+   "O_best_demonstrated": 0.937924,
+   "cost_bound_usd": 3660.1757
+  }
+ }
+}

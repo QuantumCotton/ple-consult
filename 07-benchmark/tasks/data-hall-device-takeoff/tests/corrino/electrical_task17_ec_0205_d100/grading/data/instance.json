@@ -1,0 +1,7939 @@
+{
+ "id": "ec_0205_d100",
+ "seed": 205,
+ "dials": {
+  "difficulty": 1.0,
+  "units": "each",
+  "max_devices": 400,
+  "device_density": 0.6,
+  "lookalike_pairs": 6,
+  "sheet_overlap": "populated",
+  "revision_severity": "addendum",
+  "keynote_load": 3,
+  "plan_sheets": 2,
+  "enlarged_plans": 3,
+  "unlisted_symbol": true,
+  "scope_split": true,
+  "typical_annotation": false,
+  "price_break_pressure": 0.9,
+  "spare_stock_pct": 5.0,
+  "price_bands": [
+   1,
+   25,
+   100
+  ],
+  "carton_menu": [
+   10,
+   25,
+   100
+  ],
+  "type_marks": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8",
+   "J1",
+   "P1",
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "D1"
+  ],
+  "conditions": [
+   "DRY-STUD",
+   "DRY-MASONRY",
+   "RATED-2HR",
+   "DAMP",
+   "CEILING",
+   "ACCESS-FLOOR",
+   "EMERGENCY",
+   "IG"
+  ],
+  "hall_seed": 205,
+  "hall_difficulty": 0.4
+ },
+ "truth": {
+  "id": "ec_0205",
+  "seed": 205,
+  "dials": {
+   "difficulty": 1.0,
+   "units": "each",
+   "max_devices": 400,
+   "device_density": 0.6,
+   "lookalike_pairs": 6,
+   "sheet_overlap": "populated",
+   "revision_severity": "addendum",
+   "keynote_load": 3,
+   "plan_sheets": 2,
+   "enlarged_plans": 3,
+   "unlisted_symbol": true,
+   "scope_split": true,
+   "typical_annotation": false,
+   "price_break_pressure": 0.9,
+   "spare_stock_pct": 5.0,
+   "price_bands": [
+    1,
+    25,
+    100
+   ],
+   "carton_menu": [
+    10,
+    25,
+    100
+   ],
+   "type_marks": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "J1",
+    "P1",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "D1"
+   ],
+   "conditions": [
+    "DRY-STUD",
+    "DRY-MASONRY",
+    "RATED-2HR",
+    "DAMP",
+    "CEILING",
+    "ACCESS-FLOOR",
+    "EMERGENCY",
+    "IG"
+   ],
+   "hall_seed": 205,
+   "hall_difficulty": 0.4
+  },
+  "scene": {
+   "seed": 205,
+   "difficulty": 0.4,
+   "program_difficulty": 0.0,
+   "min_x": 0.0,
+   "min_y": 0.0,
+   "max_x": 27000.0,
+   "max_y": 24000.0,
+   "width_mm": 27000.0,
+   "depth_mm": 24000.0,
+   "tile_mm": 600.0,
+   "raised_floor_mm": 600.0,
+   "clear_height_mm": 3600.0,
+   "column_grid_mm": 7200.0,
+   "column_size_mm": 600.0,
+   "cross_aisle_mm": [
+    11400.0,
+    12600.0
+   ],
+   "n_racks": 144,
+   "n_crahs": 28,
+   "n_pdus": 6,
+   "n_columns": 9,
+   "n_rows": 6,
+   "walls": [
+    {
+     "tag": "W-S",
+     "p0": [
+      0.0,
+      0.0
+     ],
+     "p1": [
+      27000.0,
+      0.0
+     ],
+     "construction": "MASONRY",
+     "rated": false,
+     "length_mm": 27000.0
+    },
+    {
+     "tag": "W-E",
+     "p0": [
+      27000.0,
+      0.0
+     ],
+     "p1": [
+      27000.0,
+      24000.0
+     ],
+     "construction": "STUD",
+     "rated": false,
+     "length_mm": 24000.0
+    },
+    {
+     "tag": "W-N",
+     "p0": [
+      27000.0,
+      24000.0
+     ],
+     "p1": [
+      0.0,
+      24000.0
+     ],
+     "construction": "MASONRY",
+     "rated": false,
+     "length_mm": 27000.0
+    },
+    {
+     "tag": "W-W",
+     "p0": [
+      0.0,
+      24000.0
+     ],
+     "p1": [
+      0.0,
+      0.0
+     ],
+     "construction": "STUD",
+     "rated": false,
+     "length_mm": 24000.0
+    },
+    {
+     "tag": "P-R1",
+     "p0": [
+      1800.0,
+      0.0
+     ],
+     "p1": [
+      1800.0,
+      24000.0
+     ],
+     "construction": "RATED-2HR",
+     "rated": true,
+     "length_mm": 24000.0
+    }
+   ],
+   "doors": [
+    {
+     "tag": "D-01",
+     "x": 1800.0,
+     "y": 2400.0,
+     "width_mm": 1800.0,
+     "wall": "P-R1",
+     "egress": true
+    },
+    {
+     "tag": "D-02",
+     "x": 1800.0,
+     "y": 21600.0,
+     "width_mm": 1800.0,
+     "wall": "P-R1",
+     "egress": true
+    },
+    {
+     "tag": "D-03",
+     "x": 23400.0,
+     "y": 12000.0,
+     "width_mm": 1800.0,
+     "wall": "P-R1",
+     "egress": false
+    },
+    {
+     "tag": "D-04",
+     "x": 0.0,
+     "y": 4000.0,
+     "width_mm": 1800.0,
+     "wall": "W-W",
+     "egress": true
+    },
+    {
+     "tag": "D-05",
+     "x": 27000.0,
+     "y": 12000.0,
+     "width_mm": 1800.0,
+     "wall": "W-E",
+     "egress": true
+    }
+   ],
+   "rooms": [
+    {
+     "tag": "HALL",
+     "name": "DATA HALL 1",
+     "x0": 1800.0,
+     "y0": 0.0,
+     "x1": 23400.0,
+     "y1": 24000.0,
+     "damp": false
+    },
+    {
+     "tag": "ELEC",
+     "name": "ELECTRICAL / ENTRY",
+     "x0": 0.0,
+     "y0": 0.0,
+     "x1": 1800.0,
+     "y1": 24000.0,
+     "damp": false
+    },
+    {
+     "tag": "PDUG",
+     "name": "PDU GALLERY",
+     "x0": 23400.0,
+     "y0": 0.0,
+     "x1": 27000.0,
+     "y1": 24000.0,
+     "damp": false
+    },
+    {
+     "tag": "VEST",
+     "name": "ENTRY VESTIBULE",
+     "x0": 0.0,
+     "y0": 0.0,
+     "x1": 1800.0,
+     "y1": 8000.0,
+     "damp": true
+    }
+   ],
+   "damp_zones": [
+    [
+     0.0,
+     -600.0,
+     2400.0,
+     1500.0
+    ],
+    [
+     8400.0,
+     -600.0,
+     10800.0,
+     1500.0
+    ],
+    [
+     16200.0,
+     -600.0,
+     18600.0,
+     1500.0
+    ],
+    [
+     24600.0,
+     -600.0,
+     27000.0,
+     1500.0
+    ]
+   ],
+   "crahs": [
+    {
+     "name": "CRAH-01",
+     "x": 600.0,
+     "y": 0.0,
+     "w": 1200.0,
+     "d": 900.0,
+     "placement": "perimeter"
+    },
+    {
+     "name": "CRAH-02",
+     "x": 9000.0,
+     "y": 0.0,
+     "w": 1200.0,
+     "d": 900.0,
+     "placement": "perimeter"
+    },
+    {
+     "name": "CRAH-03",
+     "x": 16800.0,
+     "y": 0.0,
+     "w": 1200.0,
+     "d": 900.0,
+     "placement": "perimeter"
+    },
+    {
+     "name": "CRAH-04",
+     "x": 25200.0,
+     "y": 0.0,
+     "w": 1200.0,
+     "d": 900.0,
+     "placement": "perimeter"
+    },
+    {
+     "name": "CRAH-A01",
+     "x": 3600.0,
+     "y": 2400.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-A02",
+     "x": 8000.0,
+     "y": 2400.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-A03",
+     "x": 13800.0,
+     "y": 2400.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-A04",
+     "x": 18600.0,
+     "y": 2400.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-B01",
+     "x": 3600.0,
+     "y": 5400.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-B02",
+     "x": 7800.0,
+     "y": 5400.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-B03",
+     "x": 13800.0,
+     "y": 5400.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-B04",
+     "x": 18600.0,
+     "y": 5400.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-C01",
+     "x": 3600.0,
+     "y": 7800.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-C02",
+     "x": 7800.0,
+     "y": 7800.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-C03",
+     "x": 10200.0,
+     "y": 7800.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-C04",
+     "x": 18200.0,
+     "y": 7800.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-D01",
+     "x": 4200.0,
+     "y": 10800.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-D02",
+     "x": 8800.0,
+     "y": 10800.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-D03",
+     "x": 14400.0,
+     "y": 10800.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-D04",
+     "x": 18600.0,
+     "y": 10800.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-E01",
+     "x": 3600.0,
+     "y": 13200.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-E02",
+     "x": 7800.0,
+     "y": 13200.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-E03",
+     "x": 13800.0,
+     "y": 13200.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-E04",
+     "x": 18600.0,
+     "y": 13200.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-F01",
+     "x": 4200.0,
+     "y": 16200.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-F02",
+     "x": 7800.0,
+     "y": 16200.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-F03",
+     "x": 14800.0,
+     "y": 16200.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    },
+    {
+     "name": "CRAH-F04",
+     "x": 19000.0,
+     "y": 16200.0,
+     "w": 600.0,
+     "d": 1200.0,
+     "placement": "in_row"
+    }
+   ],
+   "pdus": [
+    {
+     "name": "PDU-01",
+     "x": 23400.0,
+     "y": 2400.0,
+     "w": 762.0,
+     "d": 813.0
+    },
+    {
+     "name": "PDU-02",
+     "x": 23400.0,
+     "y": 5787.0,
+     "w": 762.0,
+     "d": 813.0
+    },
+    {
+     "name": "PDU-03",
+     "x": 23000.0,
+     "y": 7800.0,
+     "w": 762.0,
+     "d": 813.0
+    },
+    {
+     "name": "PDU-04",
+     "x": 24000.0,
+     "y": 11187.0,
+     "w": 762.0,
+     "d": 813.0
+    },
+    {
+     "name": "PDU-05",
+     "x": 23400.0,
+     "y": 13200.0,
+     "w": 762.0,
+     "d": 813.0
+    },
+    {
+     "name": "PDU-06",
+     "x": 24400.0,
+     "y": 16587.0,
+     "w": 762.0,
+     "d": 813.0
+    }
+   ],
+   "columns": [
+    {
+     "name": "COL-01",
+     "x": 7200.0,
+     "y": 7200.0,
+     "w": 600.0,
+     "d": 600.0
+    },
+    {
+     "name": "COL-02",
+     "x": 7200.0,
+     "y": 14400.0,
+     "w": 600.0,
+     "d": 600.0
+    },
+    {
+     "name": "COL-03",
+     "x": 7200.0,
+     "y": 21600.0,
+     "w": 600.0,
+     "d": 600.0
+    },
+    {
+     "name": "COL-04",
+     "x": 14400.0,
+     "y": 7200.0,
+     "w": 600.0,
+     "d": 600.0
+    },
+    {
+     "name": "COL-05",
+     "x": 14400.0,
+     "y": 14400.0,
+     "w": 600.0,
+     "d": 600.0
+    },
+    {
+     "name": "COL-06",
+     "x": 14400.0,
+     "y": 21600.0,
+     "w": 600.0,
+     "d": 600.0
+    },
+    {
+     "name": "COL-07",
+     "x": 21600.0,
+     "y": 7200.0,
+     "w": 600.0,
+     "d": 600.0
+    },
+    {
+     "name": "COL-08",
+     "x": 21600.0,
+     "y": 14400.0,
+     "w": 600.0,
+     "d": 600.0
+    },
+    {
+     "name": "COL-09",
+     "x": 21600.0,
+     "y": 21600.0,
+     "w": 600.0,
+     "d": 600.0
+    }
+   ]
+  },
+  "sheet_info": {
+   "plan_sheets": [
+    "E-201",
+    "E-202",
+    "E-203",
+    "E-204"
+   ],
+   "grid": [
+    2,
+    2
+   ],
+   "xcuts": [
+    14400.0
+   ],
+   "ycuts": [
+    14400.0
+   ],
+   "band_mm": 3600.0,
+   "in_band": 22
+  },
+  "revision": {
+   "severity": "addendum",
+   "cloud": {
+    "bay": "A1",
+    "box": [
+     0.0,
+     -550.0,
+     5246.0,
+     8080.0
+    ]
+   },
+   "deleted": [
+    [
+     "R1",
+     3375.0,
+     350.0
+    ],
+    [
+     "R1",
+     4346.0,
+     1780.0
+    ],
+    [
+     "R1",
+     4346.0,
+     4780.0
+    ],
+    [
+     "R1",
+     4346.0,
+     7180.0
+    ]
+   ],
+   "added": [
+    [
+     "R2",
+     3375.0,
+     1250.0
+    ],
+    [
+     "R2",
+     4346.0,
+     2680.0
+    ]
+   ]
+  },
+  "keynotes_fired": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "keynote_marks": {
+   "1": "F1",
+   "2": "R5",
+   "3": "R7",
+   "4": "F1"
+  },
+  "legend_marks": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8",
+   "J1",
+   "P1",
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "D1"
+  ],
+  "unused_marks": [
+   "R8",
+   "F6"
+  ],
+  "unresolved": [
+   {
+    "mark": "ZZ",
+    "sheet": "E-231",
+    "bay": "A4",
+    "tile": "BQ09"
+   },
+   {
+    "mark": "ZZ",
+    "sheet": "E-231",
+    "bay": "C4",
+    "tile": "BQ32"
+   }
+  ],
+  "unlisted_mark": "ZZ",
+  "devices": [
+   {
+    "mark": "R1",
+    "x": 3375.0,
+    "y": 350.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "addendum_del",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AF01"
+   },
+   {
+    "mark": "R1",
+    "x": 23625.0,
+    "y": 350.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BN01"
+   },
+   {
+    "mark": "R1",
+    "x": 26650.0,
+    "y": 3000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BS06"
+   },
+   {
+    "mark": "R1",
+    "x": 26650.0,
+    "y": 9000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BS16"
+   },
+   {
+    "mark": "R1",
+    "x": 26650.0,
+    "y": 15000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BS26"
+   },
+   {
+    "mark": "R1",
+    "x": 26650.0,
+    "y": 21000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BS36"
+   },
+   {
+    "mark": "R1",
+    "x": 23625.0,
+    "y": 23650.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "D4",
+    "tile": "BN40"
+   },
+   {
+    "mark": "R1",
+    "x": 16875.0,
+    "y": 23650.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "D3",
+    "tile": "BC40"
+   },
+   {
+    "mark": "R1",
+    "x": 10125.0,
+    "y": 23650.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "D2",
+    "tile": "AQ40"
+   },
+   {
+    "mark": "R1",
+    "x": 3375.0,
+    "y": 23650.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "D1",
+    "tile": "AF40"
+   },
+   {
+    "mark": "R1",
+    "x": 350.0,
+    "y": 21000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AA36"
+   },
+   {
+    "mark": "R1",
+    "x": 350.0,
+    "y": 15000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AA26"
+   },
+   {
+    "mark": "R1",
+    "x": 350.0,
+    "y": 9000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AA16"
+   },
+   {
+    "mark": "R1",
+    "x": 350.0,
+    "y": 3900.0,
+    "z": 460.0,
+    "condition": "DAMP",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AA07"
+   },
+   {
+    "mark": "R1",
+    "x": 1100.0,
+    "y": 3900.0,
+    "z": 460.0,
+    "condition": "DAMP",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AB07"
+   },
+   {
+    "mark": "R1",
+    "x": 22300.0,
+    "y": 3000.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BL06"
+   },
+   {
+    "mark": "R1",
+    "x": 4346.0,
+    "y": 1780.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "addendum_del",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AH03"
+   },
+   {
+    "mark": "R1",
+    "x": 9438.0,
+    "y": 1780.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AP03"
+   },
+   {
+    "mark": "R1",
+    "x": 14530.0,
+    "y": 1780.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AY03"
+   },
+   {
+    "mark": "R1",
+    "x": 19622.0,
+    "y": 1780.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BG03"
+   },
+   {
+    "mark": "R1",
+    "x": 1100.0,
+    "y": 6000.0,
+    "z": 460.0,
+    "condition": "DAMP",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AB11"
+   },
+   {
+    "mark": "R1",
+    "x": 22300.0,
+    "y": 6000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BL11"
+   },
+   {
+    "mark": "R1",
+    "x": 4346.0,
+    "y": 4780.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "addendum_del",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AH08"
+   },
+   {
+    "mark": "R1",
+    "x": 9438.0,
+    "y": 4780.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AP08"
+   },
+   {
+    "mark": "R1",
+    "x": 14530.0,
+    "y": 4780.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AY08"
+   },
+   {
+    "mark": "R1",
+    "x": 19622.0,
+    "y": 4780.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BG08"
+   },
+   {
+    "mark": "R1",
+    "x": 1100.0,
+    "y": 8400.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AB15"
+   },
+   {
+    "mark": "R1",
+    "x": 21900.0,
+    "y": 8400.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B3",
+    "tile": "BK15"
+   },
+   {
+    "mark": "R1",
+    "x": 4346.0,
+    "y": 7180.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "addendum_del",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AH12"
+   },
+   {
+    "mark": "R1",
+    "x": 9438.0,
+    "y": 7180.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AP12"
+   },
+   {
+    "mark": "R1",
+    "x": 19622.0,
+    "y": 7180.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BG12"
+   },
+   {
+    "mark": "R1",
+    "x": 1100.0,
+    "y": 11400.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AB20"
+   },
+   {
+    "mark": "R1",
+    "x": 22900.0,
+    "y": 11400.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BM20"
+   },
+   {
+    "mark": "R1",
+    "x": 4346.0,
+    "y": 10180.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AH17"
+   },
+   {
+    "mark": "R1",
+    "x": 9438.0,
+    "y": 10180.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AP17"
+   },
+   {
+    "mark": "R1",
+    "x": 14530.0,
+    "y": 10180.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AY17"
+   },
+   {
+    "mark": "R1",
+    "x": 19622.0,
+    "y": 10180.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B3",
+    "tile": "BG17"
+   },
+   {
+    "mark": "R1",
+    "x": 1100.0,
+    "y": 13800.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AB24"
+   },
+   {
+    "mark": "R1",
+    "x": 22300.0,
+    "y": 13800.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "E-204",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BL24"
+   },
+   {
+    "mark": "R1",
+    "x": 4346.0,
+    "y": 12580.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AH21"
+   },
+   {
+    "mark": "R1",
+    "x": 9438.0,
+    "y": 12580.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AP21"
+   },
+   {
+    "mark": "R1",
+    "x": 14530.0,
+    "y": 12580.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AY21"
+   },
+   {
+    "mark": "R1",
+    "x": 19622.0,
+    "y": 12580.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B3",
+    "tile": "BG21"
+   },
+   {
+    "mark": "R1",
+    "x": 1100.0,
+    "y": 17250.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AB29"
+   },
+   {
+    "mark": "R1",
+    "x": 23300.0,
+    "y": 16800.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BM29"
+   },
+   {
+    "mark": "R1",
+    "x": 4346.0,
+    "y": 15580.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AH26"
+   },
+   {
+    "mark": "R1",
+    "x": 9438.0,
+    "y": 15580.0,
+    "z": 460.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AP26"
+   },
+   {
+    "mark": "R1",
+    "x": 14530.0,
+    "y": 15580.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "E-202",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AY26"
+   },
+   {
+    "mark": "R1",
+    "x": 19622.0,
+    "y": 15580.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "E-202",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "BG26"
+   },
+   {
+    "mark": "R2",
+    "x": 24862.0,
+    "y": 2806.5,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BP05"
+   },
+   {
+    "mark": "R2",
+    "x": 24862.0,
+    "y": 6193.5,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BP11"
+   },
+   {
+    "mark": "R2",
+    "x": 24462.0,
+    "y": 8206.5,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BO14"
+   },
+   {
+    "mark": "R2",
+    "x": 25462.0,
+    "y": 11593.5,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BQ20"
+   },
+   {
+    "mark": "R2",
+    "x": 24862.0,
+    "y": 13606.5,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BP23"
+   },
+   {
+    "mark": "R2",
+    "x": 25862.0,
+    "y": 16993.5,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BR29"
+   },
+   {
+    "mark": "R4",
+    "x": 23100.0,
+    "y": 1900.0,
+    "z": 460.0,
+    "condition": "IG",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BM04"
+   },
+   {
+    "mark": "R4",
+    "x": 23100.0,
+    "y": 4900.0,
+    "z": 460.0,
+    "condition": "IG",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BM09"
+   },
+   {
+    "mark": "R4",
+    "x": 22700.0,
+    "y": 7300.0,
+    "z": 460.0,
+    "condition": "IG",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BL13"
+   },
+   {
+    "mark": "R4",
+    "x": 23700.0,
+    "y": 10300.0,
+    "z": 460.0,
+    "condition": "IG",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BN18"
+   },
+   {
+    "mark": "R4",
+    "x": 23100.0,
+    "y": 12700.0,
+    "z": 460.0,
+    "condition": "IG",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "E-204",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BM22"
+   },
+   {
+    "mark": "R4",
+    "x": 24100.0,
+    "y": 15700.0,
+    "z": 460.0,
+    "condition": "IG",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BO27"
+   },
+   {
+    "mark": "R5",
+    "x": 900.0,
+    "y": 2050.0,
+    "z": 460.0,
+    "condition": "DAMP",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "VEST",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AB04"
+   },
+   {
+    "mark": "R5",
+    "x": 900.0,
+    "y": 3900.0,
+    "z": 460.0,
+    "condition": "DAMP",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "VEST",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AB07"
+   },
+   {
+    "mark": "R5",
+    "x": 900.0,
+    "y": 5000.0,
+    "z": 460.0,
+    "condition": "DAMP",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "VEST",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AB09"
+   },
+   {
+    "mark": "R5",
+    "x": 900.0,
+    "y": 7900.0,
+    "z": 460.0,
+    "condition": "DAMP",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "VEST",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AB14"
+   },
+   {
+    "mark": "R3",
+    "x": 650.0,
+    "y": 3900.0,
+    "z": 460.0,
+    "condition": "DAMP",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AB07"
+   },
+   {
+    "mark": "R3",
+    "x": 650.0,
+    "y": 9000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AB16"
+   },
+   {
+    "mark": "R3",
+    "x": 650.0,
+    "y": 15000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AB26"
+   },
+   {
+    "mark": "R3",
+    "x": 650.0,
+    "y": 21000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AB36"
+   },
+   {
+    "mark": "R3",
+    "x": 24950.0,
+    "y": 3000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BP06"
+   },
+   {
+    "mark": "R3",
+    "x": 24950.0,
+    "y": 9000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BP16"
+   },
+   {
+    "mark": "R3",
+    "x": 24950.0,
+    "y": 15000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BP26"
+   },
+   {
+    "mark": "R3",
+    "x": 24950.0,
+    "y": 21000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BP36"
+   },
+   {
+    "mark": "R6",
+    "x": 3168.5,
+    "y": 4624.8,
+    "z": 460.0,
+    "condition": "EMERGENCY",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AF08"
+   },
+   {
+    "mark": "R6",
+    "x": 2700.0,
+    "y": 23000.0,
+    "z": 460.0,
+    "condition": "EMERGENCY",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "D1",
+    "tile": "AE39"
+   },
+   {
+    "mark": "R6",
+    "x": 900.0,
+    "y": 5400.0,
+    "z": 460.0,
+    "condition": "EMERGENCY",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AB10"
+   },
+   {
+    "mark": "R6",
+    "x": 26100.0,
+    "y": 13400.0,
+    "z": 460.0,
+    "condition": "EMERGENCY",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BR23"
+   },
+   {
+    "mark": "J1",
+    "x": 8300.0,
+    "y": 15500.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AN26"
+   },
+   {
+    "mark": "J1",
+    "x": 8300.0,
+    "y": 22700.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "D2",
+    "tile": "AN38"
+   },
+   {
+    "mark": "J1",
+    "x": 15500.0,
+    "y": 15500.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "E-202",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "AZ26"
+   },
+   {
+    "mark": "J1",
+    "x": 15500.0,
+    "y": 22700.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "E-203",
+    "room": "HALL",
+    "note": 0,
+    "bay": "D3",
+    "tile": "AZ38"
+   },
+   {
+    "mark": "J1",
+    "x": 22700.0,
+    "y": 15500.0,
+    "z": 2600.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "E-202",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BL26"
+   },
+   {
+    "mark": "J1",
+    "x": 22700.0,
+    "y": 22700.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "D4",
+    "tile": "BL38"
+   },
+   {
+    "mark": "J1",
+    "x": 3780.0,
+    "y": 4100.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AG07"
+   },
+   {
+    "mark": "J1",
+    "x": 7740.0,
+    "y": 4100.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AM07"
+   },
+   {
+    "mark": "J1",
+    "x": 11700.0,
+    "y": 4100.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AT07"
+   },
+   {
+    "mark": "J1",
+    "x": 15660.0,
+    "y": 4100.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BA07"
+   },
+   {
+    "mark": "J1",
+    "x": 19620.0,
+    "y": 4100.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BG07"
+   },
+   {
+    "mark": "J1",
+    "x": 3780.0,
+    "y": 7100.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AG12"
+   },
+   {
+    "mark": "J1",
+    "x": 11700.0,
+    "y": 7100.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AT12"
+   },
+   {
+    "mark": "J1",
+    "x": 15660.0,
+    "y": 7100.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BA12"
+   },
+   {
+    "mark": "J1",
+    "x": 3740.0,
+    "y": 9500.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AG16"
+   },
+   {
+    "mark": "J1",
+    "x": 7620.0,
+    "y": 9500.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AM16"
+   },
+   {
+    "mark": "J1",
+    "x": 11500.0,
+    "y": 9500.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AT16"
+   },
+   {
+    "mark": "J1",
+    "x": 15380.0,
+    "y": 9500.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B3",
+    "tile": "AZ16"
+   },
+   {
+    "mark": "J1",
+    "x": 19260.0,
+    "y": 9500.0,
+    "z": 2600.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B3",
+    "tile": "BG16"
+   },
+   {
+    "mark": "J1",
+    "x": 3840.0,
+    "y": 12500.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AG21"
+   },
+   {
+    "mark": "J1",
+    "x": 7920.0,
+    "y": 12500.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AN21"
+   },
+   {
+    "mark": "J1",
+    "x": 12000.0,
+    "y": 12500.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AU21"
+   },
+   {
+    "mark": "J1",
+    "x": 16080.0,
+    "y": 12500.0,
+    "z": 2600.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B3",
+    "tile": "BA21"
+   },
+   {
+    "mark": "J1",
+    "x": 20160.0,
+    "y": 12500.0,
+    "z": 2600.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B3",
+    "tile": "BH21"
+   },
+   {
+    "mark": "J1",
+    "x": 3780.0,
+    "y": 14900.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AG25"
+   },
+   {
+    "mark": "J1",
+    "x": 11700.0,
+    "y": 14900.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "E-201",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AT25"
+   },
+   {
+    "mark": "J1",
+    "x": 15660.0,
+    "y": 14900.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "E-202",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "BA25"
+   },
+   {
+    "mark": "J1",
+    "x": 19620.0,
+    "y": 14900.0,
+    "z": 2600.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "E-202",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "BG25"
+   },
+   {
+    "mark": "J1",
+    "x": 3880.0,
+    "y": 17900.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AG30"
+   },
+   {
+    "mark": "J1",
+    "x": 8040.0,
+    "y": 17900.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AN30"
+   },
+   {
+    "mark": "J1",
+    "x": 12200.0,
+    "y": 17900.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AU30"
+   },
+   {
+    "mark": "J1",
+    "x": 16360.0,
+    "y": 17900.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "BB30"
+   },
+   {
+    "mark": "J1",
+    "x": 20520.0,
+    "y": 17900.0,
+    "z": 2600.0,
+    "condition": "DRY-MASONRY",
+    "source": "drawn",
+    "sheet": "E-204",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "BI30"
+   },
+   {
+    "mark": "P1",
+    "x": 2400.0,
+    "y": 900.0,
+    "z": 2600.0,
+    "condition": "DAMP",
+    "source": "drawn",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AE02"
+   },
+   {
+    "mark": "P1",
+    "x": 2400.0,
+    "y": 20100.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-203",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AE34"
+   },
+   {
+    "mark": "P1",
+    "x": 22800.0,
+    "y": 10500.0,
+    "z": 2600.0,
+    "condition": "DRY-STUD",
+    "source": "drawn",
+    "sheet": "E-202",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BM18"
+   },
+   {
+    "mark": "P1",
+    "x": 600.0,
+    "y": 3850.0,
+    "z": 2600.0,
+    "condition": "DAMP",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AB07"
+   },
+   {
+    "mark": "P1",
+    "x": 26400.0,
+    "y": 10500.0,
+    "z": 2600.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BS18"
+   },
+   {
+    "mark": "F2",
+    "x": 2900.0,
+    "y": 21600.0,
+    "z": 2286.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AE37"
+   },
+   {
+    "mark": "F2",
+    "x": 1100.0,
+    "y": 4000.0,
+    "z": 2286.0,
+    "condition": "DAMP",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AB07"
+   },
+   {
+    "mark": "F2",
+    "x": 25900.0,
+    "y": 12000.0,
+    "z": 2286.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BR21"
+   },
+   {
+    "mark": "F2",
+    "x": 1000.0,
+    "y": 13350.0,
+    "z": 2286.0,
+    "condition": "RATED-2HR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AB23"
+   },
+   {
+    "mark": "F3",
+    "x": 3200.0,
+    "y": 1500.0,
+    "z": 1067.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AF03"
+   },
+   {
+    "mark": "F3",
+    "x": 3200.0,
+    "y": 20700.0,
+    "z": 1067.0,
+    "condition": "RATED-2HR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AF35"
+   },
+   {
+    "mark": "F3",
+    "x": 25600.0,
+    "y": 11100.0,
+    "z": 1067.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BQ19"
+   },
+   {
+    "mark": "F4",
+    "x": 4500.0,
+    "y": 6000.0,
+    "z": -1.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AH11"
+   },
+   {
+    "mark": "F4",
+    "x": 4500.0,
+    "y": 18000.0,
+    "z": -1.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AH31"
+   },
+   {
+    "mark": "F4",
+    "x": 13500.0,
+    "y": 6000.0,
+    "z": -1.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AW11"
+   },
+   {
+    "mark": "F4",
+    "x": 13500.0,
+    "y": 18000.0,
+    "z": -1.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AW31"
+   },
+   {
+    "mark": "F4",
+    "x": 22500.0,
+    "y": 6000.0,
+    "z": -1.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BL11"
+   },
+   {
+    "mark": "F4",
+    "x": 22500.0,
+    "y": 18000.0,
+    "z": -1.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BL31"
+   },
+   {
+    "mark": "F5",
+    "x": 2250.0,
+    "y": 3300.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AD06"
+   },
+   {
+    "mark": "F5",
+    "x": 2250.0,
+    "y": 7200.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AD13"
+   },
+   {
+    "mark": "F5",
+    "x": 2250.0,
+    "y": 12900.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AD22"
+   },
+   {
+    "mark": "F5",
+    "x": 2250.0,
+    "y": 16800.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AD29"
+   },
+   {
+    "mark": "F5",
+    "x": 2250.0,
+    "y": 21600.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AD37"
+   },
+   {
+    "mark": "F5",
+    "x": 6750.0,
+    "y": 2400.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AL05"
+   },
+   {
+    "mark": "F5",
+    "x": 6750.0,
+    "y": 7200.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AL13"
+   },
+   {
+    "mark": "F5",
+    "x": 6750.0,
+    "y": 12000.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AL21"
+   },
+   {
+    "mark": "F5",
+    "x": 6750.0,
+    "y": 16800.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AL29"
+   },
+   {
+    "mark": "F5",
+    "x": 6750.0,
+    "y": 21600.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AL37"
+   },
+   {
+    "mark": "F5",
+    "x": 11250.0,
+    "y": 2400.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AS05"
+   },
+   {
+    "mark": "F5",
+    "x": 11250.0,
+    "y": 7200.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AS13"
+   },
+   {
+    "mark": "F5",
+    "x": 11250.0,
+    "y": 12000.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AS21"
+   },
+   {
+    "mark": "F5",
+    "x": 11250.0,
+    "y": 16800.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AS29"
+   },
+   {
+    "mark": "F5",
+    "x": 11250.0,
+    "y": 21600.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AS37"
+   },
+   {
+    "mark": "F5",
+    "x": 15750.0,
+    "y": 2400.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BA05"
+   },
+   {
+    "mark": "F5",
+    "x": 15750.0,
+    "y": 7200.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BA13"
+   },
+   {
+    "mark": "F5",
+    "x": 15750.0,
+    "y": 12000.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B3",
+    "tile": "BA21"
+   },
+   {
+    "mark": "F5",
+    "x": 15750.0,
+    "y": 16800.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "BA29"
+   },
+   {
+    "mark": "F5",
+    "x": 15750.0,
+    "y": 21600.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "BA37"
+   },
+   {
+    "mark": "F5",
+    "x": 20250.0,
+    "y": 2400.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BH05"
+   },
+   {
+    "mark": "F5",
+    "x": 20250.0,
+    "y": 7200.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BH13"
+   },
+   {
+    "mark": "F5",
+    "x": 20250.0,
+    "y": 12000.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B3",
+    "tile": "BH21"
+   },
+   {
+    "mark": "F5",
+    "x": 20250.0,
+    "y": 16800.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "BH29"
+   },
+   {
+    "mark": "F5",
+    "x": 20250.0,
+    "y": 21600.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "BH37"
+   },
+   {
+    "mark": "F5",
+    "x": 24750.0,
+    "y": 2400.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BP05"
+   },
+   {
+    "mark": "F5",
+    "x": 24750.0,
+    "y": 7200.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BP13"
+   },
+   {
+    "mark": "F5",
+    "x": 24750.0,
+    "y": 12000.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BP21"
+   },
+   {
+    "mark": "F5",
+    "x": 24750.0,
+    "y": 16800.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BP29"
+   },
+   {
+    "mark": "F5",
+    "x": 24750.0,
+    "y": 21600.0,
+    "z": -2.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BP37"
+   },
+   {
+    "mark": "F1",
+    "x": 3375.0,
+    "y": 400.0,
+    "z": 2286.0,
+    "condition": "DRY-MASONRY",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 1,
+    "bay": "A1",
+    "tile": "AF01"
+   },
+   {
+    "mark": "F1",
+    "x": 3375.0,
+    "y": 23600.0,
+    "z": 2286.0,
+    "condition": "DRY-MASONRY",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 1,
+    "bay": "D1",
+    "tile": "AF40"
+   },
+   {
+    "mark": "F1",
+    "x": 10725.0,
+    "y": 1000.0,
+    "z": 2286.0,
+    "condition": "DRY-MASONRY",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 1,
+    "bay": "A2",
+    "tile": "AR02"
+   },
+   {
+    "mark": "F1",
+    "x": 10125.0,
+    "y": 23600.0,
+    "z": 2286.0,
+    "condition": "DRY-MASONRY",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 1,
+    "bay": "D2",
+    "tile": "AQ40"
+   },
+   {
+    "mark": "F1",
+    "x": 16275.0,
+    "y": 1000.0,
+    "z": 2286.0,
+    "condition": "DRY-MASONRY",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 1,
+    "bay": "A3",
+    "tile": "BB02"
+   },
+   {
+    "mark": "F1",
+    "x": 16875.0,
+    "y": 23600.0,
+    "z": 2286.0,
+    "condition": "DRY-MASONRY",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 1,
+    "bay": "D3",
+    "tile": "BC40"
+   },
+   {
+    "mark": "F1",
+    "x": 23625.0,
+    "y": 400.0,
+    "z": 2286.0,
+    "condition": "DRY-MASONRY",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 1,
+    "bay": "A4",
+    "tile": "BN01"
+   },
+   {
+    "mark": "F1",
+    "x": 23625.0,
+    "y": 23600.0,
+    "z": 2286.0,
+    "condition": "DRY-MASONRY",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 1,
+    "bay": "D4",
+    "tile": "BN40"
+   },
+   {
+    "mark": "R5",
+    "x": 1200.0,
+    "y": 1700.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 2,
+    "bay": "A1",
+    "tile": "AC03"
+   },
+   {
+    "mark": "R5",
+    "x": 9600.0,
+    "y": 1700.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A2",
+    "tile": "AQ03"
+   },
+   {
+    "mark": "R5",
+    "x": 17400.0,
+    "y": 1700.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A3",
+    "tile": "BD03"
+   },
+   {
+    "mark": "R5",
+    "x": 25800.0,
+    "y": 1700.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 2,
+    "bay": "A4",
+    "tile": "BR03"
+   },
+   {
+    "mark": "R5",
+    "x": 3900.0,
+    "y": 1600.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A1",
+    "tile": "AG03"
+   },
+   {
+    "mark": "R5",
+    "x": 8300.0,
+    "y": 1600.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A2",
+    "tile": "AN03"
+   },
+   {
+    "mark": "R5",
+    "x": 14100.0,
+    "y": 1600.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A2",
+    "tile": "AX03"
+   },
+   {
+    "mark": "R5",
+    "x": 18900.0,
+    "y": 1600.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A3",
+    "tile": "BF03"
+   },
+   {
+    "mark": "R5",
+    "x": 3900.0,
+    "y": 4600.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A1",
+    "tile": "AG08"
+   },
+   {
+    "mark": "R5",
+    "x": 8100.0,
+    "y": 4600.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A2",
+    "tile": "AN08"
+   },
+   {
+    "mark": "R5",
+    "x": 14100.0,
+    "y": 4600.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A2",
+    "tile": "AX08"
+   },
+   {
+    "mark": "R5",
+    "x": 18900.0,
+    "y": 4600.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A3",
+    "tile": "BF08"
+   },
+   {
+    "mark": "R5",
+    "x": 900.0,
+    "y": 6400.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 2,
+    "bay": "A1",
+    "tile": "AB11"
+   },
+   {
+    "mark": "R5",
+    "x": 11700.0,
+    "y": 6400.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A2",
+    "tile": "AT11"
+   },
+   {
+    "mark": "R5",
+    "x": 11700.0,
+    "y": 6400.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A2",
+    "tile": "AT11"
+   },
+   {
+    "mark": "R5",
+    "x": 22100.0,
+    "y": 6400.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "A4",
+    "tile": "BK11"
+   },
+   {
+    "mark": "R5",
+    "x": 4500.0,
+    "y": 10000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "B1",
+    "tile": "AH17"
+   },
+   {
+    "mark": "R5",
+    "x": 9100.0,
+    "y": 10000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "B2",
+    "tile": "AP17"
+   },
+   {
+    "mark": "R5",
+    "x": 14700.0,
+    "y": 10000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "B2",
+    "tile": "AY17"
+   },
+   {
+    "mark": "R5",
+    "x": 18900.0,
+    "y": 10000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "B3",
+    "tile": "BF17"
+   },
+   {
+    "mark": "R5",
+    "x": 900.0,
+    "y": 11800.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 2,
+    "bay": "B1",
+    "tile": "AB20"
+   },
+   {
+    "mark": "R5",
+    "x": 11700.0,
+    "y": 11800.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "B2",
+    "tile": "AT20"
+   },
+   {
+    "mark": "R5",
+    "x": 11700.0,
+    "y": 11800.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "B2",
+    "tile": "AT20"
+   },
+   {
+    "mark": "R5",
+    "x": 18900.0,
+    "y": 10000.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "B3",
+    "tile": "BF17"
+   },
+   {
+    "mark": "R5",
+    "x": 4500.0,
+    "y": 15400.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "C1",
+    "tile": "AH26"
+   },
+   {
+    "mark": "R5",
+    "x": 11700.0,
+    "y": 14800.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "C2",
+    "tile": "AT25"
+   },
+   {
+    "mark": "R5",
+    "x": 12100.0,
+    "y": 14800.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "C2",
+    "tile": "AU25"
+   },
+   {
+    "mark": "R5",
+    "x": 19300.0,
+    "y": 15400.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 2,
+    "bay": "C3",
+    "tile": "BG26"
+   },
+   {
+    "mark": "R7",
+    "x": 22500.0,
+    "y": 2806.5,
+    "z": 0.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 3,
+    "bay": "A4",
+    "tile": "BL05"
+   },
+   {
+    "mark": "R7",
+    "x": 22500.0,
+    "y": 6193.5,
+    "z": 0.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 3,
+    "bay": "A4",
+    "tile": "BL11"
+   },
+   {
+    "mark": "R7",
+    "x": 22100.0,
+    "y": 8206.5,
+    "z": 0.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 3,
+    "bay": "B4",
+    "tile": "BK14"
+   },
+   {
+    "mark": "R7",
+    "x": 23100.0,
+    "y": 11593.5,
+    "z": 0.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 3,
+    "bay": "B4",
+    "tile": "BM20"
+   },
+   {
+    "mark": "R7",
+    "x": 22500.0,
+    "y": 13606.5,
+    "z": 0.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 3,
+    "bay": "B4",
+    "tile": "BL23"
+   },
+   {
+    "mark": "R7",
+    "x": 23500.0,
+    "y": 16993.5,
+    "z": 0.0,
+    "condition": "ACCESS-FLOOR",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 3,
+    "bay": "C4",
+    "tile": "BN29"
+   },
+   {
+    "mark": "R1",
+    "x": 25200.0,
+    "y": 1714.3,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BQ03"
+   },
+   {
+    "mark": "R1",
+    "x": 25200.0,
+    "y": 5142.9,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BQ09"
+   },
+   {
+    "mark": "R1",
+    "x": 25200.0,
+    "y": 8571.4,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "B4",
+    "tile": "BQ15"
+   },
+   {
+    "mark": "R1",
+    "x": 25200.0,
+    "y": 15428.6,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BQ26"
+   },
+   {
+    "mark": "R1",
+    "x": 25200.0,
+    "y": 18857.1,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BQ32"
+   },
+   {
+    "mark": "R1",
+    "x": 25200.0,
+    "y": 22285.7,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "D4",
+    "tile": "BQ38"
+   },
+   {
+    "mark": "J1",
+    "x": 1200.0,
+    "y": 2880.0,
+    "z": 2600.0,
+    "condition": "DAMP",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AC05"
+   },
+   {
+    "mark": "J1",
+    "x": 1200.0,
+    "y": 7680.0,
+    "z": 2600.0,
+    "condition": "DAMP",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AC13"
+   },
+   {
+    "mark": "J1",
+    "x": 1200.0,
+    "y": 12480.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AC21"
+   },
+   {
+    "mark": "J1",
+    "x": 1200.0,
+    "y": 17280.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AC29"
+   },
+   {
+    "mark": "J1",
+    "x": 1200.0,
+    "y": 22080.0,
+    "z": 2600.0,
+    "condition": "RATED-2HR",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "D1",
+    "tile": "AC37"
+   },
+   {
+    "mark": "P1",
+    "x": 1200.0,
+    "y": 2500.0,
+    "z": 2600.0,
+    "condition": "DAMP",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AC05"
+   },
+   {
+    "mark": "P1",
+    "x": 25800.0,
+    "y": 2500.0,
+    "z": 2600.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BR05"
+   },
+   {
+    "mark": "ZZ",
+    "x": 25200.0,
+    "y": 5280.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BQ09"
+   },
+   {
+    "mark": "ZZ",
+    "x": 25200.0,
+    "y": 18720.0,
+    "z": 460.0,
+    "condition": "DRY-STUD",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "C4",
+    "tile": "BQ32"
+   },
+   {
+    "mark": "D1",
+    "x": 1200.0,
+    "y": 1650.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "ELEC",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AC03"
+   },
+   {
+    "mark": "D1",
+    "x": 9600.0,
+    "y": 1650.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AQ03"
+   },
+   {
+    "mark": "D1",
+    "x": 17400.0,
+    "y": 1650.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BD03"
+   },
+   {
+    "mark": "D1",
+    "x": 25800.0,
+    "y": 1650.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "enlarged",
+    "sheet": "E-231",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 0,
+    "bay": "A4",
+    "tile": "BR03"
+   },
+   {
+    "mark": "D1",
+    "x": 3900.0,
+    "y": 4200.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AG08"
+   },
+   {
+    "mark": "D1",
+    "x": 8300.0,
+    "y": 4200.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AN08"
+   },
+   {
+    "mark": "D1",
+    "x": 14100.0,
+    "y": 4200.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AX08"
+   },
+   {
+    "mark": "D1",
+    "x": 18900.0,
+    "y": 4200.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BF08"
+   },
+   {
+    "mark": "D1",
+    "x": 3900.0,
+    "y": 7200.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AG13"
+   },
+   {
+    "mark": "D1",
+    "x": 8100.0,
+    "y": 7200.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AN13"
+   },
+   {
+    "mark": "D1",
+    "x": 14100.0,
+    "y": 7200.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A2",
+    "tile": "AX13"
+   },
+   {
+    "mark": "D1",
+    "x": 18900.0,
+    "y": 7200.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A3",
+    "tile": "BF13"
+   },
+   {
+    "mark": "D1",
+    "x": 3900.0,
+    "y": 9600.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AG17"
+   },
+   {
+    "mark": "D1",
+    "x": 8100.0,
+    "y": 9600.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AN17"
+   },
+   {
+    "mark": "D1",
+    "x": 10500.0,
+    "y": 9600.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AR17"
+   },
+   {
+    "mark": "D1",
+    "x": 18500.0,
+    "y": 9600.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B3",
+    "tile": "BE17"
+   },
+   {
+    "mark": "D1",
+    "x": 4500.0,
+    "y": 12600.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B1",
+    "tile": "AH22"
+   },
+   {
+    "mark": "D1",
+    "x": 9100.0,
+    "y": 12600.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AP22"
+   },
+   {
+    "mark": "D1",
+    "x": 14700.0,
+    "y": 12600.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B2",
+    "tile": "AY22"
+   },
+   {
+    "mark": "D1",
+    "x": 18900.0,
+    "y": 12600.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "B3",
+    "tile": "BF22"
+   },
+   {
+    "mark": "D1",
+    "x": 3900.0,
+    "y": 15000.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C1",
+    "tile": "AG26"
+   },
+   {
+    "mark": "D1",
+    "x": 8100.0,
+    "y": 15000.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AN26"
+   },
+   {
+    "mark": "D1",
+    "x": 14100.0,
+    "y": 15000.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AX26"
+   },
+   {
+    "mark": "D1",
+    "x": 18900.0,
+    "y": 15000.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "BF26"
+   },
+   {
+    "mark": "D1",
+    "x": 8100.0,
+    "y": 18000.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C2",
+    "tile": "AN31"
+   },
+   {
+    "mark": "D1",
+    "x": 15100.0,
+    "y": 18000.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "AZ31"
+   },
+   {
+    "mark": "D1",
+    "x": 19300.0,
+    "y": 18000.0,
+    "z": -3.0,
+    "condition": "CEILING",
+    "source": "drawn",
+    "sheet": "E-211",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "C3",
+    "tile": "BG31"
+   },
+   {
+    "mark": "R2",
+    "x": 3375.0,
+    "y": 350.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "addendum_add",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AF01"
+   },
+   {
+    "mark": "R2",
+    "x": 4346.0,
+    "y": 1780.0,
+    "z": 460.0,
+    "condition": "DRY-MASONRY",
+    "source": "addendum_add",
+    "sheet": "E-201",
+    "also_on": "",
+    "room": "HALL",
+    "note": 0,
+    "bay": "A1",
+    "tile": "AH03"
+   },
+   {
+    "mark": "F1",
+    "x": 2150.0,
+    "y": 2400.0,
+    "z": 2286.0,
+    "condition": "RATED-2HR",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 4,
+    "bay": "A1",
+    "tile": "AD05"
+   },
+   {
+    "mark": "F1",
+    "x": 2150.0,
+    "y": 21600.0,
+    "z": 2286.0,
+    "condition": "RATED-2HR",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "HALL",
+    "note": 4,
+    "bay": "C1",
+    "tile": "AD37"
+   },
+   {
+    "mark": "F1",
+    "x": 350.0,
+    "y": 4000.0,
+    "z": 2286.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "VEST",
+    "note": 4,
+    "bay": "A1",
+    "tile": "AA07"
+   },
+   {
+    "mark": "F1",
+    "x": 26650.0,
+    "y": 12000.0,
+    "z": 2286.0,
+    "condition": "DRY-STUD",
+    "source": "keynote",
+    "sheet": "",
+    "also_on": "",
+    "room": "PDUG",
+    "note": 4,
+    "bay": "B4",
+    "tile": "BS21"
+   }
+  ],
+  "counts": {
+   "R1": 51,
+   "R2": 8,
+   "R4": 6,
+   "R5": 32,
+   "R3": 8,
+   "R6": 4,
+   "J1": 38,
+   "P1": 7,
+   "F2": 4,
+   "F3": 3,
+   "F4": 6,
+   "F5": 30,
+   "F1": 12,
+   "R7": 6,
+   "D1": 27
+  },
+  "pairs": [
+   {
+    "mark": "D1",
+    "condition": "CEILING",
+    "count": 27,
+    "assemblies": [
+     {
+      "INS-DUCT-DET": 1
+     },
+     {
+      "INS-DUCT-DET": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "INS-DUCT-DET": 1,
+      "BOX-4SQ-21": 1
+     }
+    ]
+   },
+   {
+    "mark": "F1",
+    "condition": "DRY-MASONRY",
+    "count": 8,
+    "assemblies": [
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-MAS-4KO": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-MAS-6KO": 1
+     }
+    ]
+   },
+   {
+    "mark": "F1",
+    "condition": "DRY-STUD",
+    "count": 2,
+    "assemblies": [
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "F1",
+    "condition": "RATED-2HR",
+    "count": 2,
+    "assemblies": [
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-15": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-21": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-STROBE-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     }
+    ]
+   },
+   {
+    "mark": "F2",
+    "condition": "DAMP",
+    "count": 1,
+    "assemblies": [
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "F2",
+    "condition": "DRY-STUD",
+    "count": 1,
+    "assemblies": [
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "F2",
+    "condition": "RATED-2HR",
+    "count": 2,
+    "assemblies": [
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-15": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-21": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-BRKT": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-HS-24": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-15": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-21": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-BS-120": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     }
+    ]
+   },
+   {
+    "mark": "F3",
+    "condition": "DRY-STUD",
+    "count": 1,
+    "assemblies": [
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "F3",
+    "condition": "RATED-2HR",
+    "count": 2,
+    "assemblies": [
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-15": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-21": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-BRKT": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "APP-PULL": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     }
+    ]
+   },
+   {
+    "mark": "F4",
+    "condition": "CEILING",
+    "count": 6,
+    "assemblies": [
+     {
+      "DET-PHOTO": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "DET-PHOTO": 1,
+      "BOX-4SQ-21": 1
+     }
+    ]
+   },
+   {
+    "mark": "F5",
+    "condition": "ACCESS-FLOOR",
+    "count": 30,
+    "assemblies": [
+     {
+      "DET-PHOTO-UF": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "DET-PHOTO-UF": 1,
+      "BOX-4SQ-21": 1
+     }
+    ]
+   },
+   {
+    "mark": "J1",
+    "condition": "DAMP",
+    "count": 2,
+    "assemblies": [
+     {
+      "BOX-4SQ-15": 1,
+      "CVR-4SQ-BLANK": 1
+     },
+     {
+      "BOX-4SQ-21": 1,
+      "CVR-4SQ-BLANK": 1
+     },
+     {
+      "BOX-4SQ-BRKT": 1,
+      "CVR-4SQ-BLANK": 1
+     }
+    ]
+   },
+   {
+    "mark": "J1",
+    "condition": "DRY-MASONRY",
+    "count": 18,
+    "assemblies": [
+     {
+      "BOX-MAS-4KO": 1,
+      "CVR-4SQ-BLANK": 1
+     },
+     {
+      "BOX-MAS-6KO": 1,
+      "CVR-4SQ-BLANK": 1
+     }
+    ]
+   },
+   {
+    "mark": "J1",
+    "condition": "DRY-STUD",
+    "count": 5,
+    "assemblies": [
+     {
+      "BOX-4SQ-15": 1,
+      "CVR-4SQ-BLANK": 1
+     },
+     {
+      "BOX-4SQ-21": 1,
+      "CVR-4SQ-BLANK": 1
+     },
+     {
+      "BOX-4SQ-BRKT": 1,
+      "CVR-4SQ-BLANK": 1
+     }
+    ]
+   },
+   {
+    "mark": "J1",
+    "condition": "RATED-2HR",
+    "count": 13,
+    "assemblies": [
+     {
+      "BOX-4SQ-15": 1,
+      "CVR-4SQ-BLANK": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "BOX-4SQ-21": 1,
+      "CVR-4SQ-BLANK": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "BOX-4SQ-BRKT": 1,
+      "CVR-4SQ-BLANK": 1,
+      "ACC-FIRESTOP-PAD": 1
+     }
+    ]
+   },
+   {
+    "mark": "P1",
+    "condition": "DAMP",
+    "count": 3,
+    "assemblies": [
+     {
+      "BOX-PULL-12": 1
+     },
+     {
+      "BOX-PULL-12-HC": 1
+     }
+    ]
+   },
+   {
+    "mark": "P1",
+    "condition": "DRY-STUD",
+    "count": 3,
+    "assemblies": [
+     {
+      "BOX-PULL-12": 1
+     },
+     {
+      "BOX-PULL-12-HC": 1
+     }
+    ]
+   },
+   {
+    "mark": "P1",
+    "condition": "RATED-2HR",
+    "count": 1,
+    "assemblies": [
+     {
+      "BOX-PULL-12": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "BOX-PULL-12-HC": 1,
+      "ACC-FIRESTOP-PAD": 1
+     }
+    ]
+   },
+   {
+    "mark": "R1",
+    "condition": "DAMP",
+    "count": 3,
+    "assemblies": [
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "R1",
+    "condition": "DRY-MASONRY",
+    "count": 19,
+    "assemblies": [
+     {
+      "DEV-DUP-20": 1,
+      "BOX-MAS-4KO": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-MAS-6KO": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-MAS-4KO": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-MAS-6KO": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-MAS-4KO": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-MAS-6KO": 1
+     }
+    ]
+   },
+   {
+    "mark": "R1",
+    "condition": "DRY-STUD",
+    "count": 19,
+    "assemblies": [
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "R1",
+    "condition": "RATED-2HR",
+    "count": 10,
+    "assemblies": [
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1,
+      "ACC-FIRESTOP-PAD": 1
+     },
+     {
+      "DEV-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-FIRESTOP-PAD": 1
+     }
+    ]
+   },
+   {
+    "mark": "R2",
+    "condition": "DRY-MASONRY",
+    "count": 2,
+    "assemblies": [
+     {
+      "DEV-DUP-20": 2,
+      "BOX-MAS-4KO": 1
+     },
+     {
+      "DEV-DUP-20": 2,
+      "BOX-MAS-6KO": 1
+     },
+     {
+      "DEV-DUP-20-HD": 2,
+      "BOX-MAS-4KO": 1
+     },
+     {
+      "DEV-DUP-20-HD": 2,
+      "BOX-MAS-6KO": 1
+     }
+    ]
+   },
+   {
+    "mark": "R2",
+    "condition": "DRY-STUD",
+    "count": 6,
+    "assemblies": [
+     {
+      "DEV-DUP-20": 2,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20": 2,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20": 2,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20": 2,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20": 2,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20": 2,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20-HD": 2,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20-HD": 2,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20-HD": 2,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20-HD": 2,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20-HD": 2,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20-HD": 2,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "R3",
+    "condition": "DAMP",
+    "count": 1,
+    "assemblies": [
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "R3",
+    "condition": "DRY-STUD",
+    "count": 7,
+    "assemblies": [
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "R4",
+    "condition": "IG",
+    "count": 6,
+    "assemblies": [
+     {
+      "DEV-IG-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1,
+      "ACC-IG-CONDUCTOR": 1
+     },
+     {
+      "DEV-IG-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-IG-CONDUCTOR": 1
+     },
+     {
+      "DEV-IG-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1,
+      "ACC-IG-CONDUCTOR": 1
+     },
+     {
+      "DEV-IG-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-IG-CONDUCTOR": 1
+     },
+     {
+      "DEV-IG-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1,
+      "ACC-IG-CONDUCTOR": 1
+     },
+     {
+      "DEV-IG-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1,
+      "ACC-IG-CONDUCTOR": 1
+     }
+    ]
+   },
+   {
+    "mark": "R5",
+    "condition": "DAMP",
+    "count": 4,
+    "assemblies": [
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-15": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-21": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-BRKT": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "R5",
+    "condition": "DRY-STUD",
+    "count": 28,
+    "assemblies": [
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-GFCI-TR-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "R6",
+    "condition": "EMERGENCY",
+    "count": 4,
+    "assemblies": [
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-15": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-21": 1,
+      "RING-1G-ADJ": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-58": 1
+     },
+     {
+      "DEV-DUP-20-HD": 1,
+      "BOX-4SQ-BRKT": 1,
+      "RING-1G-ADJ": 1
+     }
+    ]
+   },
+   {
+    "mark": "R7",
+    "condition": "ACCESS-FLOOR",
+    "count": 6,
+    "assemblies": [
+     {
+      "DEV-DUP-20": 1,
+      "BOX-FLOOR-2G": 1
+     },
+     {
+      "BOX-FLOOR-2G": 1
+     },
+     {
+      "DEV-DUP-20": 1,
+      "BOX-FLOOR-2G-OG": 1
+     },
+     {
+      "BOX-FLOOR-2G-OG": 1
+     }
+    ]
+   }
+  ],
+  "by_sheet": {
+   "E-231|R1": 22,
+   "E-204|R1": 4,
+   "E-203|R1": 4,
+   "E-202|R1": 14,
+   "E-201|R1": 7,
+   "E-231|R2": 6,
+   "E-202|R4": 4,
+   "E-231|R4": 2,
+   "E-201|R5": 4,
+   "E-231|R3": 8,
+   "E-201|R6": 1,
+   "E-203|R6": 1,
+   "E-231|R6": 2,
+   "E-203|J1": 7,
+   "E-204|J1": 8,
+   "E-201|J1": 11,
+   "E-202|J1": 7,
+   "E-201|P1": 1,
+   "E-203|P1": 1,
+   "E-202|P1": 1,
+   "E-231|P1": 4,
+   "E-211|F2": 1,
+   "E-231|F2": 3,
+   "E-211|F3": 2,
+   "E-231|F3": 1,
+   "E-211|F4": 6,
+   "E-211|F5": 25,
+   "E-231|F5": 5,
+   "KEYNOTE|F1": 12,
+   "KEYNOTE|R5": 28,
+   "KEYNOTE|R7": 6,
+   "E-231|J1": 5,
+   "E-231|D1": 2,
+   "E-211|D1": 25,
+   "E-201|R2": 2
+  },
+  "by_bay": [
+   [
+    "E-201",
+    "J1",
+    "A1",
+    "RATED-2HR",
+    2
+   ],
+   [
+    "E-201",
+    "J1",
+    "A2",
+    "DRY-MASONRY",
+    3
+   ],
+   [
+    "E-201",
+    "J1",
+    "B1",
+    "RATED-2HR",
+    2
+   ],
+   [
+    "E-201",
+    "J1",
+    "B2",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "E-201",
+    "J1",
+    "B2",
+    "RATED-2HR",
+    3
+   ],
+   [
+    "E-201",
+    "P1",
+    "A1",
+    "DAMP",
+    1
+   ],
+   [
+    "E-201",
+    "R1",
+    "A2",
+    "DRY-MASONRY",
+    3
+   ],
+   [
+    "E-201",
+    "R1",
+    "B1",
+    "RATED-2HR",
+    2
+   ],
+   [
+    "E-201",
+    "R1",
+    "B2",
+    "RATED-2HR",
+    2
+   ],
+   [
+    "E-201",
+    "R2",
+    "A1",
+    "DRY-MASONRY",
+    2
+   ],
+   [
+    "E-201",
+    "R5",
+    "A1",
+    "DAMP",
+    3
+   ],
+   [
+    "E-201",
+    "R5",
+    "B1",
+    "DAMP",
+    1
+   ],
+   [
+    "E-201",
+    "R6",
+    "A1",
+    "EMERGENCY",
+    1
+   ],
+   [
+    "E-202",
+    "J1",
+    "A3",
+    "DRY-MASONRY",
+    3
+   ],
+   [
+    "E-202",
+    "J1",
+    "B3",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "E-202",
+    "J1",
+    "B3",
+    "DRY-STUD",
+    3
+   ],
+   [
+    "E-202",
+    "P1",
+    "B4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-202",
+    "R1",
+    "A2",
+    "DRY-MASONRY",
+    2
+   ],
+   [
+    "E-202",
+    "R1",
+    "A3",
+    "DRY-MASONRY",
+    3
+   ],
+   [
+    "E-202",
+    "R1",
+    "A4",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "E-202",
+    "R1",
+    "A4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-202",
+    "R1",
+    "B2",
+    "DRY-MASONRY",
+    2
+   ],
+   [
+    "E-202",
+    "R1",
+    "B3",
+    "DRY-STUD",
+    3
+   ],
+   [
+    "E-202",
+    "R1",
+    "B4",
+    "DRY-STUD",
+    2
+   ],
+   [
+    "E-202",
+    "R4",
+    "A4",
+    "IG",
+    3
+   ],
+   [
+    "E-202",
+    "R4",
+    "B4",
+    "IG",
+    1
+   ],
+   [
+    "E-203",
+    "J1",
+    "C1",
+    "RATED-2HR",
+    2
+   ],
+   [
+    "E-203",
+    "J1",
+    "C2",
+    "DRY-MASONRY",
+    3
+   ],
+   [
+    "E-203",
+    "J1",
+    "C2",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-203",
+    "J1",
+    "D2",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "E-203",
+    "P1",
+    "C1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-203",
+    "R1",
+    "C1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-203",
+    "R1",
+    "C2",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-203",
+    "R1",
+    "D1",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "E-203",
+    "R1",
+    "D2",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "E-203",
+    "R6",
+    "D1",
+    "EMERGENCY",
+    1
+   ],
+   [
+    "E-204",
+    "J1",
+    "C3",
+    "DRY-MASONRY",
+    4
+   ],
+   [
+    "E-204",
+    "J1",
+    "C3",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-204",
+    "J1",
+    "C4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-204",
+    "J1",
+    "D3",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "E-204",
+    "J1",
+    "D4",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "E-204",
+    "R1",
+    "C2",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "E-204",
+    "R1",
+    "C3",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-204",
+    "R1",
+    "C4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-204",
+    "R1",
+    "D3",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "E-211",
+    "D1",
+    "A1",
+    "CEILING",
+    2
+   ],
+   [
+    "E-211",
+    "D1",
+    "A2",
+    "CEILING",
+    5
+   ],
+   [
+    "E-211",
+    "D1",
+    "A3",
+    "CEILING",
+    3
+   ],
+   [
+    "E-211",
+    "D1",
+    "B1",
+    "CEILING",
+    2
+   ],
+   [
+    "E-211",
+    "D1",
+    "B2",
+    "CEILING",
+    4
+   ],
+   [
+    "E-211",
+    "D1",
+    "B3",
+    "CEILING",
+    2
+   ],
+   [
+    "E-211",
+    "D1",
+    "C1",
+    "CEILING",
+    1
+   ],
+   [
+    "E-211",
+    "D1",
+    "C2",
+    "CEILING",
+    3
+   ],
+   [
+    "E-211",
+    "D1",
+    "C3",
+    "CEILING",
+    3
+   ],
+   [
+    "E-211",
+    "F2",
+    "C1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-211",
+    "F3",
+    "A1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-211",
+    "F3",
+    "C1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-211",
+    "F4",
+    "A1",
+    "CEILING",
+    1
+   ],
+   [
+    "E-211",
+    "F4",
+    "A2",
+    "CEILING",
+    1
+   ],
+   [
+    "E-211",
+    "F4",
+    "A4",
+    "CEILING",
+    1
+   ],
+   [
+    "E-211",
+    "F4",
+    "C1",
+    "CEILING",
+    1
+   ],
+   [
+    "E-211",
+    "F4",
+    "C2",
+    "CEILING",
+    1
+   ],
+   [
+    "E-211",
+    "F4",
+    "C4",
+    "CEILING",
+    1
+   ],
+   [
+    "E-211",
+    "F5",
+    "A1",
+    "ACCESS-FLOOR",
+    4
+   ],
+   [
+    "E-211",
+    "F5",
+    "A2",
+    "ACCESS-FLOOR",
+    2
+   ],
+   [
+    "E-211",
+    "F5",
+    "A3",
+    "ACCESS-FLOOR",
+    4
+   ],
+   [
+    "E-211",
+    "F5",
+    "B1",
+    "ACCESS-FLOOR",
+    2
+   ],
+   [
+    "E-211",
+    "F5",
+    "B2",
+    "ACCESS-FLOOR",
+    1
+   ],
+   [
+    "E-211",
+    "F5",
+    "B3",
+    "ACCESS-FLOOR",
+    2
+   ],
+   [
+    "E-211",
+    "F5",
+    "C1",
+    "ACCESS-FLOOR",
+    4
+   ],
+   [
+    "E-211",
+    "F5",
+    "C2",
+    "ACCESS-FLOOR",
+    2
+   ],
+   [
+    "E-211",
+    "F5",
+    "C3",
+    "ACCESS-FLOOR",
+    4
+   ],
+   [
+    "E-231",
+    "D1",
+    "A1",
+    "CEILING",
+    1
+   ],
+   [
+    "E-231",
+    "D1",
+    "A4",
+    "CEILING",
+    1
+   ],
+   [
+    "E-231",
+    "F2",
+    "A1",
+    "DAMP",
+    1
+   ],
+   [
+    "E-231",
+    "F2",
+    "B1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-231",
+    "F2",
+    "B4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-231",
+    "F3",
+    "B4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-231",
+    "F5",
+    "A4",
+    "ACCESS-FLOOR",
+    2
+   ],
+   [
+    "E-231",
+    "F5",
+    "B4",
+    "ACCESS-FLOOR",
+    1
+   ],
+   [
+    "E-231",
+    "F5",
+    "C4",
+    "ACCESS-FLOOR",
+    2
+   ],
+   [
+    "E-231",
+    "J1",
+    "A1",
+    "DAMP",
+    1
+   ],
+   [
+    "E-231",
+    "J1",
+    "B1",
+    "DAMP",
+    1
+   ],
+   [
+    "E-231",
+    "J1",
+    "B1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-231",
+    "J1",
+    "C1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-231",
+    "J1",
+    "D1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-231",
+    "P1",
+    "A1",
+    "DAMP",
+    2
+   ],
+   [
+    "E-231",
+    "P1",
+    "A4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-231",
+    "P1",
+    "B4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-231",
+    "R1",
+    "A1",
+    "DAMP",
+    3
+   ],
+   [
+    "E-231",
+    "R1",
+    "A4",
+    "DRY-MASONRY",
+    2
+   ],
+   [
+    "E-231",
+    "R1",
+    "A4",
+    "DRY-STUD",
+    2
+   ],
+   [
+    "E-231",
+    "R1",
+    "B1",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-231",
+    "R1",
+    "B1",
+    "RATED-2HR",
+    3
+   ],
+   [
+    "E-231",
+    "R1",
+    "B4",
+    "DRY-STUD",
+    2
+   ],
+   [
+    "E-231",
+    "R1",
+    "C1",
+    "DRY-STUD",
+    2
+   ],
+   [
+    "E-231",
+    "R1",
+    "C1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "E-231",
+    "R1",
+    "C4",
+    "DRY-STUD",
+    4
+   ],
+   [
+    "E-231",
+    "R1",
+    "D4",
+    "DRY-MASONRY",
+    2
+   ],
+   [
+    "E-231",
+    "R2",
+    "A4",
+    "DRY-STUD",
+    2
+   ],
+   [
+    "E-231",
+    "R2",
+    "B4",
+    "DRY-STUD",
+    3
+   ],
+   [
+    "E-231",
+    "R2",
+    "C4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-231",
+    "R3",
+    "A1",
+    "DAMP",
+    1
+   ],
+   [
+    "E-231",
+    "R3",
+    "A4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-231",
+    "R3",
+    "B1",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-231",
+    "R3",
+    "B4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "E-231",
+    "R3",
+    "C1",
+    "DRY-STUD",
+    2
+   ],
+   [
+    "E-231",
+    "R3",
+    "C4",
+    "DRY-STUD",
+    2
+   ],
+   [
+    "E-231",
+    "R4",
+    "B4",
+    "IG",
+    1
+   ],
+   [
+    "E-231",
+    "R4",
+    "C4",
+    "IG",
+    1
+   ],
+   [
+    "E-231",
+    "R6",
+    "A1",
+    "EMERGENCY",
+    1
+   ],
+   [
+    "E-231",
+    "R6",
+    "B4",
+    "EMERGENCY",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "A1",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "A1",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "A1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "A2",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "A3",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "A4",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "B4",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "C1",
+    "RATED-2HR",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "D1",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "D2",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "D3",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "F1",
+    "D4",
+    "DRY-MASONRY",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "R5",
+    "A1",
+    "DRY-STUD",
+    4
+   ],
+   [
+    "KEYNOTE",
+    "R5",
+    "A2",
+    "DRY-STUD",
+    7
+   ],
+   [
+    "KEYNOTE",
+    "R5",
+    "A3",
+    "DRY-STUD",
+    3
+   ],
+   [
+    "KEYNOTE",
+    "R5",
+    "A4",
+    "DRY-STUD",
+    2
+   ],
+   [
+    "KEYNOTE",
+    "R5",
+    "B1",
+    "DRY-STUD",
+    2
+   ],
+   [
+    "KEYNOTE",
+    "R5",
+    "B2",
+    "DRY-STUD",
+    4
+   ],
+   [
+    "KEYNOTE",
+    "R5",
+    "B3",
+    "DRY-STUD",
+    2
+   ],
+   [
+    "KEYNOTE",
+    "R5",
+    "C1",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "R5",
+    "C2",
+    "DRY-STUD",
+    2
+   ],
+   [
+    "KEYNOTE",
+    "R5",
+    "C3",
+    "DRY-STUD",
+    1
+   ],
+   [
+    "KEYNOTE",
+    "R7",
+    "A4",
+    "ACCESS-FLOOR",
+    2
+   ],
+   [
+    "KEYNOTE",
+    "R7",
+    "B4",
+    "ACCESS-FLOOR",
+    3
+   ],
+   [
+    "KEYNOTE",
+    "R7",
+    "C4",
+    "ACCESS-FLOOR",
+    1
+   ]
+  ],
+  "miss": {
+   "double_overlap": {
+    "R1": 60,
+    "R2": 8,
+    "R4": 7,
+    "R5": 32,
+    "R3": 8,
+    "R6": 4,
+    "J1": 50,
+    "P1": 7,
+    "F2": 4,
+    "F3": 3,
+    "F4": 6,
+    "F5": 30,
+    "F1": 12,
+    "R7": 6,
+    "ZZ": 2,
+    "D1": 27
+   },
+   "no_keynotes": {
+    "R1": 51,
+    "R2": 8,
+    "R4": 6,
+    "R5": 4,
+    "R3": 8,
+    "R6": 4,
+    "J1": 38,
+    "P1": 7,
+    "F2": 4,
+    "F3": 3,
+    "F4": 6,
+    "F5": 30,
+    "ZZ": 2,
+    "D1": 27
+   },
+   "no_enlarged": {
+    "R1": 29,
+    "R4": 4,
+    "R5": 32,
+    "R6": 2,
+    "J1": 33,
+    "P1": 3,
+    "F2": 1,
+    "F3": 2,
+    "F4": 6,
+    "F5": 25,
+    "F1": 12,
+    "R7": 6,
+    "D1": 25,
+    "R2": 2
+   },
+   "stale_issue": {
+    "R1": 55,
+    "R2": 6,
+    "R4": 6,
+    "R5": 32,
+    "R3": 8,
+    "R6": 4,
+    "J1": 38,
+    "P1": 7,
+    "F2": 4,
+    "F3": 3,
+    "F4": 6,
+    "F5": 30,
+    "F1": 12,
+    "R7": 6,
+    "ZZ": 2,
+    "D1": 27
+   },
+   "drawn_only": {
+    "R1": 29,
+    "R4": 4,
+    "R5": 4,
+    "R6": 2,
+    "J1": 33,
+    "P1": 3,
+    "F2": 1,
+    "F3": 2,
+    "F4": 6,
+    "F5": 25,
+    "D1": 25,
+    "R2": 2
+   }
+  },
+  "descriptions": {
+   "R1": "RECEPTACLE, DUPLEX, 20 A, 125 V, WALL-MOUNTED",
+   "R2": "RECEPTACLE, QUADRAPLEX, 20 A, 125 V, WALL-MOUNTED",
+   "R3": "RECEPTACLE, DUPLEX, GROUND-FAULT CIRCUIT INTERRUPTER, 20 A",
+   "R4": "RECEPTACLE, DUPLEX, ISOLATED GROUND, 20 A, 125 V",
+   "R5": "RECEPTACLE, DUPLEX, WEATHER-RESISTANT, WITH EXTRA-DUTY WHILE-IN-USE COVER",
+   "R6": "RECEPTACLE, DUPLEX, EMERGENCY BRANCH, 20 A, 125 V",
+   "R7": "BOX, OUTLET, FLOOR, TWO-GANG, IN ACCESS FLOOR",
+   "R8": "RECEPTACLE, SINGLE, 50 A, 250 V, WALL-MOUNTED",
+   "J1": "BOX, JUNCTION, 100 MM SQUARE, CONCEALED",
+   "P1": "BOX, PULL, 300 X 300 X 150 MM, SURFACE",
+   "F1": "APPLIANCE, NOTIFICATION, VISIBLE, WALL-MOUNTED",
+   "F2": "APPLIANCE, NOTIFICATION, AUDIBLE-VISIBLE, WALL-MOUNTED",
+   "F3": "STATION, MANUAL, FIRE ALARM, WALL-MOUNTED",
+   "F4": "DETECTOR, SMOKE, PHOTOELECTRIC, CEILING-MOUNTED",
+   "F5": "DETECTOR, SMOKE, PHOTOELECTRIC, IN ACCESS FLOOR",
+   "F6": "DETECTOR, SMOKE, PROJECTED BEAM, WALL-MOUNTED",
+   "D1": "DETECTOR, SMOKE, DUCT, FURNISHED UNDER DIVISION 23"
+  },
+  "mount_mm": {
+   "R1": 460.0,
+   "R2": 460.0,
+   "R3": 460.0,
+   "R4": 460.0,
+   "R5": 460.0,
+   "R6": 460.0,
+   "R7": 0.0,
+   "R8": 1200.0,
+   "J1": 2600.0,
+   "P1": 2600.0,
+   "F1": 2286.0,
+   "F2": 2286.0,
+   "F3": 1067.0,
+   "F4": -1.0,
+   "F5": -2.0,
+   "F6": 2286.0,
+   "D1": -3.0
+  },
+  "catalogue": [
+   {
+    "id": "ACC-FIRESTOP-PAD",
+    "desc": "PAD, FIRESTOP, INTUMESCENT, OUTLET BOX",
+    "mfr": "3M CO. - ELECTRICAL MARK",
+    "part": "PT4SD",
+    "kind": "accessory",
+    "listed": [
+     "RATED-ASSEMBLY",
+     "FIRESTOP"
+    ],
+    "pack": 1,
+    "carton": 10,
+    "breaks": [
+     1,
+     24,
+     200
+    ],
+    "rates": [
+     104.99,
+     94.06,
+     86.77
+    ],
+    "ours": false
+   },
+   {
+    "id": "ACC-IG-CONDUCTOR",
+    "desc": "CONDUCTOR, INSULATED EQUIPMENT GROUNDING, PER DEVICE",
+    "mfr": "(project allowance)",
+    "part": "\u2014",
+    "kind": "accessory",
+    "listed": [
+     "ISOLATED-GROUND"
+    ],
+    "pack": 1,
+    "carton": 10,
+    "breaks": [
+     1,
+     3,
+     24
+    ],
+    "rates": [
+     3.75,
+     3.36,
+     3.1
+    ],
+    "ours": true
+   },
+   {
+    "id": "APP-BS-120",
+    "desc": "APPLIANCE, NOTIFICATION, BUZZER-STROBE, 120 V AC",
+    "mfr": "EDWARDS COMPANY, INC.",
+    "part": "7007B-N5",
+    "kind": "appliance",
+    "listed": [
+     "FIRE-ALARM",
+     "AUDIBLE-VISIBLE"
+    ],
+    "pack": 1,
+    "carton": 1,
+    "breaks": [
+     1,
+     2,
+     20
+    ],
+    "rates": [
+     74.03,
+     70.06,
+     67.42
+    ],
+    "ours": false
+   },
+   {
+    "id": "APP-HS-24",
+    "desc": "APPLIANCE, NOTIFICATION, HORN-STROBE, 24 V AC",
+    "mfr": "EDWARDS COMPANY, INC.",
+    "part": "6536-G5",
+    "kind": "appliance",
+    "listed": [
+     "FIRE-ALARM",
+     "AUDIBLE-VISIBLE"
+    ],
+    "pack": 1,
+    "carton": 1,
+    "breaks": [
+     1,
+     2,
+     3
+    ],
+    "rates": [
+     81.64,
+     77.26,
+     74.35
+    ],
+    "ours": false
+   },
+   {
+    "id": "APP-PULL",
+    "desc": "STATION, MANUAL, FIRE ALARM, DOUBLE ACTION",
+    "mfr": "(project allowance)",
+    "part": "\u2014",
+    "kind": "appliance",
+    "listed": [
+     "FIRE-ALARM",
+     "MANUAL-STATION"
+    ],
+    "pack": 1,
+    "carton": 1,
+    "breaks": [
+     1,
+     2,
+     12
+    ],
+    "rates": [
+     85.64,
+     81.06,
+     78.0
+    ],
+    "ours": true
+   },
+   {
+    "id": "APP-STROBE-120",
+    "desc": "APPLIANCE, NOTIFICATION, STROBE, RED, 120 V AC",
+    "mfr": "EDWARDS COMPANY, INC.",
+    "part": "93R-N5",
+    "kind": "appliance",
+    "listed": [
+     "FIRE-ALARM",
+     "VISIBLE"
+    ],
+    "pack": 1,
+    "carton": 1,
+    "breaks": [
+     1,
+     4,
+     36
+    ],
+    "rates": [
+     316.38,
+     299.44,
+     288.14
+    ],
+    "ours": false
+   },
+   {
+    "id": "BOX-4SQ-15",
+    "desc": "BOX, OUTLET, 4 IN SQUARE, 1-1/2 IN DEEP, 1/2 IN KO",
+    "mfr": "RACO INCORPORATED",
+    "part": "190",
+    "kind": "box",
+    "listed": [
+     "DRY"
+    ],
+    "pack": 100,
+    "carton": 25,
+    "breaks": [
+     1,
+     75,
+     750
+    ],
+    "rates": [
+     2.27,
+     1.99,
+     1.81
+    ],
+    "ours": false
+   },
+   {
+    "id": "BOX-4SQ-21",
+    "desc": "BOX, OUTLET, 4 IN SQUARE, 2-1/8 IN DEEP, 1/2 IN PLUS TKO",
+    "mfr": "RACO INCORPORATED",
+    "part": "232",
+    "kind": "box",
+    "listed": [
+     "DRY"
+    ],
+    "pack": 100,
+    "carton": 25,
+    "breaks": [
+     1,
+     25,
+     147
+    ],
+    "rates": [
+     3.98,
+     3.5,
+     3.18
+    ],
+    "ours": false
+   },
+   {
+    "id": "BOX-4SQ-BRKT",
+    "desc": "BOX, OUTLET, 4 IN SQUARE, 30.3 CU IN, BRACKETED",
+    "mfr": "EATON'S CROUSE HINDS",
+    "part": "TP431SSB",
+    "kind": "box",
+    "listed": [
+     "DRY"
+    ],
+    "pack": 100,
+    "carton": 25,
+    "breaks": [
+     1,
+     20,
+     111
+    ],
+    "rates": [
+     24.45,
+     21.5,
+     19.53
+    ],
+    "ours": false
+   },
+   {
+    "id": "BOX-FLOOR-2G",
+    "desc": "BOX, FLOOR, RECESSED, STEEL, TWO-GANG",
+    "mfr": "WIREMOLD CO",
+    "part": "RFB2",
+    "kind": "box",
+    "listed": [
+     "ACCESS-FLOOR"
+    ],
+    "pack": 1,
+    "carton": 1,
+    "breaks": [
+     1,
+     3,
+     24
+    ],
+    "rates": [
+     118.69,
+     104.36,
+     94.8
+    ],
+    "ours": false
+   },
+   {
+    "id": "BOX-FLOOR-2G-OG",
+    "desc": "BOX, FLOOR, RECESSED, ON GRADE, TWO-GANG",
+    "mfr": "WIREMOLD CO",
+    "part": "RFB2-OG",
+    "kind": "box",
+    "listed": [
+     "ACCESS-FLOOR"
+    ],
+    "pack": 1,
+    "carton": 1,
+    "breaks": [
+     1,
+     2,
+     3
+    ],
+    "rates": [
+     137.56,
+     120.94,
+     109.87
+    ],
+    "ours": false
+   },
+   {
+    "id": "BOX-MAS-4KO",
+    "desc": "BOX, MASONRY, 3-1/2 IN DEEP, 4 KO",
+    "mfr": "EATON'S CROUSE HINDS",
+    "part": "TP691",
+    "kind": "box",
+    "listed": [
+     "MASONRY"
+    ],
+    "pack": 100,
+    "carton": 25,
+    "breaks": [
+     1,
+     30,
+     250
+    ],
+    "rates": [
+     25.05,
+     22.02,
+     20.01
+    ],
+    "ours": false
+   },
+   {
+    "id": "BOX-MAS-6KO",
+    "desc": "BOX, MASONRY, 3-1/2 IN DEEP, 6 KO",
+    "mfr": "EATON'S CROUSE HINDS",
+    "part": "TP692",
+    "kind": "box",
+    "listed": [
+     "MASONRY"
+    ],
+    "pack": 100,
+    "carton": 25,
+    "breaks": [
+     1,
+     4,
+     21
+    ],
+    "rates": [
+     31.44,
+     27.65,
+     25.12
+    ],
+    "ours": false
+   },
+   {
+    "id": "BOX-PULL-12",
+    "desc": "BOX, PULL, 12 X 12 X 6 IN, SCREW COVER",
+    "mfr": "HOFFMAN ENCLOSURES",
+    "part": "ASE12X12X6",
+    "kind": "box",
+    "listed": [
+     "DRY"
+    ],
+    "pack": 1,
+    "carton": 1,
+    "breaks": [
+     1,
+     4,
+     30
+    ],
+    "rates": [
+     39.53,
+     34.75,
+     31.57
+    ],
+    "ours": false
+   },
+   {
+    "id": "BOX-PULL-12-HC",
+    "desc": "BOX, PULL, 12 X 12 X 6 IN, HINGED COVER",
+    "mfr": "HOFFMAN ENCLOSURES",
+    "part": "AHE12X12X6",
+    "kind": "box",
+    "listed": [
+     "DRY"
+    ],
+    "pack": 1,
+    "carton": 1,
+    "breaks": [
+     1,
+     5,
+     20
+    ],
+    "rates": [
+     46.32,
+     40.73,
+     37.0
+    ],
+    "ours": false
+   },
+   {
+    "id": "CVR-4SQ-BLANK",
+    "desc": "COVER, 4 IN SQUARE, FLAT BLANK",
+    "mfr": "RACO INCORPORATED",
+    "part": "752",
+    "kind": "cover",
+    "listed": [
+     "DRY"
+    ],
+    "pack": 100,
+    "carton": 10,
+    "breaks": [
+     1,
+     20,
+     200
+    ],
+    "rates": [
+     0.91,
+     0.81,
+     0.74
+    ],
+    "ours": false
+   },
+   {
+    "id": "DET-PHOTO",
+    "desc": "DETECTOR, SMOKE, PHOTOELECTRIC, CEILING, WITH BASE",
+    "mfr": "(project allowance)",
+    "part": "\u2014",
+    "kind": "appliance",
+    "listed": [
+     "FIRE-ALARM",
+     "DETECTOR",
+     "CEILING"
+    ],
+    "pack": 1,
+    "carton": 1,
+    "breaks": [
+     1,
+     3,
+     24
+    ],
+    "rates": [
+     122.98,
+     116.39,
+     112.0
+    ],
+    "ours": true
+   },
+   {
+    "id": "DET-PHOTO-UF",
+    "desc": "DETECTOR, SMOKE, PHOTOELECTRIC, ACCESS FLOOR, WITH BASE",
+    "mfr": "(project allowance)",
+    "part": "\u2014",
+    "kind": "appliance",
+    "listed": [
+     "FIRE-ALARM",
+     "DETECTOR",
+     "ACCESS-FLOOR"
+    ],
+    "pack": 1,
+    "carton": 1,
+    "breaks": [
+     1,
+     15,
+     120
+    ],
+    "rates": [
+     140.54,
+     133.02,
+     128.0
+    ],
+    "ours": true
+   },
+   {
+    "id": "DEV-DUP-20",
+    "desc": "RECEPTACLE, DUPLEX, 20 A 125 V, 5-20R, SPEC GRADE",
+    "mfr": "HUBBELL WIRING DEVICES",
+    "part": "5362W",
+    "kind": "device",
+    "listed": [
+     "DRY",
+     "GENERAL"
+    ],
+    "pack": 1,
+    "carton": 10,
+    "breaks": [
+     1,
+     40,
+     400
+    ],
+    "rates": [
+     5.66,
+     5.18,
+     4.85
+    ],
+    "ours": false
+   },
+   {
+    "id": "DEV-DUP-20-HD",
+    "desc": "RECEPTACLE, DUPLEX, 20 A 125 V, HEAVY DUTY",
+    "mfr": "LEVITON MANUFACTURING",
+    "part": "5380-W",
+    "kind": "device",
+    "listed": [
+     "DRY",
+     "GENERAL"
+    ],
+    "pack": 1,
+    "carton": 10,
+    "breaks": [
+     1,
+     8,
+     42
+    ],
+    "rates": [
+     42.99,
+     39.28,
+     36.81
+    ],
+    "ours": false
+   },
+   {
+    "id": "DEV-GFCI-20",
+    "desc": "RECEPTACLE, DUPLEX, GFCI, 20 A 125 V, WEATHER-RESISTANT",
+    "mfr": "LEVITON MANUFACTURING",
+    "part": "GFNT2-W",
+    "kind": "device",
+    "listed": [
+     "DRY",
+     "DAMP",
+     "WET",
+     "GFCI",
+     "WEATHER-RESISTANT"
+    ],
+    "pack": 1,
+    "carton": 10,
+    "breaks": [
+     1,
+     20,
+     200
+    ],
+    "rates": [
+     21.92,
+     20.03,
+     18.77
+    ],
+    "ours": false
+   },
+   {
+    "id": "DEV-GFCI-TR-20",
+    "desc": "RECEPTACLE, DUPLEX, GFCI, TAMPER-RESISTANT, 20 A",
+    "mfr": "LEVITON MANUFACTURING",
+    "part": "GFTR2-W",
+    "kind": "device",
+    "listed": [
+     "DRY",
+     "DAMP",
+     "WET",
+     "GFCI",
+     "WEATHER-RESISTANT",
+     "TAMPER-RESISTANT"
+    ],
+    "pack": 1,
+    "carton": 10,
+    "breaks": [
+     1,
+     4,
+     20
+    ],
+    "rates": [
+     24.59,
+     22.46,
+     21.05
+    ],
+    "ours": false
+   },
+   {
+    "id": "DEV-IG-20",
+    "desc": "RECEPTACLE, DUPLEX, ISOLATED GROUND, 20 A 125 V, 5-20R",
+    "mfr": "HUBBELL WIRING DEVICES",
+    "part": "IG5362W",
+    "kind": "device",
+    "listed": [
+     "DRY",
+     "ISOLATED-GROUND"
+    ],
+    "pack": 1,
+    "carton": 10,
+    "breaks": [
+     1,
+     3,
+     24
+    ],
+    "rates": [
+     26.54,
+     24.25,
+     22.72
+    ],
+    "ours": false
+   },
+   {
+    "id": "DEV-TR-20",
+    "desc": "RECEPTACLE, DUPLEX, TAMPER-RESISTANT, 20 A 125 V",
+    "mfr": "HUBBELL WIRING DEVICES",
+    "part": "CR20WHITR",
+    "kind": "device",
+    "listed": [
+     "DRY",
+     "TAMPER-RESISTANT"
+    ],
+    "pack": 1,
+    "carton": 10,
+    "breaks": [
+     1,
+     4,
+     21
+    ],
+    "rates": [
+     6.03,
+     5.51,
+     5.16
+    ],
+    "ours": false
+   },
+   {
+    "id": "INS-DUCT-DET",
+    "desc": "INSTALLATION OF DUCT SMOKE DETECTOR FURNISHED UNDER DIVISION 23, INCLUDING WIRING AND INTERLOCK",
+    "mfr": "(project allowance)",
+    "part": "\u2014",
+    "kind": "labour",
+    "listed": [
+     "FIRE-ALARM",
+     "INSTALL-ONLY",
+     "FURNISHED-BY-DIV-23"
+    ],
+    "pack": 1,
+    "carton": 1,
+    "breaks": [
+     1,
+     15,
+     120
+    ],
+    "rates": [
+     101.38,
+     98.15,
+     96.0
+    ],
+    "ours": true
+   },
+   {
+    "id": "RING-1G-58",
+    "desc": "RING, PLASTER, 4 IN SQUARE, 5/8 IN RAISED, ONE DEVICE",
+    "mfr": "RACO INCORPORATED",
+    "part": "768",
+    "kind": "ring",
+    "listed": [
+     "DRY"
+    ],
+    "pack": 100,
+    "carton": 25,
+    "breaks": [
+     1,
+     40,
+     300
+    ],
+    "rates": [
+     1.24,
+     1.09,
+     0.99
+    ],
+    "ours": false
+   },
+   {
+    "id": "RING-1G-ADJ",
+    "desc": "RING, MUD, ONE GANG, ADJUSTABLE",
+    "mfr": "EATON'S CROUSE HINDS",
+    "part": "AMR1",
+    "kind": "ring",
+    "listed": [
+     "DRY"
+    ],
+    "pack": 100,
+    "carton": 25,
+    "breaks": [
+     1,
+     12,
+     72
+    ],
+    "rates": [
+     8.72,
+     7.67,
+     6.97
+    ],
+    "ours": false
+   }
+  ],
+  "price_bands": [
+   1,
+   25,
+   100
+  ],
+  "price_pressure": 0.9,
+  "spare_fraction": 0.05,
+  "back_to_back": [
+   [
+    "F3",
+    3200.0,
+    1500.0,
+    "R5",
+    1200.0,
+    1700.0
+   ],
+   [
+    "F3",
+    3200.0,
+    1500.0,
+    "D1",
+    1200.0,
+    1650.0
+   ]
+  ],
+  "n_devices": 242,
+  "flex": [
+   {
+    "mark": "R1",
+    "sheet": "E-202",
+    "bay": "A3",
+    "x": 19622.0,
+    "y": 7180.0,
+    "default": "DRY-MASONRY",
+    "alt": "DRY-STUD",
+    "margin_mm": 198
+   },
+   {
+    "mark": "J1",
+    "sheet": "E-201",
+    "bay": "B2",
+    "x": 11500.0,
+    "y": 9500.0,
+    "default": "DRY-MASONRY",
+    "alt": "RATED-2HR",
+    "margin_mm": 200
+   },
+   {
+    "mark": "J1",
+    "sheet": "E-203",
+    "bay": "C2",
+    "x": 8040.0,
+    "y": 17900.0,
+    "default": "DRY-MASONRY",
+    "alt": "RATED-2HR",
+    "margin_mm": 140
+   },
+   {
+    "mark": "F2",
+    "sheet": "E-231",
+    "bay": "B1",
+    "x": 1000.0,
+    "y": 13350.0,
+    "default": "RATED-2HR",
+    "alt": "DRY-STUD",
+    "margin_mm": 200
+   },
+   {
+    "mark": "F3",
+    "sheet": "E-211",
+    "bay": "A1",
+    "x": 3200.0,
+    "y": 1500.0,
+    "default": "RATED-2HR",
+    "alt": "DRY-MASONRY",
+    "margin_mm": 100
+   },
+   {
+    "mark": "R1",
+    "sheet": "E-231",
+    "bay": "A4",
+    "x": 25200.0,
+    "y": 1714.3,
+    "default": "DRY-MASONRY",
+    "alt": "DRY-STUD",
+    "margin_mm": 86
+   },
+   {
+    "mark": "R1",
+    "sheet": "E-231",
+    "bay": "D4",
+    "x": 25200.0,
+    "y": 22285.7,
+    "default": "DRY-MASONRY",
+    "alt": "DRY-STUD",
+    "margin_mm": 86
+   }
+  ],
+  "rekey_note": "conditions keyed to the rules stated in the brief (A-102 DAMP areas incl. the entry vestibule; nearest wall otherwise; duct detectors CEILING; keyed-note devices by the wall the note names, else DRY-STUD); ADD-02 additions placed at the deleted positions; near-ties under 300 mm accepted either way (flex). Keyed note 4 on E-211 (one visible notification appliance on the wall at each exit door; A-102 door schedule EGRESS = YES) adds 4 F1, conditioned by the wall each door is in.",
+  "solution": {
+   "n_pairs": 31,
+   "n_cols": 268,
+   "n_items": 27,
+   "n_vars": 457,
+   "n_rows": 274,
+   "B1_lp": 16932.82,
+   "B2_bands": 17826.66,
+   "B3_dual": 17827.22,
+   "milp_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "milp_objective": 17827.22,
+   "choice": {
+    "D1|CEILING": 0,
+    "F1|DRY-MASONRY": 0,
+    "F1|DRY-STUD": 0,
+    "F1|RATED-2HR": 0,
+    "F2|DAMP": 9,
+    "F2|DRY-STUD": 9,
+    "F2|RATED-2HR": 9,
+    "F3|DRY-STUD": 0,
+    "F3|RATED-2HR": 0,
+    "F4|CEILING": 0,
+    "F5|ACCESS-FLOOR": 0,
+    "J1|DAMP": 0,
+    "J1|DRY-MASONRY": 0,
+    "J1|DRY-STUD": 0,
+    "J1|RATED-2HR": 0,
+    "P1|DAMP": 0,
+    "P1|DRY-STUD": 0,
+    "P1|RATED-2HR": 0,
+    "R1|DAMP": 0,
+    "R1|DRY-MASONRY": 0,
+    "R1|DRY-STUD": 0,
+    "R1|RATED-2HR": 0,
+    "R2|DRY-MASONRY": 0,
+    "R2|DRY-STUD": 0,
+    "R3|DAMP": 0,
+    "R3|DRY-STUD": 0,
+    "R4|IG": 0,
+    "R5|DAMP": 0,
+    "R5|DRY-STUD": 0,
+    "R6|EMERGENCY": 0,
+    "R7|ACCESS-FLOOR": 1
+   },
+   "required": {
+    "INS-DUCT-DET": 27,
+    "APP-STROBE-120": 12,
+    "BOX-4SQ-15": 163,
+    "ACC-FIRESTOP-PAD": 30,
+    "APP-BS-120": 4,
+    "APP-PULL": 3,
+    "DET-PHOTO": 6,
+    "DET-PHOTO-UF": 30,
+    "CVR-4SQ-BLANK": 38,
+    "BOX-MAS-4KO": 39,
+    "BOX-PULL-12": 7,
+    "DEV-GFCI-20": 43,
+    "DEV-DUP-20": 68,
+    "RING-1G-58": 80,
+    "DEV-IG-20": 6,
+    "ACC-IG-CONDUCTOR": 6,
+    "BOX-FLOOR-2G": 6
+   },
+   "lines": {
+    "ACC-FIRESTOP-PAD": {
+     "required": 30,
+     "band": 1,
+     "band_label": "24-199",
+     "rate": 94.06,
+     "extended": 2821.8,
+     "carton": 10,
+     "purchased": 40,
+     "spare_units": 10
+    },
+    "ACC-IG-CONDUCTOR": {
+     "required": 6,
+     "band": 1,
+     "band_label": "3-23",
+     "rate": 3.36,
+     "extended": 20.16,
+     "carton": 10,
+     "purchased": 10,
+     "spare_units": 4
+    },
+    "APP-BS-120": {
+     "required": 4,
+     "band": 1,
+     "band_label": "2-19",
+     "rate": 70.06,
+     "extended": 280.24,
+     "carton": 1,
+     "purchased": 5,
+     "spare_units": 1
+    },
+    "APP-PULL": {
+     "required": 3,
+     "band": 1,
+     "band_label": "2-11",
+     "rate": 81.06,
+     "extended": 243.18,
+     "carton": 1,
+     "purchased": 4,
+     "spare_units": 1
+    },
+    "APP-STROBE-120": {
+     "required": 12,
+     "band": 1,
+     "band_label": "4-35",
+     "rate": 299.44,
+     "extended": 3593.28,
+     "carton": 1,
+     "purchased": 13,
+     "spare_units": 1
+    },
+    "BOX-4SQ-15": {
+     "required": 163,
+     "band": 1,
+     "band_label": "75-749",
+     "rate": 1.99,
+     "extended": 324.37,
+     "carton": 25,
+     "purchased": 175,
+     "spare_units": 12
+    },
+    "BOX-FLOOR-2G": {
+     "required": 6,
+     "band": 1,
+     "band_label": "3-23",
+     "rate": 104.36,
+     "extended": 626.16,
+     "carton": 1,
+     "purchased": 7,
+     "spare_units": 1
+    },
+    "BOX-MAS-4KO": {
+     "required": 39,
+     "band": 1,
+     "band_label": "30-249",
+     "rate": 22.02,
+     "extended": 858.78,
+     "carton": 25,
+     "purchased": 50,
+     "spare_units": 11
+    },
+    "BOX-PULL-12": {
+     "required": 7,
+     "band": 1,
+     "band_label": "4-29",
+     "rate": 34.75,
+     "extended": 243.25,
+     "carton": 1,
+     "purchased": 8,
+     "spare_units": 1
+    },
+    "CVR-4SQ-BLANK": {
+     "required": 38,
+     "band": 1,
+     "band_label": "20-199",
+     "rate": 0.81,
+     "extended": 30.78,
+     "carton": 10,
+     "purchased": 40,
+     "spare_units": 2
+    },
+    "DET-PHOTO": {
+     "required": 6,
+     "band": 1,
+     "band_label": "3-23",
+     "rate": 116.39,
+     "extended": 698.34,
+     "carton": 1,
+     "purchased": 7,
+     "spare_units": 1
+    },
+    "DET-PHOTO-UF": {
+     "required": 30,
+     "band": 1,
+     "band_label": "15-119",
+     "rate": 133.02,
+     "extended": 3990.6,
+     "carton": 1,
+     "purchased": 32,
+     "spare_units": 2
+    },
+    "DEV-DUP-20": {
+     "required": 68,
+     "band": 1,
+     "band_label": "40-399",
+     "rate": 5.18,
+     "extended": 352.24,
+     "carton": 10,
+     "purchased": 80,
+     "spare_units": 12
+    },
+    "DEV-GFCI-20": {
+     "required": 43,
+     "band": 1,
+     "band_label": "20-199",
+     "rate": 20.03,
+     "extended": 861.29,
+     "carton": 10,
+     "purchased": 50,
+     "spare_units": 7
+    },
+    "DEV-IG-20": {
+     "required": 6,
+     "band": 1,
+     "band_label": "3-23",
+     "rate": 24.25,
+     "extended": 145.5,
+     "carton": 10,
+     "purchased": 10,
+     "spare_units": 4
+    },
+    "INS-DUCT-DET": {
+     "required": 27,
+     "band": 1,
+     "band_label": "15-119",
+     "rate": 98.15,
+     "extended": 2650.05,
+     "carton": 1,
+     "purchased": 29,
+     "spare_units": 2
+    },
+    "RING-1G-58": {
+     "required": 80,
+     "band": 1,
+     "band_label": "40-299",
+     "rate": 1.09,
+     "extended": 87.2,
+     "carton": 25,
+     "purchased": 100,
+     "spare_units": 20
+    }
+   },
+   "gold_cost": 17827.22,
+   "pairs_off_isolated_cheapest": 0,
+   "corner_cost": 17827.22,
+   "coupling_gain": 0.0,
+   "band_census": {
+    "24-199": 1,
+    "3-23": 4,
+    "2-19": 1,
+    "2-11": 1,
+    "4-35": 1,
+    "75-749": 1,
+    "30-249": 1,
+    "4-29": 1,
+    "20-199": 2,
+    "15-119": 2,
+    "40-399": 1,
+    "40-299": 1
+   },
+   "purchase_total_units": 660,
+   "bound": 16932.82,
+   "bound_kind": "B1_lp",
+   "bound_ratio": 1.05282,
+   "bound_ratios": {
+    "B3_dual": 1.0,
+    "B2_bands": 1.000031,
+    "B1_lp": 1.05282
+   },
+   "bound_attained": [
+    "B3_dual",
+    "B2_bands"
+   ]
+  }
+ },
+ "world_spec": {
+  "hall_seed": 205,
+  "hall_difficulty": 0.4
+ },
+ "notes": [
+  "242 devices, 15 marks, 31 (mark, condition) pairs",
+  "keyed notes fired: [1, 2, 3, 4]; 46 devices exist only as a note",
+  "22 devices in the overlap band; 62 on enlarged plans",
+  "unused legend marks: ['R8', 'F6']; unresolved glyphs: 2"
+ ]
+}

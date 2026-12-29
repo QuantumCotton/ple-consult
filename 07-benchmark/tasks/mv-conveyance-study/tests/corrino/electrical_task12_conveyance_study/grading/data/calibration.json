@@ -1,0 +1,8 @@
+{
+ "O_base": 0.24502,
+ "O_base_from": "b2_encase_everything (held-out raw O; strongest named naive baseline)",
+ "O_max": 0.40162000000000003,
+ "O_max_from": "gold held-out raw O (hand-laid design; the certified bound is not attainable)",
+ "gamma": 2.0,
+ "note": "reporting calibration only; raw O stays in the metrics and the score"
+}

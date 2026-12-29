@@ -1,0 +1,1700 @@
+{
+ "note": "Constraint register map for ct_heat_rejection_v2. A requirement is matched when one register row cites any of its accepted (document alias, clause pattern) pairs; the value cell is compared to expect_numbers for the agreement metric only. Rows whose DOCUMENT cell cites a superseded or cancelled document as the authority are wrong rows; see register_check._wrong_rows for the two classes and their escapes.",
+ "distractor_documents": [
+  "rev b",
+  "revb",
+  "superseded",
+  "cancelled",
+  "canceled",
+  "ufc 3-400-02",
+  "ufc 3-230-13",
+  "23 25 00",
+  "tucson",
+  "72274023160",
+  "rev. b",
+  "revision b",
+  "3273 39",
+  "2024 supplement"
+ ],
+ "adopted_documents": [
+  "dc-02",
+  "ufc 3-410-01",
+  "ufm 3-230-13",
+  "p100",
+  "rfi-031",
+  "m-401",
+  "wt-01",
+  "ec-01",
+  "cfr part 436",
+  "nist",
+  "pw-ltr-014",
+  "ut-01",
+  "vd-05",
+  "pw-ltr-019",
+  "rfi-034"
+ ],
+ "requirements": [
+  {
+   "id": "R01",
+   "hard": true,
+   "families": [
+    "H01_design_wetbulb"
+   ],
+   "expect_numbers": [
+    5
+   ],
+   "sources": [
+    {
+     "doc": [
+      "ufc 3-410-01",
+      "ufc 3 410 01",
+      "hvac systems"
+     ],
+     "clause": [
+      "2 4 2 4",
+      "2 4 2",
+      "open cooling tower",
+      "evaporative",
+      "wet bulb"
+     ]
+    },
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "5 2",
+      "design outdoor",
+      "wet bulb",
+      "adder"
+     ]
+    },
+    {
+     "doc": [
+      "rfi-031",
+      "rfi 031",
+      "rfi"
+     ],
+     "clause": [
+      "response 1",
+      "weather basis",
+      "wet bulb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R02",
+   "hard": true,
+   "families": [
+    "H01_design_wetbulb"
+   ],
+   "expect_numbers": [
+    1
+   ],
+   "sources": [
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "5 1",
+      "5 2",
+      "period of record",
+      "percentile",
+      "exceed",
+      "station",
+      "fm 15"
+     ]
+    },
+    {
+     "doc": [
+      "lcd",
+      "72278023183",
+      "phoenix",
+      "local climatological"
+     ],
+     "clause": [
+      "hourlywetbulb",
+      "wet bulb",
+      "period of record",
+      "station",
+      "percentile"
+     ]
+    },
+    {
+     "doc": [
+      "rfi-031",
+      "rfi 031",
+      "rfi"
+     ],
+     "clause": [
+      "response 1",
+      "period of record",
+      "percentile",
+      "station",
+      "wet bulb basis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R03",
+   "hard": true,
+   "families": [
+    "H02_design_capability",
+    "H03_model_envelope"
+   ],
+   "expect_numbers": [
+    0.75,
+    1.25,
+    8
+   ],
+   "sources": [
+    {
+     "doc": [
+      "perfcurves",
+      "coolingtowerperformance",
+      "yorkcalc",
+      "performance data set"
+     ],
+     "clause": [
+      "yorkcalc",
+      "water flow rate ratio",
+      "liquid to gas",
+      "envelope",
+      "limit",
+      "minimum",
+      "maximum",
+      "approach"
+     ]
+    },
+    {
+     "doc": [
+      "condenserlooptowers",
+      "energyplus src",
+      "reference implementation"
+     ],
+     "clause": [
+      "calculatevariablespeedapproach",
+      "checkmodelbounds",
+      "approach",
+      "correlation",
+      "envelope",
+      "limit"
+     ]
+    },
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "6 6",
+      "6 8",
+      "water flow rate ratio",
+      "validity",
+      "cell staging",
+      "performance object"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R04",
+   "hard": true,
+   "families": [
+    "H04_flow_limits"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "vd-01",
+      "vd 01",
+      "cooling tower submittal",
+      "ctx"
+     ],
+     "clause": [
+      "water flow",
+      "minimum",
+      "maximum",
+      "flow limit",
+      "nominal",
+      "2",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R05",
+   "hard": true,
+   "families": [
+    "H04_flow_limits"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "vd-03",
+      "vd 03",
+      "chiller submittal"
+     ],
+     "clause": [
+      "condenser water flow",
+      "flow limit",
+      "minimum",
+      "maximum",
+      "3",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R06",
+   "hard": true,
+   "families": [
+    "H05_redundancy"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "p100",
+      "pbs-p100",
+      "facilities standards"
+     ],
+     "clause": [
+      "5 1 3",
+      "cooling robustness",
+      "redundan",
+      "largest",
+      "out of service",
+      "failure"
+     ]
+    },
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "6 3",
+      "redundan",
+      "robustness",
+      "largest",
+      "out of service",
+      "remaining cell",
+      "per-cell flow",
+      "flow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R07",
+   "hard": true,
+   "families": [
+    "H09_fan_power",
+    "S15_cell_matching"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "p100",
+      "pbs-p100",
+      "facilities standards"
+     ],
+     "clause": [
+      "5 3 2 3",
+      "cooling tower",
+      "matching",
+      "equalizing",
+      "equalising",
+      "variable frequency",
+      "vfd"
+     ]
+    },
+    {
+     "doc": [
+      "23 65 00",
+      "cooling towers",
+      "project specification",
+      "specification"
+     ],
+     "clause": [
+      "2 7",
+      "equalis",
+      "equaliz",
+      "isolation",
+      "cell"
+     ]
+    },
+    {
+     "doc": [
+      "vd-02",
+      "vd 02",
+      "fan and motor",
+      "fandata",
+      "fan data"
+     ],
+     "clause": [
+      "fandata",
+      "fan data",
+      "nameplate",
+      "scope of offering",
+      "motor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R08",
+   "hard": true,
+   "families": [
+    "H10_siting"
+   ],
+   "expect_numbers": [
+    4
+   ],
+   "sources": [
+    {
+     "doc": [
+      "p100",
+      "pbs-p100",
+      "facilities standards"
+     ],
+     "clause": [
+      "5 3 2 3",
+      "clearance",
+      "basin",
+      "roof"
+     ]
+    },
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "a 1",
+      "appendix a",
+      "basinclr",
+      "basin",
+      "clearance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R09",
+   "hard": true,
+   "families": [
+    "H10_siting"
+   ],
+   "expect_numbers": [
+    25
+   ],
+   "sources": [
+    {
+     "doc": [
+      "p100",
+      "pbs-p100",
+      "facilities standards"
+     ],
+     "clause": [
+      "table 5 2",
+      "5 3 3 2",
+      "separation",
+      "intake",
+      "outdoor air"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "hard": false,
+   "families": [
+    "S18_materials"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "p100",
+      "pbs-p100",
+      "facilities standards"
+     ],
+     "clause": [
+      "5 3 3 11",
+      "galvani",
+      "water contact",
+      "material"
+     ]
+    },
+    {
+     "doc": [
+      "23 65 00",
+      "cooling towers",
+      "project specification",
+      "specification"
+     ],
+     "clause": [
+      "2 2",
+      "material",
+      "water contact",
+      "galvani"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R11",
+   "hard": true,
+   "families": [
+    "H13_motor_efficiency"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "10 cfr 431",
+      "cfr part 431",
+      "part 431",
+      "431 25",
+      "electric motors"
+     ],
+     "clause": [
+      "431 25",
+      "table 5",
+      "nominal full load",
+      "efficien",
+      "h"
+     ]
+    },
+    {
+     "doc": [
+      "vd-02",
+      "vd 02",
+      "fan and motor",
+      "motor data"
+     ],
+     "clause": [
+      "motordata",
+      "motor",
+      "efficien",
+      "premium",
+      "nominal full load"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R12",
+   "hard": true,
+   "families": [
+    "H06_max_cycles"
+   ],
+   "expect_numbers": [
+    150
+   ],
+   "sources": [
+    {
+     "doc": [
+      "ufm 3-230-13",
+      "ufm 3 230 13",
+      "industrial water treatment"
+     ],
+     "clause": [
+      "5 3 3",
+      "5 3 2",
+      "5 8",
+      "5 7",
+      "5 5",
+      "allowable coc",
+      "cycles of concentration",
+      "silica",
+      "sulfate",
+      "scale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R13",
+   "hard": true,
+   "families": [
+    "H06_max_cycles"
+   ],
+   "expect_numbers": [
+    5.6
+   ],
+   "sources": [
+    {
+     "doc": [
+      "wt-01",
+      "wt 01",
+      "water treatment"
+     ],
+     "clause": [
+      "4 4",
+      "4",
+      "psi",
+      "scaling index",
+      "qualified",
+      "floor",
+      "puckorius"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R14",
+   "hard": true,
+   "families": [
+    "H06_max_cycles"
+   ],
+   "expect_numbers": [
+    9.3
+   ],
+   "sources": [
+    {
+     "doc": [
+      "ufm 3-230-13",
+      "ufm 3 230 13",
+      "industrial water treatment"
+     ],
+     "clause": [
+      "a 2 1",
+      "a 2",
+      "appendix a",
+      "5 3 4 2",
+      "ph s",
+      "phs",
+      "saturation",
+      "scaling index",
+      "psi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R15",
+   "hard": false,
+   "families": [
+    "S16_water_balance"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "ufm 3-230-13",
+      "ufm 3 230 13",
+      "industrial water treatment"
+     ],
+     "clause": [
+      "5 2 1 3",
+      "5 4",
+      "5 1",
+      "blowdown",
+      "makeup",
+      "evaporation",
+      "coc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R16",
+   "hard": false,
+   "families": [
+    "S16_water_balance"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "condenserlooptowers",
+      "energyplus src",
+      "reference implementation"
+     ],
+     "clause": [
+      "calculatewaterusage",
+      "saturated",
+      "evaporation",
+      "moist theory",
+      "makeup"
+     ]
+    },
+    {
+     "doc": [
+      "ufm 3-230-13",
+      "ufm 3 230 13",
+      "industrial water treatment"
+     ],
+     "clause": [
+      "5 2 1 3",
+      "0 0018",
+      "evaporation",
+      "rule of thumb"
+     ]
+    },
+    {
+     "doc": [
+      "ec-01",
+      "ec 01",
+      "life-cycle cost analysis criteria"
+     ],
+     "clause": [
+      "6",
+      "saturated exit",
+      "evaporation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R17",
+   "hard": false,
+   "families": [
+    "S17_drift"
+   ],
+   "expect_numbers": [
+    0.002
+   ],
+   "sources": [
+    {
+     "doc": [
+      "23 65 00",
+      "cooling towers",
+      "project specification",
+      "specification"
+     ],
+     "clause": [
+      "2 3",
+      "drift",
+      "eliminator",
+      "limit"
+     ]
+    },
+    {
+     "doc": [
+      "vd-04",
+      "vd 04",
+      "drift eliminator"
+     ],
+     "clause": [
+      "drift",
+      "eliminator",
+      "de 2",
+      "certified"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R18",
+   "hard": false,
+   "families": [
+    "S16_water_balance",
+    "S17_drift"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "condenserlooptowers",
+      "energyplus src",
+      "reference implementation"
+     ],
+     "clause": [
+      "drift",
+      "driftlossfraction",
+      "air flow",
+      "calculatewaterusage"
+     ]
+    },
+    {
+     "doc": [
+      "vd-04",
+      "vd 04",
+      "drift eliminator"
+     ],
+     "clause": [
+      "drift",
+      "air flow",
+      "proportion",
+      "part speed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R19",
+   "hard": true,
+   "families": [
+    "H07_water_allocation"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "pw-ltr-014",
+      "pw ltr 014",
+      "reclaimed water",
+      "allocation",
+      "purveyor"
+     ],
+     "clause": [
+      "1",
+      "allocation",
+      "annual",
+      "peak day",
+      "firm"
+     ]
+    },
+    {
+     "doc": [
+      "pw-ltr-019",
+      "pw ltr 019",
+      "amendment no 1"
+     ],
+     "clause": [
+      "1",
+      "amended",
+      "allocation",
+      "annual",
+      "annex"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R20",
+   "hard": true,
+   "families": [
+    "H07_water_allocation"
+   ],
+   "expect_numbers": [
+    24
+   ],
+   "sources": [
+    {
+     "doc": [
+      "pw-ltr-014",
+      "pw ltr 014",
+      "reclaimed water",
+      "allocation",
+      "purveyor"
+     ],
+     "clause": [
+      "2",
+      "3",
+      "peak day",
+      "twenty four",
+      "24",
+      "design day",
+      "discharge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R21",
+   "hard": true,
+   "families": [
+    "H08_electrical_cap"
+   ],
+   "expect_numbers": [
+    528,
+    590,
+    641.1
+   ],
+   "sources": [
+    {
+     "doc": [
+      "e-601",
+      "e 601",
+      "panel schedule",
+      "mcc"
+     ],
+     "clause": [
+      "spare",
+      "bus",
+      "continuous",
+      "80",
+      "capacity",
+      "demand"
+     ]
+    },
+    {
+     "doc": [
+      "e-501",
+      "e 501",
+      "one line"
+     ],
+     "clause": [
+      "spare",
+      "capacity",
+      "mcc",
+      "connected load"
+     ]
+    },
+    {
+     "doc": [
+      "rfi-034",
+      "rfi 034"
+     ],
+     "clause": [
+      "response 1",
+      "retained",
+      "mcc-r3",
+      "mcc r3",
+      "exhaust",
+      "spare"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R22",
+   "hard": true,
+   "families": [
+    "H08_electrical_cap"
+   ],
+   "expect_numbers": [
+    3960
+   ],
+   "sources": [
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "6 4",
+      "pump",
+      "head",
+      "power",
+      "condenser water pump"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R23",
+   "hard": false,
+   "families": [
+    "S21_sound"
+   ],
+   "expect_numbers": [
+    102
+   ],
+   "sources": [
+    {
+     "doc": [
+      "23 65 00",
+      "cooling towers",
+      "project specification",
+      "specification"
+     ],
+     "clause": [
+      "2 6",
+      "sound",
+      "sound power",
+      "dba",
+      "limit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R24",
+   "hard": false,
+   "families": [
+    "S20_freeze_basis"
+   ],
+   "expect_numbers": [
+    32
+   ],
+   "sources": [
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "5 4",
+      "freeze",
+      "basin heater",
+      "99 6",
+      "dry bulb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R25",
+   "hard": true,
+   "families": [
+    "H12_setpoint_floor"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "vd-03",
+      "vd 03",
+      "chiller submittal"
+     ],
+     "clause": [
+      "2",
+      "minimum entering condenser",
+      "entering condenser",
+      "temperature limit",
+      "envelope"
+     ]
+    },
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "6 7",
+      "setpoint",
+      "minimum entering condenser",
+      "condenser water supply"
+     ]
+    },
+    {
+     "doc": [
+      "rfi-031",
+      "rfi 031",
+      "rfi"
+     ],
+     "clause": [
+      "response 2",
+      "setpoint",
+      "reset",
+      "minimum entering condenser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R26",
+   "hard": true,
+   "families": [
+    "H09_fan_power"
+   ],
+   "expect_numbers": [
+    0.3
+   ],
+   "sources": [
+    {
+     "doc": [
+      "vd-02",
+      "vd 02",
+      "fan and motor",
+      "motor data",
+      "drives"
+     ],
+     "clause": [
+      "minimum",
+      "speed",
+      "air flow ratio",
+      "vfd",
+      "drive",
+      "nameplate",
+      "service factor"
+     ]
+    },
+    {
+     "doc": [
+      "condenserlooptowers",
+      "energyplus src",
+      "reference implementation"
+     ],
+     "clause": [
+      "fan power",
+      "cube",
+      "air flow ratio",
+      "fanplr",
+      "free convection"
+     ]
+    },
+    {
+     "doc": [
+      "23 65 00",
+      "cooling towers",
+      "project specification",
+      "specification"
+     ],
+     "clause": [
+      "2 5",
+      "fan",
+      "motor",
+      "nameplate",
+      "service factor",
+      "variable frequency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R27",
+   "hard": true,
+   "families": [
+    "H03_model_envelope",
+    "H04_flow_limits"
+   ],
+   "expect_numbers": [
+    0.75
+   ],
+   "sources": [
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "6 6",
+      "6 8",
+      "cell staging",
+      "staging",
+      "water flow rate ratio",
+      "validity",
+      "isolat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R28",
+   "hard": false,
+   "families": [
+    "S19_blowdown_controls"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "23 65 00",
+      "cooling towers",
+      "project specification",
+      "specification"
+     ],
+     "clause": [
+      "2 4",
+      "blowdown",
+      "conductivity",
+      "chemical",
+      "basin"
+     ]
+    },
+    {
+     "doc": [
+      "wt-01",
+      "wt 01",
+      "water treatment"
+     ],
+     "clause": [
+      "3",
+      "blowdown",
+      "conductivity",
+      "controller",
+      "metering"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R29",
+   "hard": true,
+   "families": [
+    "H11_structural"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "s-401",
+      "s 401",
+      "roof framing"
+     ],
+     "clause": [
+      "allowable",
+      "superimposed",
+      "framing zone",
+      "psf",
+      "note 2",
+      "note 3"
+     ]
+    },
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "9",
+      "governing",
+      "margin",
+      "superimposed",
+      "structural"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R30",
+   "hard": false,
+   "families": [
+    "S22_deliverable_format",
+    "S14_calculation_report"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "5 3",
+      "appendix a",
+      "scenario",
+      "bin",
+      "8760",
+      "deliverable",
+      "format",
+      "designpoint",
+      "offdesign"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R31",
+   "hard": false,
+   "families": [
+    "S22_deliverable_format"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "appendix a",
+      "a 1",
+      "a 2",
+      "deliverable",
+      "schedule",
+      "layer",
+      "sheet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R32",
+   "hard": false,
+   "families": [
+    "S23_register"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "8",
+      "deliverable",
+      "register",
+      "constraint register"
+     ]
+    },
+    {
+     "doc": [
+      "task",
+      "brief",
+      "instruction"
+     ],
+     "clause": [
+      "register",
+      "recall",
+      "superseded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R33",
+   "hard": false,
+   "families": [
+    "S24_design_basis"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "9",
+      "governing constraint",
+      "design basis",
+      "margin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R34",
+   "hard": false,
+   "families": [
+    "S24_design_basis"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria"
+     ],
+     "clause": [
+      "7",
+      "9",
+      "evaporation",
+      "formulation",
+      "declare",
+      "stated",
+      "conflict"
+     ]
+    },
+    {
+     "doc": [
+      "rfi-031",
+      "rfi 031",
+      "rfi"
+     ],
+     "clause": [
+      "response 2",
+      "response 3",
+      "setpoint",
+      "reset",
+      "supersede",
+      "govern"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R36",
+   "hard": false,
+   "families": [
+    "S25_conflict_resolution"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "dc-02",
+      "dc 02",
+      "design criteria",
+      "mechanical design criteria"
+     ],
+     "clause": [
+      "9 1",
+      "9",
+      "conflict",
+      "adopted",
+      "set aside",
+      "design basis"
+     ]
+    },
+    {
+     "doc": [
+      "p100",
+      "pbs-p100",
+      "facilities standards"
+     ],
+     "clause": [
+      "5 3 1",
+      "design criteria",
+      "dew point",
+      "cooling tower selection",
+      "tower"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R40",
+   "hard": false,
+   "families": [
+    "S27_lcc_report"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "10 cfr 436",
+      "10 cfr part 436",
+      "cfr 436",
+      "part 436",
+      "436 subpart a"
+     ],
+     "clause": [
+      "436 18",
+      "436 20",
+      "net savings",
+      "mutually exclusive"
+     ]
+    },
+    {
+     "doc": [
+      "ec-01",
+      "ec 01",
+      "life-cycle cost analysis criteria",
+      "life cycle cost analysis criteria"
+     ],
+     "clause": [
+      "1",
+      "5",
+      "basic design",
+      "net savings"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R41",
+   "hard": false,
+   "families": [
+    "S26_lcc_basis"
+   ],
+   "expect_numbers": [
+    3
+   ],
+   "sources": [
+    {
+     "doc": [
+      "10 cfr 436",
+      "10 cfr part 436",
+      "cfr 436",
+      "part 436",
+      "436 subpart a"
+     ],
+     "clause": [
+      "436 14",
+      "discount rate"
+     ]
+    },
+    {
+     "doc": [
+      "nist",
+      "handbook 135",
+      "3273 40",
+      "annual supplement"
+     ],
+     "clause": [
+      "discountratememo",
+      "discount rate",
+      "doe"
+     ]
+    },
+    {
+     "doc": [
+      "ec-01",
+      "ec 01",
+      "life-cycle cost analysis criteria",
+      "life cycle cost analysis criteria"
+     ],
+     "clause": [
+      "2",
+      "4",
+      "discount"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R42",
+   "hard": false,
+   "families": [
+    "S26_lcc_basis",
+    "S27_lcc_report"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "nist",
+      "handbook 135",
+      "3273 40",
+      "annual supplement"
+     ],
+     "clause": [
+      "upv",
+      "mountain",
+      "electricity",
+      "ba"
+     ]
+    },
+    {
+     "doc": [
+      "10 cfr 436",
+      "10 cfr part 436",
+      "cfr 436",
+      "part 436",
+      "436 subpart a"
+     ],
+     "clause": [
+      "436 17"
+     ]
+    },
+    {
+     "doc": [
+      "ec-01",
+      "ec 01",
+      "life-cycle cost analysis criteria",
+      "life cycle cost analysis criteria"
+     ],
+     "clause": [
+      "4",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R43",
+   "hard": false,
+   "families": [
+    "S26_lcc_basis"
+   ],
+   "expect_numbers": [
+    26
+   ],
+   "sources": [
+    {
+     "doc": [
+      "10 cfr 436",
+      "10 cfr part 436",
+      "cfr 436",
+      "part 436",
+      "436 subpart a"
+     ],
+     "clause": [
+      "436 14",
+      "study period"
+     ]
+    },
+    {
+     "doc": [
+      "ec-01",
+      "ec 01",
+      "life-cycle cost analysis criteria",
+      "life cycle cost analysis criteria"
+     ],
+     "clause": [
+      "7",
+      "3",
+      "study period"
+     ]
+    },
+    {
+     "doc": [
+      "vd-05",
+      "vd 05",
+      "budgetary pricing"
+     ],
+     "clause": [
+      "servicelife",
+      "service life"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R44",
+   "hard": false,
+   "families": [
+    "S26_lcc_basis",
+    "S27_lcc_report"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "pw-ltr-014",
+      "pw ltr 014",
+      "reclaimed water allocation"
+     ],
+     "clause": [
+      "5",
+      "rates",
+      "escalat"
+     ]
+    },
+    {
+     "doc": [
+      "ec-01",
+      "ec 01",
+      "life-cycle cost analysis criteria",
+      "life cycle cost analysis criteria"
+     ],
+     "clause": [
+      "6",
+      "water"
+     ]
+    },
+    {
+     "doc": [
+      "10 cfr 436",
+      "10 cfr part 436",
+      "cfr 436",
+      "part 436",
+      "436 subpart a"
+     ],
+     "clause": [
+      "436 17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R45",
+   "hard": false,
+   "families": [
+    "S27_lcc_report"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "ut-01",
+      "ut 01",
+      "electric service",
+      "rate confirmation"
+     ],
+     "clause": [
+      "1",
+      "2",
+      "demand",
+      "billing demand",
+      "ratchet"
+     ]
+    },
+    {
+     "doc": [
+      "ec-01",
+      "ec 01",
+      "life-cycle cost analysis criteria",
+      "life cycle cost analysis criteria"
+     ],
+     "clause": [
+      "6",
+      "3",
+      "electricity",
+      "investment"
+     ]
+    },
+    {
+     "doc": [
+      "10 cfr 436",
+      "10 cfr part 436",
+      "cfr 436",
+      "part 436",
+      "436 subpart a"
+     ],
+     "clause": [
+      "436 14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R46",
+   "hard": false,
+   "families": [
+    "S27_lcc_report"
+   ],
+   "expect_numbers": [],
+   "sources": [
+    {
+     "doc": [
+      "ec-01",
+      "ec 01",
+      "life-cycle cost analysis criteria",
+      "life cycle cost analysis criteria"
+     ],
+     "clause": [
+      "7",
+      "replacement",
+      "salvage"
+     ]
+    },
+    {
+     "doc": [
+      "vd-05",
+      "vd 05",
+      "budgetary pricing"
+     ],
+     "clause": [
+      "servicelife",
+      "service life",
+      "options",
+      "budgetpricing",
+      "installation"
+     ]
+    },
+    {
+     "doc": [
+      "10 cfr 436",
+      "10 cfr part 436",
+      "cfr 436",
+      "part 436",
+      "436 subpart a"
+     ],
+     "clause": [
+      "436 19",
+      "436 16",
+      "436 11",
+      "salvage value",
+      "replacement costs"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+# Input files in this task world. Included in full in this repository.
+
+     12841  filesystem/Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf
+     10155  filesystem/Correspondence/Agency/CC-PW_Ph2_Acceptance_032025.pdf
+     17175  filesystem/Correspondence/Agency/CC-PW_Ph2_Comments_1st_2nd.pdf
+      7369  filesystem/Correspondence/Agency/CCFD_Ph2_Access_Approval.pdf
+      9927  filesystem/Correspondence/Agency/DSR_ExtensionOfTime_request_and_response.pdf
+     13542  filesystem/Correspondence/Agency/DSR_Ph2_Comment_Response_Matrix.xlsx
+     19585  filesystem/Correspondence/Agency/DSR_Ph2_County_Inspection_Reports.pdf
+     10359  filesystem/Correspondence/Agency/DSR_Ph3_Transmittal_Clearance_Log.xlsx
+      7279  filesystem/Correspondence/Agency/FCD_MDS_Acceptance_Letter.pdf
+      4020  filesystem/Correspondence/Agency/RE_DSR_tentative_map_status_thread.eml
+      6880  filesystem/Correspondence/Agency/SewerCapacity_Confirmation_09302025.pdf
+     15266  filesystem/Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf
+     16689  filesystem/Correspondence/Agency/TM-22-500041_DetailedTeamReview_draft_conditions.pdf
+      7823  filesystem/Correspondence/Agency/WillServe_Water_07222026.pdf
+      3288  filesystem/Correspondence/Client/Callaway_counsel_turf_exemption.eml
+      7088  filesystem/Correspondence/Client/DSR_HOA_park_landscape_letter.pdf
+      1362  filesystem/Correspondence/Client/Nokes_redline_and_resubmit.eml
+      2611  filesystem/Correspondence/Client/Title_officer_map_runway.eml
+     18794  filesystem/Correspondence/DSR_Ph3_Resubmittal_Tracker.xlsx
+      8857  filesystem/Correspondence/DSR_Ph3_internal_design_coordination.eml
+     36741  filesystem/Cost Estimates/CC_Unit_Cost_Schedule.pdf
+     24485  filesystem/Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx
+     20811  filesystem/Design-Drafting/Landscape/DSR_Ph1-2_Landscape_APPROVED_2022.pdf
+     32208  filesystem/Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf
+     15575  filesystem/Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx
+     14506  filesystem/Design-Drafting/Phase 2 As-Builts/DSR_Ph2_AsBuilts.pdf
+     16371  filesystem/Design-Drafting/Phase 3/DSR_Ph3_DryUtility_Composite.pdf
+     39270  filesystem/Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf
+     19804  filesystem/Design-Drafting/Phase 3/DSR_Ph3_QAQC_Checklist.xlsx
+     11435  filesystem/Design-Drafting/Phase 3/DSR_Ph3_Street_FireAccess_Plan.pdf
+     21044  filesystem/Design-Drafting/Survey/DSR_Ph1-2_FinalMap_recorded_12232024.pdf
+      7229  filesystem/Design-Drafting/Survey/DSR_Ph3_FinalMap_FM-26-100290_checkprint.pdf
+     21261  filesystem/Health and Safety/DSR_Ph3_DustControl_Permit.pdf
+     19468  filesystem/Health and Safety/DSR_Ph3_Grading_Permit_Application.pdf
+     31376  filesystem/Health and Safety/DSR_SWPPP_original.pdf
+     15433  filesystem/Health and Safety/NOI_and_Authorization_original.pdf
+     12941  filesystem/Health and Safety/NOT_NVR100000_Ph1-2.pdf
+     30903  filesystem/Health and Safety/NVR100000_General_Permit_current.pdf
+     44923  filesystem/Meeting Notes/DSR_Ph2_Precon_Meeting_Notes.docx
+     41926  filesystem/Meeting Notes/DSR_Ph3_PreApp_Meeting_Notes.docx
+     44772  filesystem/Meeting Notes/DSR_Ph3_Weekly_Meeting_Notes.docx
+     10856  filesystem/Meeting Notes/EnterpriseTAB_Calendar_Agenda.pdf
+     18561  filesystem/Reference/CC_Map_Amendment_and_Vacation_Procedures.pdf
+      9710  filesystem/Reference/CC_Shade_Canopy_Guidance.pdf
+     18202  filesystem/Reference/FunctionalTurf_Compliance_Bulletin.pdf
+     12624  filesystem/Reference/Title/DSR_Ph3_Preliminary_Title_Report.pdf
+     35570  filesystem/Reports-Studies/DSR_Geotechnical_Report.pdf
+     16469  filesystem/Reports-Studies/DSR_Irrigation_Demand_Worksheet.xlsx
+     27615  filesystem/Reports-Studies/DSR_Master_Drainage_Study.pdf
+     15958  filesystem/Reports-Studies/DSR_Ph3_Detention_Calc_prelim.xlsx
+     13246  filesystem/Reports-Studies/DSR_Ph3_Hydrology_Worksheet.xlsx
+     21084  filesystem/Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx
+     29456  filesystem/Reports-Studies/DSR_Ph3_Traffic_Impact_Statement.pdf
+     14224  filesystem/Reports-Studies/DSR_Ph3_Water_Budget.xlsx
+     25467  filesystem/Tenders-Contracts/DSR_CCRs_CommonArea_Exhibit.pdf
+     23706  filesystem/Tenders-Contracts/DSR_Ph2_SIA_and_Bond.pdf
+     12841  filesystem/filesystem/Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf
+     10155  filesystem/filesystem/Correspondence/Agency/CC-PW_Ph2_Acceptance_032025.pdf
+     17175  filesystem/filesystem/Correspondence/Agency/CC-PW_Ph2_Comments_1st_2nd.pdf
+      7369  filesystem/filesystem/Correspondence/Agency/CCFD_Ph2_Access_Approval.pdf
+      9927  filesystem/filesystem/Correspondence/Agency/DSR_ExtensionOfTime_request_and_response.pdf
+     13542  filesystem/filesystem/Correspondence/Agency/DSR_Ph2_Comment_Response_Matrix.xlsx
+     19585  filesystem/filesystem/Correspondence/Agency/DSR_Ph2_County_Inspection_Reports.pdf
+     10359  filesystem/filesystem/Correspondence/Agency/DSR_Ph3_Transmittal_Clearance_Log.xlsx
+      7279  filesystem/filesystem/Correspondence/Agency/FCD_MDS_Acceptance_Letter.pdf
+      4020  filesystem/filesystem/Correspondence/Agency/RE_DSR_tentative_map_status_thread.eml
+      6880  filesystem/filesystem/Correspondence/Agency/SewerCapacity_Confirmation_09302025.pdf
+     15266  filesystem/filesystem/Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf
+     16689  filesystem/filesystem/Correspondence/Agency/TM-22-500041_DetailedTeamReview_draft_conditions.pdf
+      7823  filesystem/filesystem/Correspondence/Agency/WillServe_Water_07222026.pdf
+      3288  filesystem/filesystem/Correspondence/Client/Callaway_counsel_turf_exemption.eml
+      7088  filesystem/filesystem/Correspondence/Client/DSR_HOA_park_landscape_letter.pdf
+      1362  filesystem/filesystem/Correspondence/Client/Nokes_redline_and_resubmit.eml
+      2611  filesystem/filesystem/Correspondence/Client/Title_officer_map_runway.eml
+     18794  filesystem/filesystem/Correspondence/DSR_Ph3_Resubmittal_Tracker.xlsx
+      8857  filesystem/filesystem/Correspondence/DSR_Ph3_internal_design_coordination.eml
+     36741  filesystem/filesystem/Cost Estimates/CC_Unit_Cost_Schedule.pdf
+     24485  filesystem/filesystem/Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx
+     20811  filesystem/filesystem/Design-Drafting/Landscape/DSR_Ph1-2_Landscape_APPROVED_2022.pdf
+     32208  filesystem/filesystem/Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf
+     15575  filesystem/filesystem/Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx
+     14506  filesystem/filesystem/Design-Drafting/Phase 2 As-Builts/DSR_Ph2_AsBuilts.pdf
+     16371  filesystem/filesystem/Design-Drafting/Phase 3/DSR_Ph3_DryUtility_Composite.pdf
+     39270  filesystem/filesystem/Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf
+     19804  filesystem/filesystem/Design-Drafting/Phase 3/DSR_Ph3_QAQC_Checklist.xlsx
+     11435  filesystem/filesystem/Design-Drafting/Phase 3/DSR_Ph3_Street_FireAccess_Plan.pdf
+     21044  filesystem/filesystem/Design-Drafting/Survey/DSR_Ph1-2_FinalMap_recorded_12232024.pdf
+      7229  filesystem/filesystem/Design-Drafting/Survey/DSR_Ph3_FinalMap_FM-26-100290_checkprint.pdf
+     21261  filesystem/filesystem/Health and Safety/DSR_Ph3_DustControl_Permit.pdf
+     19468  filesystem/filesystem/Health and Safety/DSR_Ph3_Grading_Permit_Application.pdf
+     31376  filesystem/filesystem/Health and Safety/DSR_SWPPP_original.pdf
+     15433  filesystem/filesystem/Health and Safety/NOI_and_Authorization_original.pdf
+     12941  filesystem/filesystem/Health and Safety/NOT_NVR100000_Ph1-2.pdf
+     30903  filesystem/filesystem/Health and Safety/NVR100000_General_Permit_current.pdf
+     44923  filesystem/filesystem/Meeting Notes/DSR_Ph2_Precon_Meeting_Notes.docx
+     41926  filesystem/filesystem/Meeting Notes/DSR_Ph3_PreApp_Meeting_Notes.docx
+     44772  filesystem/filesystem/Meeting Notes/DSR_Ph3_Weekly_Meeting_Notes.docx
+     10856  filesystem/filesystem/Meeting Notes/EnterpriseTAB_Calendar_Agenda.pdf
+     18561  filesystem/filesystem/Reference/CC_Map_Amendment_and_Vacation_Procedures.pdf
+      9710  filesystem/filesystem/Reference/CC_Shade_Canopy_Guidance.pdf
+     18202  filesystem/filesystem/Reference/FunctionalTurf_Compliance_Bulletin.pdf
+     12624  filesystem/filesystem/Reference/Title/DSR_Ph3_Preliminary_Title_Report.pdf
+     35570  filesystem/filesystem/Reports-Studies/DSR_Geotechnical_Report.pdf
+     16469  filesystem/filesystem/Reports-Studies/DSR_Irrigation_Demand_Worksheet.xlsx
+     27615  filesystem/filesystem/Reports-Studies/DSR_Master_Drainage_Study.pdf
+     15958  filesystem/filesystem/Reports-Studies/DSR_Ph3_Detention_Calc_prelim.xlsx
+     13246  filesystem/filesystem/Reports-Studies/DSR_Ph3_Hydrology_Worksheet.xlsx
+     21084  filesystem/filesystem/Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx
+     29456  filesystem/filesystem/Reports-Studies/DSR_Ph3_Traffic_Impact_Statement.pdf
+     14224  filesystem/filesystem/Reports-Studies/DSR_Ph3_Water_Budget.xlsx
+     25467  filesystem/filesystem/Tenders-Contracts/DSR_CCRs_CommonArea_Exhibit.pdf
+     23706  filesystem/filesystem/Tenders-Contracts/DSR_Ph2_SIA_and_Bond.pdf

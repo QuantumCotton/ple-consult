@@ -1,0 +1,8 @@
+# Input files in this task world. Included in full in this repository.
+
+      3004  filesystem/frontier__DCBim__p6_002/Task.md
+     11572  filesystem/frontier__DCBim__p6_002/agent_view.json
+      4005  filesystem/frontier__DCBim__p6_002/docs/example.ifc
+      4536  filesystem/frontier__DCBim__p6_002/docs/ifc_contract.md
+      2037  filesystem/frontier__DCBim__p6_002/oracle_client.py
+      1098  filesystem/frontier__DCBim__p6_002/submission/model.ifc

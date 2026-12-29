@@ -1,0 +1,51 @@
+{
+ "ANNEX": {
+  "design": {
+   "cells": 4,
+   "coc": 4.0,
+   "cws_design_f": 86.5,
+   "cws_min_f": 79.5,
+   "cws_offset_f": 11.5,
+   "drift_pct": 0.002,
+   "evap_method": "saturated-exit",
+   "gpm_total": 1800.0,
+   "material": "SS-304",
+   "model": "CTX-0600-S",
+   "motor_eff": 0.917
+  },
+  "ns_ref": 253206.12950254884
+ },
+ "CUP": {
+  "design": {
+   "cells": 4,
+   "coc": 4.14,
+   "cws_design_f": 86.0,
+   "cws_min_f": 65.5,
+   "cws_offset_f": 11.5,
+   "drift_pct": 0.002,
+   "evap_method": "saturated-exit",
+   "gpm_total": 1800.0,
+   "material": "SS-304",
+   "model": "CTX-0600-S",
+   "motor_eff": 0.917
+  },
+  "ns_ref": 242662.50179270376
+ },
+ "LAB": {
+  "design": {
+   "cells": 3,
+   "coc": 3.88,
+   "cws_design_f": 86.5,
+   "cws_min_f": 57.4,
+   "cws_offset_f": 8.875,
+   "drift_pct": 0.002,
+   "evap_method": "saturated-exit",
+   "gpm_total": 2025.0,
+   "material": "SS-304",
+   "model": "CTX-0900-H",
+   "motor_eff": 0.917
+  },
+  "ns_ref": 295686.61031304114
+ },
+ "note": "ns_ref is the life-cycle net savings of the best design of each plant known to the grader that passes every family, recomputed by the grader from the reference package as written. It was derived with a fine search (flow 1 gpm, floor and offset 0.05 to 0.1 F, cycles 0.01 at or below the WT-01 4 allowable value) and a dense grid. Instance includes RFI-034 (MCC-R3 spare 641.1 kW) and PW-LTR-019 (ANNEX allocation 12,600 kgal). The grader scales O by it and H14 requires NS >= 0.99 ns_ref. bound.json remains a valid lower-bound certificate."
+}

@@ -1,0 +1,13 @@
+{
+ "note": "best per-circuit objective credit any hard-feasible candidate the search evaluated reached; it is folded into O_max so the calibration is not anchored on the reference alone",
+ "per_circuit_O": {
+  "C1": 0.590757,
+  "C2": 0.75405,
+  "C3": 0.780592,
+  "C4": 0.922491,
+  "C5": 0.933923,
+  "C6": 0.789673,
+  "C7": 0.939277,
+  "C8": 0.937924
+ }
+}

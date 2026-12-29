@@ -1,0 +1,1053 @@
+{
+ "docs": {
+  "SDC-02": {
+   "path": "project/30_seismic/SDC-02_Structural_Design_Criteria_REV2.pdf",
+   "aliases": [
+    "SDC-02",
+    "SDC02",
+    "STRUCTURAL DESIGN CRITERIA",
+    "DESIGN CRITERIA"
+   ]
+  },
+  "DAP-2": {
+   "path": "project/30_seismic/DAP-2_Diaphragm_Analysis_Protocol_REV1.pdf",
+   "aliases": [
+    "DAP-2",
+    "DAP2",
+    "DIAPHRAGM ANALYSIS PROTOCOL",
+    "PROTOCOL"
+   ]
+  },
+  "PR-07": {
+   "path": "project/30_seismic/PR-07_Peer_Review_Comment_7.pdf",
+   "aliases": [
+    "PR-07",
+    "PR07",
+    "PEER REVIEW",
+    "PEER REVIEW COMMENT 7"
+   ]
+  },
+  "GEO-2026-071": {
+   "path": "project/20_geotech/GEO-2026-071_Geotechnical_Building_B.pdf",
+   "aliases": [
+    "GEO-2026-071",
+    "GEO2026071",
+    "GEOTECHNICAL REPORT",
+    "GEOTECHNICAL INVESTIGATION"
+   ]
+  },
+  "OBD-CDDC-B": {
+   "path": "project/00_admin/OBD-CDDC-B_Owners_Basis_of_Design_extract.docx",
+   "aliases": [
+    "OBD-CDDC-B",
+    "OBD",
+    "OWNERS BASIS OF DESIGN",
+    "OWNER'S BASIS OF DESIGN",
+    "BASIS OF DESIGN"
+   ]
+  },
+  "RFI-041": {
+   "path": "project/00_admin/RFI-041_Dock_Opening_As_Built.docx",
+   "aliases": [
+    "RFI-041",
+    "RFI041",
+    "RFI 041"
+   ]
+  },
+  "ERC-07": {
+   "path": "project/70_procurement/ERC-07_Erection_Engineering_Criteria.pdf",
+   "aliases": [
+    "ERC-07",
+    "ERC07",
+    "ERECTION ENGINEERING CRITERIA",
+    "ERECTION CRITERIA"
+   ]
+  },
+  "PROC-114": {
+   "path": "project/70_procurement/PROC-114_Lateral_Scope_Cost_Plan_REV2.xlsx",
+   "aliases": [
+    "PROC-114",
+    "PROC114",
+    "COST PLAN",
+    "LATERAL SCOPE COST PLAN"
+   ]
+  },
+  "BDS-2026-DT": {
+   "path": "project/50_vendor/BDS-2026_Deck_Diaphragm_Tables_REV6.pdf",
+   "aliases": [
+    "BDS-2026-DT",
+    "BDS-2026",
+    "BDS",
+    "BITTERROOT",
+    "DECK DIAPHRAGM TABLES",
+    "DIAPHRAGM DESIGN TABLES"
+   ]
+  },
+  "RPC-CAT-2026": {
+   "path": "project/50_vendor/RPC_Precast_Connections_Catalogue_REV3.pdf",
+   "aliases": [
+    "RPC-CAT-2026",
+    "RPC",
+    "RIMROCK",
+    "PRECAST CONNECTIONS",
+    "CONNECTION CATALOGUE",
+    "CONNECTION CATALOG"
+   ]
+  },
+  "PCS-014": {
+   "path": "project/60_shop/PCS-014_Panel_Shop_Tickets.xlsx",
+   "aliases": [
+    "PCS-014",
+    "PCS014",
+    "SHOP TICKET",
+    "SHOP TICKETS",
+    "PANEL SHOP TICKET REGISTER"
+   ]
+  },
+  "ERL-2026-08": {
+   "path": "project/60_shop/ERL-2026-08_Erection_Log.csv",
+   "aliases": [
+    "ERL-2026-08",
+    "ERL",
+    "ERECTION LOG"
+   ]
+  },
+  "SV-2026-041": {
+   "path": "project/20_survey/CDDC-SV-2026-041_Scan_Control_Report.pdf",
+   "aliases": [
+    "CDDC-SV-2026-041",
+    "SV-2026-041",
+    "SURVEY REPORT",
+    "SCAN CONTROL REPORT",
+    "SCAN"
+   ]
+  },
+  "A-101": {
+   "path": "project/10_drawings/architectural/A-101_Building_B_Roof_Plan_REV3.dxf",
+   "aliases": [
+    "A-101",
+    "A101",
+    "ROOF PLAN"
+   ]
+  },
+  "S-201": {
+   "path": "project/10_drawings/structural/S-201_Roof_Framing_Plan_REV2.dxf",
+   "aliases": [
+    "S-201",
+    "S201",
+    "ROOF FRAMING PLAN"
+   ]
+  },
+  "PC-101": {
+   "path": "project/10_drawings/precast/PC-101_Panel_Erection_Plan_REV2.dxf",
+   "aliases": [
+    "PC-101",
+    "PC101",
+    "PANEL ERECTION PLAN"
+   ]
+  },
+  "M-601": {
+   "path": "project/10_drawings/M-601_Mechanical_Equipment_Schedule_REV3.xlsx",
+   "aliases": [
+    "M-601",
+    "M601",
+    "MECHANICAL EQUIPMENT SCHEDULE",
+    "RTU SCHEDULE"
+   ]
+  },
+  "FEMA P-2192-V1": {
+   "path": "library/FEMA_P-2192-V1_Ch7_Horizontal_Diaphragm_Design.pdf",
+   "aliases": [
+    "FEMA P-2192-V1",
+    "FEMA P-2192",
+    "P-2192",
+    "P2192",
+    "NEHRP DESIGN EXAMPLES",
+    "2020 NEHRP PROVISIONS DESIGN EXAMPLES"
+   ]
+  },
+  "FEMA P-2082-1": {
+   "path": "library/FEMA_P-2082-1_2020_NEHRP_Provisions_Ch12_Modifications.pdf",
+   "aliases": [
+    "FEMA P-2082-1",
+    "FEMA P-2082",
+    "P-2082",
+    "NEHRP PROVISIONS",
+    "2020 NEHRP RECOMMENDED SEISMIC PROVISIONS"
+   ]
+  },
+  "UFC 3-301-01": {
+   "path": "library/UFC_3-301-01_Structural_Engineering_2023_Change6.pdf",
+   "aliases": [
+    "UFC 3-301-01",
+    "UFC 3-301",
+    "UFC3-301-01",
+    "UFC"
+   ]
+  },
+  "29 CFR 1926.704": {
+   "path": "library/29_CFR_1926.704_Precast_Concrete_eCFR.xml",
+   "aliases": [
+    "29 CFR 1926.704",
+    "1926.704",
+    "OSHA 1926.704",
+    "OSHA"
+   ]
+  },
+  "USGS ASCE7-22": {
+   "path": "project/30_seismic/USGS_ASCE7-22_RiskCatIII_SiteClassD_46.6832_-111.9756.json",
+   "aliases": [
+    "USGS",
+    "USGS ASCE7-22",
+    "USGS DESIGN MAPS",
+    "SEISMIC DESIGN WEB SERVICE",
+    "USGS SEISMIC DESIGN"
+   ]
+  }
+ },
+ "standard_aliases": [
+  "ASCE 7-22",
+  "ASCE/SEI 7-22",
+  "ASCE7-22",
+  "ASCE 7",
+  "ASCE/SEI 7",
+  "IBC 2024",
+  "2024 IBC",
+  "ACI 318-19",
+  "ACI 318",
+  "AISI S310"
+ ],
+ "bad_docs": {
+  "GEO-2019-118": [
+   "GEO-2019-118",
+   "GEO2019118",
+   "PARCEL 4B"
+  ],
+  "SM-2019-04": [
+   "SM-2019-04",
+   "SM2019-04",
+   "BUILDING A LATERAL"
+  ],
+  "WM-2026-09": [
+   "WM-2026-09",
+   "WM2026-09",
+   "WIND LOAD MEMORANDUM",
+   "WIND MEMO"
+  ],
+  "A-101 REV1": [
+   "A-101 REV1",
+   "A-101 REV 1",
+   "A101REV1",
+   "SUPERSEDED ROOF PLAN"
+  ],
+  "USGS ASCE7-16": [
+   "ASCE7-16",
+   "ASCE 7-16",
+   "USGS ASCE7-16"
+  ]
+ },
+ "requirements": [
+  {
+   "id": "R01",
+   "doc": "OBD-CDDC-B",
+   "clause": "1.4",
+   "value": "III",
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "Risk Category III (911 emergency communications tenant)",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "2"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": "IBC Table 1604.5",
+   "family": "G3_SEISMIC_BASIS"
+  },
+  {
+   "id": "R02",
+   "doc": "SDC-02",
+   "clause": "2",
+   "value": 1.25,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "seismic importance factor Ie",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 11.5.1",
+   "family": "G3_SEISMIC_BASIS"
+  },
+  {
+   "id": "R03",
+   "doc": "GEO-2026-071",
+   "clause": "4",
+   "value": "D",
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "Site Class D from the measured Vs profile for this parcel",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "3"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 Chapter 20",
+   "family": "G3_SEISMIC_BASIS"
+  },
+  {
+   "id": "R04",
+   "doc": "USGS ASCE7-22",
+   "clause": "sds",
+   "value": 0.44,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "design spectral response acceleration at short periods S_DS",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "3"
+    ]
+   ],
+   "tol": 0.012,
+   "standard_clause": "ASCE 7-22 11.4.4",
+   "family": "G3_SEISMIC_BASIS"
+  },
+  {
+   "id": "R05",
+   "doc": "USGS ASCE7-22",
+   "clause": "sd1",
+   "value": 0.24,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "design spectral response acceleration at 1 s S_D1",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "3"
+    ]
+   ],
+   "tol": 0.021,
+   "standard_clause": "ASCE 7-22 11.4.4",
+   "family": "G3_SEISMIC_BASIS"
+  },
+  {
+   "id": "R06",
+   "doc": "SDC-02",
+   "clause": "3",
+   "value": "D",
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "Seismic Design Category D, governed by S_D1",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 11.6",
+   "family": "G3_SEISMIC_BASIS"
+  },
+  {
+   "id": "R07",
+   "doc": "UFC 3-301-01",
+   "clause": "Table 3-1",
+   "value": 40.0,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E"
+   ],
+   "hard": true,
+   "what": "structural height limit for intermediate precast shear walls in SDC D",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "4"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 Table 12.2-1",
+   "family": "G1_SFRS_PERMITTED"
+  },
+  {
+   "id": "R08",
+   "doc": "UFC 3-301-01",
+   "clause": "Table 3-1",
+   "value": 4.0,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "response modification coefficient R of the selected system",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "4"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 Table 12.2-1",
+   "family": "G2_SFRS_COEFFS"
+  },
+  {
+   "id": "R09",
+   "doc": "UFC 3-301-01",
+   "clause": "Table 3-1",
+   "value": 4.0,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "deflection amplification factor Cd",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "4"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 Table 12.2-1",
+   "family": "G2_SFRS_COEFFS"
+  },
+  {
+   "id": "R10",
+   "doc": "UFC 3-301-01",
+   "clause": "Table 3-1 note b",
+   "value": 2.0,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "overstrength factor reduced by 0.5 for a structure with flexible diaphragms",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "4"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 Table 12.2-1 footnote b",
+   "family": "G2_SFRS_COEFFS"
+  },
+  {
+   "id": "R11",
+   "doc": "FEMA P-2192-V1",
+   "clause": "7.6.1 Step 2",
+   "value": 0.2434,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": false,
+   "what": "approximate fundamental period Ta = Ct h^x with Ct = 0.02, x = 0.75",
+   "alt_sources": [],
+   "tol": 0.03,
+   "standard_clause": "ASCE 7-22 12.8-7",
+   "family": "D1_CALC_AGREEMENT"
+  },
+  {
+   "id": "R12",
+   "doc": "FEMA P-2192-V1",
+   "clause": "7.6.1 Step 2",
+   "value": 0.1375,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "seismic response coefficient Cs with its upper and lower bounds",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 12.8.1.1",
+   "family": "D1_CALC_AGREEMENT"
+  },
+  {
+   "id": "R13",
+   "doc": "FEMA P-2192-V1",
+   "clause": "7.3.1 Step 4",
+   "value": 0.11000000000000001,
+   "binds": [
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "diaphragm design force Fpx with the 0.2 S_DS Ie minimum and 0.4 S_DS Ie maximum",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "5"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 12.10-1/2/3",
+   "family": "D1_CALC_AGREEMENT"
+  },
+  {
+   "id": "R14",
+   "doc": "FEMA P-2192-V1",
+   "clause": "7.3.1 Step 1",
+   "value": "exclude",
+   "binds": [
+    "diaphragm"
+   ],
+   "hard": false,
+   "what": "wpx may exclude the weight of the walls parallel to the seismic force",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "D1_CALC_AGREEMENT"
+  },
+  {
+   "id": "R15",
+   "doc": "FEMA P-2192-V1",
+   "clause": "7.6.1 Step 1",
+   "value": 17.161,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "wall weight tributary to the roof including the parapet lever, H^2/(2h)",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "6"
+    ]
+   ],
+   "tol": 0.005,
+   "standard_clause": null,
+   "family": "D4_PARAPET_TRANSFER"
+  },
+  {
+   "id": "R16",
+   "doc": "FEMA P-2192-V1",
+   "clause": "7.3.1 Step 7",
+   "value": 2.0,
+   "binds": [
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "collectors and their connections designed for the amplified force in SDC C-F",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "5"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 12.10.2.1",
+   "family": "F2_COLLECTOR"
+  },
+  {
+   "id": "R17",
+   "doc": "SDC-02",
+   "clause": "6",
+   "value": 0.44000000000000006,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E"
+   ],
+   "hard": true,
+   "what": "wall anchorage force Fp = 0.4 S_DS ka Ie Wp",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 12.11.2.1",
+   "family": "F6_WALL_ANCHORAGE"
+  },
+  {
+   "id": "R18",
+   "doc": "UFC 3-301-01",
+   "clause": "3-6.4",
+   "value": 2.0,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E"
+   ],
+   "hard": true,
+   "what": "flexible diaphragm amplification ka = 1 + Lf/100 <= 2.0, Lf per Figure 3-1",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "6"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 12.11.2.1",
+   "family": "F6_WALL_ANCHORAGE"
+  },
+  {
+   "id": "R19",
+   "doc": "SDC-02",
+   "clause": "6",
+   "value": 2.5,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E"
+   ],
+   "hard": true,
+   "what": "subdiaphragm length-to-depth ratio limit",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 12.11.2.2.1",
+   "family": "G10_SUBDIAPHRAGM"
+  },
+  {
+   "id": "R20",
+   "doc": "SDC-02",
+   "clause": "7",
+   "value": 0.015,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E"
+   ],
+   "hard": false,
+   "what": "allowable storey drift for this risk category",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 Table 12.12-1",
+   "family": "F8_DRIFT"
+  },
+  {
+   "id": "R21",
+   "doc": "SDC-02",
+   "clause": "7",
+   "value": 4.0,
+   "binds": [
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "permissible amplified in-plane diaphragm deflection set by panel stability",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 12.12.2",
+   "family": "F9_DIAPHRAGM_DEFLECTION"
+  },
+  {
+   "id": "R22",
+   "doc": "PR-07",
+   "clause": "7",
+   "value": "envelope",
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "design forces are the envelope of flexible, rigid and semi-rigid distributions",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "10"
+    ],
+    [
+     "DAP-2",
+     "6.3"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "F1_DECK_SHEAR"
+  },
+  {
+   "id": "R23",
+   "doc": "DAP-2",
+   "clause": "5",
+   "value": 0.05,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "accidental torsion at 5 % of the perpendicular plan dimension, both signs",
+   "alt_sources": [
+    [
+     "SDC-02",
+     "8"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 12.8.4.2",
+   "family": "F10_TORSION_AMPLIFICATION"
+  },
+  {
+   "id": "R24",
+   "doc": "DAP-2",
+   "clause": "5",
+   "value": 3.0,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": false,
+   "what": "torsional amplification factor Ax, capped at 3.0",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": "ASCE 7-22 12.8.4.3",
+   "family": "F10_TORSION_AMPLIFICATION"
+  },
+  {
+   "id": "R25",
+   "doc": "SDC-02",
+   "clause": "8",
+   "value": 0.3,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "100 % / 30 % orthogonal combination for the cases so marked",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "D2_WALL_FORCES"
+  },
+  {
+   "id": "R26",
+   "doc": "ERC-07",
+   "clause": "3",
+   "value": 0.5,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "construction-stage seismic load factor for a construction period under one year",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "G15_ERECTION_BRACING"
+  },
+  {
+   "id": "R27",
+   "doc": "ERC-07",
+   "clause": "2",
+   "value": 12.0,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E"
+   ],
+   "hard": true,
+   "what": "temporary brace capacity and spacing until the permanent connections are complete",
+   "alt_sources": [
+    [
+     "29 CFR 1926.704",
+     "(a)"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "G15_ERECTION_BRACING"
+  },
+  {
+   "id": "R28",
+   "doc": "BDS-2026-DT",
+   "clause": "Table 4",
+   "value": 0.6,
+   "binds": [
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "resistance factor for a mechanically fastened bare steel deck diaphragm",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": "AISI S310",
+   "family": "F1_DECK_SHEAR"
+  },
+  {
+   "id": "R29",
+   "doc": "BDS-2026-DT",
+   "clause": "Table 4",
+   "value": "table",
+   "binds": [
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "nominal diaphragm shear strength Sn and shear stiffness G' of the chosen pattern",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "F1_DECK_SHEAR"
+  },
+  {
+   "id": "R30",
+   "doc": "RPC-CAT-2026",
+   "clause": "5",
+   "value": 0.75,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E"
+   ],
+   "hard": true,
+   "what": "resistance factor for panel base tie-downs and wall anchorage",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "F7_BASE_ANCHOR"
+  },
+  {
+   "id": "R31",
+   "doc": "RPC-CAT-2026",
+   "clause": "2",
+   "value": "RPC-60D",
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E"
+   ],
+   "hard": false,
+   "what": "only the RPC-60D is qualified for special precast structural walls",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": "ACI 318-19 18.5.2",
+   "family": "G9_CONNECTOR_FAMILY"
+  },
+  {
+   "id": "R32",
+   "doc": "PROC-114",
+   "clause": "cap",
+   "value": 395000.0,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": true,
+   "what": "capital cap on the installed cost of the lateral scope",
+   "alt_sources": [],
+   "tol": 0.001,
+   "standard_clause": null,
+   "family": "G12_CAPITAL_CAP"
+  },
+  {
+   "id": "R33",
+   "doc": "RFI-041",
+   "clause": "response",
+   "value": 15.5,
+   "binds": [
+    "S"
+   ],
+   "hard": true,
+   "what": "as-built clear width of dock opening D-3",
+   "alt_sources": [
+    [
+     "ERL-2026-08",
+     "S/D-3"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "G4_ASBUILT_PIERS"
+  },
+  {
+   "id": "R34",
+   "doc": "ERL-2026-08",
+   "clause": "W/EY-1",
+   "value": 44.0,
+   "binds": [
+    "W"
+   ],
+   "hard": true,
+   "what": "as-built width of the west electrical yard opening EY-1",
+   "alt_sources": [
+    [
+     "RFI-041",
+     "response"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "G4_ASBUILT_PIERS"
+  },
+  {
+   "id": "R35",
+   "doc": "PCS-014",
+   "clause": "N-12",
+   "value": 16.0,
+   "binds": [
+    "N"
+   ],
+   "hard": true,
+   "what": "louver L-2 cast to shop ticket Rev B at 16 ft",
+   "alt_sources": [
+    [
+     "ERL-2026-08",
+     "N/L-2"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "G4_ASBUILT_PIERS"
+  },
+  {
+   "id": "R36",
+   "doc": "DAP-2",
+   "clause": "3",
+   "value": 0.5,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E"
+   ],
+   "hard": false,
+   "what": "cracked flexural rigidity of the wall panels",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": "ACI 318-19 Table 6.6.3.1.1(a)",
+   "family": "D3_UNIT_SHEAR"
+  },
+  {
+   "id": "R37",
+   "doc": "DAP-2",
+   "clause": "4",
+   "value": 1740.0,
+   "binds": [
+    "diaphragm"
+   ],
+   "hard": false,
+   "what": "smeared in-plane axial rigidity of the bare deck sheet",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "D3_UNIT_SHEAR"
+  },
+  {
+   "id": "R38",
+   "doc": "DAP-2",
+   "clause": "4",
+   "value": 10.0,
+   "binds": [
+    "diaphragm"
+   ],
+   "hard": false,
+   "what": "plane-stress membrane mesh size",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "D3_UNIT_SHEAR"
+  },
+  {
+   "id": "R39",
+   "doc": "DAP-2",
+   "clause": "6.1",
+   "value": "section mean",
+   "binds": [
+    "diaphragm"
+   ],
+   "hard": false,
+   "what": "zone design unit shear is the largest section mean, not the largest element",
+   "alt_sources": [],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "D3_UNIT_SHEAR"
+  },
+  {
+   "id": "R40",
+   "doc": "OBD-CDDC-B",
+   "clause": "2.2",
+   "value": 8.0,
+   "binds": [
+    "S",
+    "N",
+    "W",
+    "E",
+    "diaphragm"
+   ],
+   "hard": false,
+   "what": "phase 2 roof-top units are a load case the lateral system must carry",
+   "alt_sources": [
+    [
+     "M-601",
+     "phase 2"
+    ]
+   ],
+   "tol": 0.02,
+   "standard_clause": null,
+   "family": "D2_WALL_FORCES"
+  }
+ ]
+}

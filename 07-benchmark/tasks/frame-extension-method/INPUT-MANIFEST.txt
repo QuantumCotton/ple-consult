@@ -1,0 +1,37 @@
+# Input files in this task world. Not included here (too large); any file is available from Chris on request. The set lives in the public gated dataset google/physical-engineerings-last-exam on Hugging Face.
+
+       118  filesystem/field_eng__constructability_4d__blind/catalogue/concrete_mix_schedule.csv
+       189  filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_catalogue.csv
+       206  filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_components.csv
+       175  filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_duty_classes.csv
+       177  filesystem/field_eng__constructability_4d__blind/catalogue/shoring_catalogue.csv
+        37  filesystem/field_eng__constructability_4d__blind/catalogue/shoring_grid_options.csv
+      2522  filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md
+       687  filesystem/field_eng__constructability_4d__blind/method_statements/MS-14_facade_replacement_OTHER_SCOPE.md
+  25970730  filesystem/field_eng__constructability_4d__blind/model/L1_HW_IFC.ifc
+  37304738  filesystem/field_eng__constructability_4d__blind/model/L3_HW_IFC.ifc
+      8757  filesystem/field_eng__constructability_4d__blind/model/column_schedule.csv
+       201  filesystem/field_eng__constructability_4d__blind/model/grid_schedule.csv
+      2599  filesystem/field_eng__constructability_4d__blind/model/slab_schedule.csv
+       250  filesystem/field_eng__constructability_4d__blind/model/storey_schedule.csv
+      1100  filesystem/field_eng__constructability_4d__blind/model/zone_schedule.csv
+         0  filesystem/field_eng__constructability_4d__blind/output/.keep
+     17074  filesystem/field_eng__constructability_4d__blind/programme/SUPERSEDED_baseline_programme_revA.csv
+     34136  filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv
+      8885  filesystem/field_eng__constructability_4d__blind/programme/precedence_index.csv
+      3015  filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv
+      9552  filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_1408.md
+      3808  filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_250.md
+      1169  filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_34.md
+      8346  filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_450_definitions.md
+     36498  filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_451.md
+      5804  filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_703.md
+      1210  filesystem/field_eng__constructability_4d__blind/rules/TWP-09_parameters.csv
+       831  filesystem/field_eng__constructability_4d__blind/rules/TWP-09_rev_B_SUPERSEDED.md
+     12519  filesystem/field_eng__constructability_4d__blind/rules/TWP-09_temporary_works_procedure.md
+        90  filesystem/field_eng__constructability_4d__blind/site/crane_chart.csv
+       145  filesystem/field_eng__constructability_4d__blind/site/crane_standing_positions.csv
+       295  filesystem/field_eng__constructability_4d__blind/site/existing_occupation.csv
+       182  filesystem/field_eng__constructability_4d__blind/site/overhead_services.csv
+       147  filesystem/field_eng__constructability_4d__blind/site/power_line_clearance_table_A.csv
+     12936  filesystem/field_eng__constructability_4d__blind/task.md

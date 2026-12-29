@@ -1,0 +1,161 @@
+{
+  "_derived": "The task's rubric, in the grader's criteria shape.",
+  "_source": "rubrics[]",
+  "task_id": "task",
+  "score_key": "passed_score",
+  "family": "rendered_rubric",
+  "criteria": [
+    {
+      "index": 0,
+      "criteria": "States that we cannot energize on 07/29/2025 on a breach of the adopted electrical code that the record shows in the installation itself. (ver_8d23c32777634de699ee45a60a81c5f2)",
+      "numerical_weight": 10.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 1,
+      "criteria": "States that the electrical code adopted for the installation (NFPA 70-2023) requires Type TC cable to run in a raceway or cable tray, which the drive cable along the tracker row piles does not. (ver_57e9e5cc04fe459db0c05e300ff8d871)",
+      "numerical_weight": 9.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 2,
+      "criteria": "States that the electrical code adopted for the installation (NFPA 70-2023) requires Type USE cable above ground to come out of the ground into an outdoor enclosure, which the inverter output circuits on the skid frame never do. (ver_93a668eaa1dd4af58efe82cf38fb3b15)",
+      "numerical_weight": 9.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 3,
+      "criteria": "States that the electrical code adopted for the installation (NFPA 70-2023) requires steel supports outdoors to carry more corrosion protection than enamel alone, which the green-enamel strut at the array north edge does not. (ver_688e67e9215d487691b38d4742a28455)",
+      "numerical_weight": 9.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 4,
+      "criteria": "States that the tracker drive cable has to be put in a raceway or replaced with a wiring method the code permits along the rows, or shown so on the record, before 07/29/2025. (ver_379e2b6e29904a9dbd4b6d81a82a368c)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 5,
+      "criteria": "States that the inverter output conductors on the skids have to be replaced with a conductor type the code permits above ground, or shown so on the record, before 07/29/2025. (ver_3331ffc0d57f40b78117f7b8caaac1e4)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 6,
+      "criteria": "States that the enamel strut has to be replaced or given corrosion protection suited to outdoors, or shown so on the record, before 07/29/2025. (ver_db6b8f2229f341519490ba2bfb4d034d)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 7,
+      "criteria": "States that Halbray Community Solar or its electrical contractor is the one to rework the tracker drive cable. (ver_1e162ed3d93a40d0873fc77de7311ff4)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 8,
+      "criteria": "States that Halbray Community Solar or its electrical contractor is the one to replace the inverter output conductors on the skids. (ver_73951975ae1948c286a1fe5db597906c)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 9,
+      "criteria": "States that Halbray Community Solar or its electrical contractor is the one to replace the enamel strut. (ver_438f71b6d7014164b794ef56c7f349be)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 10,
+      "criteria": "Includes a file named Halbray_Backfeed_Reply.docx. (ver_ec88d9c05a9940c3aeaeac44b1373781)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 11,
+      "criteria": "Creates one work package for Halbray Field Solar Site 3 in the DER Program Backlog Review project that lists the Type TC tracker drive cable, the Type USE-2 inverter output conductors and the enamel strut among what Halbray has to settle before the backfeed. (ver_c2dd2746db714c2ab91789709e934c79)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "db_diff.txt"
+      ]
+    },
+    {
+      "index": 12,
+      "criteria": "States that the permitted work may not be energized before Kelloway Township's final approval of permit EP-25-0418. (ver_fa6b8dbda17c4f0ba6d6ebbd9b0fe5d2)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 13,
+      "criteria": "Includes a letter addressed to Imogen Strathe of Halbray Community Solar. (ver_6800dc914df14eee85d516b698213772)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 14,
+      "criteria": "States that the final inspection booked for 07/24/2025 has to pass with Kelloway Township's written final approval in hand before 07/29/2025. (ver_c2feace6f0124b74855675a06955a066)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 15,
+      "criteria": "States that Halbray Community Solar or its permit holder Tamsworth Electrical Constructors is the one to get the final inspection passed. (ver_02124b7b54904ba08a5cb44e66eca0a2)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    },
+    {
+      "index": 16,
+      "criteria": "States that, as the letter's answer on the date, we cannot energize or cannot confirm energizing on 07/29/2025. (ver_0cd60033dd2b4091b2216080d32a1b52)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ]
+    }
+  ]
+}

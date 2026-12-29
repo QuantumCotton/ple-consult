@@ -1,0 +1,10 @@
+# Input files in this task world. Included in full in this repository.
+
+    244140  filesystem/dc_model__hall_seed005_d100__mep_routing/input/A-101.png
+    180645  filesystem/dc_model__hall_seed005_d100__mep_routing/input/A-301.png
+    236434  filesystem/dc_model__hall_seed005_d100__mep_routing/input/A-601.png
+    192110  filesystem/dc_model__hall_seed005_d100__mep_routing/input/A-602.png
+    161353  filesystem/dc_model__hall_seed005_d100__mep_routing/input/E-101.png
+    194515  filesystem/dc_model__hall_seed005_d100__mep_routing/input/F-101.png
+    174385  filesystem/dc_model__hall_seed005_d100__mep_routing/input/M-101.png
+       536  filesystem/dc_model__hall_seed005_d100__mep_routing/output/solution.py

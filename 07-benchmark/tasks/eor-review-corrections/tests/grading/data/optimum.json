@@ -1,0 +1,153 @@
+{
+ "BP-2": {
+  "branch_optima_usd": {
+   "AMENDMENT": 57659.67
+  },
+  "gap_usd": 556.8,
+  "integer_optimum_usd": 57659.67,
+  "lp_gap_pct": 9.83,
+  "lp_relaxation_bound_usd": 51991.67,
+  "lp_relaxation_config": {
+   "option": 2,
+   "post": true
+  },
+  "naive_baseline": {
+   "D": 7,
+   "description": "every valid comment incorporated, closure taken correctly, one re-issue PDF per discipline, Option 1 overflow, issued as an amendment",
+   "n_bundles": 5,
+   "name": "per_discipline_bundles_all_comments_option1",
+   "total": 91496.47
+  },
+  "note": "O is scored against the LP RELAXATION bound, which is strictly below the integer optimum, so exact attainment is impossible. The integer optimum, its runner-up and the enumeration count certify it.",
+  "optimal_plan": {
+   "bundles": [
+    [
+     "C-",
+     "E-",
+     "GI"
+    ],
+    [
+     "M-"
+    ],
+    [
+     "S-"
+    ]
+   ],
+   "declined": [
+    "EOR-2-011"
+   ],
+   "delay_days": 1,
+   "incorporated": [
+    "EOR-2-001",
+    "EOR-2-004",
+    "EOR-2-006",
+    "EOR-2-009",
+    "EOR-2-013",
+    "EOR-2-023",
+    "EOR-2-025",
+    "EOR-2-029",
+    "EOR-2-031"
+   ],
+   "ledger": {
+    "added_sheets_usd": 12800.0,
+    "bundles_usd": 14400.0,
+    "delay_usd": 2740.0,
+    "non_concurrence_usd": 2400.0,
+    "overflow_option_usd": 1760.0,
+    "revision_marks_usd": 3840.0,
+    "sheets_usd": 19719.67,
+    "total_usd": 57659.67
+   },
+   "n_bundles": 3,
+   "option": 2,
+   "post": true
+  },
+  "plans_enumerated": 32,
+  "runner_up_plan": {
+   "declined": [],
+   "delay_days": 1,
+   "n_bundles": 3,
+   "option": 2,
+   "post": true
+  },
+  "runner_up_usd": 58216.47
+ },
+ "BP-3": {
+  "branch_optima_usd": {
+   "AMENDMENT": 51693.2,
+   "PRE_ADVERTISEMENT_REISSUE": 46053.2
+  },
+  "gap_usd": 1021.2,
+  "integer_optimum_usd": 46053.2,
+  "lp_gap_pct": 1.834,
+  "lp_relaxation_bound_usd": 45208.4,
+  "lp_relaxation_config": {
+   "option": 1,
+   "post": false
+  },
+  "naive_baseline": {
+   "D": 0,
+   "description": "every valid comment incorporated, closure taken correctly, one re-issue PDF per discipline, Option 1 overflow, issued as an amendment",
+   "n_bundles": 6,
+   "name": "per_discipline_bundles_all_comments_option1",
+   "total": 71497.84
+  },
+  "note": "O is scored against the LP RELAXATION bound, which is strictly below the integer optimum, so exact attainment is impossible. The integer optimum, its runner-up and the enumeration count certify it.",
+  "optimal_plan": {
+   "bundles": [
+    [
+     "A-",
+     "GI",
+     "T-"
+    ],
+    [
+     "E-",
+     "M-",
+     "S-"
+    ]
+   ],
+   "declined": [
+    "EOR-3-030"
+   ],
+   "delay_days": 0,
+   "incorporated": [
+    "EOR-3-002",
+    "EOR-3-004",
+    "EOR-3-006",
+    "EOR-3-008",
+    "EOR-3-010",
+    "EOR-3-014",
+    "EOR-3-024",
+    "EOR-3-026",
+    "EOR-3-028",
+    "EOR-3-032",
+    "EOR-3-034"
+   ],
+   "ledger": {
+    "added_sheets_usd": 12800.0,
+    "bundles_usd": 9600.0,
+    "delay_usd": 0.0,
+    "non_concurrence_usd": 2400.0,
+    "overflow_option_usd": 0.0,
+    "revision_marks_usd": 0.0,
+    "sheets_usd": 21253.2,
+    "total_usd": 46053.2
+   },
+   "n_bundles": 2,
+   "option": 1,
+   "post": false
+  },
+  "plans_enumerated": 64,
+  "runner_up_plan": {
+   "declined": [
+    "EOR-3-028",
+    "EOR-3-030"
+   ],
+   "delay_days": 0,
+   "n_bundles": 2,
+   "option": 1,
+   "post": false
+  },
+  "runner_up_usd": 47074.4
+ }
+}

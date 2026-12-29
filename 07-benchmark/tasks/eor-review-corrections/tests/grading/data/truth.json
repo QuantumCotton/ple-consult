@@ -1,0 +1,3443 @@
+{
+ "caps": {
+  "mb": 50.0,
+  "sheets": 50
+ },
+ "delay": {
+  "per_day": 2600.0,
+  "per_day2": 140.0
+ },
+ "judge_targets": {
+  "J1_layers": "G-ANNO-REVC",
+  "J2_state_bp3": "PRE_ADVERTISEMENT_REISSUE",
+  "J3_option_bp2": 2
+ },
+ "packages": {
+  "BP-2": {
+   "admissible_states": [
+    "AMENDMENT"
+   ],
+   "advertised": "2026-07-06",
+   "advertisement_scheduled": "",
+   "bid_opening": "2026-09-28",
+   "branches": {
+    "AMENDMENT": {
+     "added_sheets": {
+      "EOR-2-023": "M-502A",
+      "EOR-2-025": "S-201A"
+     },
+     "amendment_file": "74213Amend0003dwg.pdf",
+     "amendment_number": "0003",
+     "bundles": [
+      [
+       "C-",
+       "E-",
+       "GI"
+      ],
+      [
+       "M-"
+      ],
+      [
+       "S-"
+      ]
+     ],
+     "comments": {
+      "EOR-2-001": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 10.7724,
+       "author": "R. Ostrander",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-2-001",
+       "new_sheet": "",
+       "primary_sheet": "S-101",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "S-101"
+       ],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-2-004": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 25.8221,
+       "author": "R. Ostrander",
+       "change_kind": "DELETION",
+       "closure": "INCORPORATED",
+       "colour": "red",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-2-004",
+       "new_sheet": "",
+       "primary_sheet": "S-502",
+       "primary_view": "A",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "S-502"
+       ],
+       "sheets_impacted": [
+        "E-101",
+        "E-501",
+        "M-101",
+        "M-401",
+        "M-501",
+        "M-502",
+        "S-102",
+        "S-301"
+       ],
+       "significance": "CRITICAL",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-2-006": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 16.4341,
+       "author": "D. Fenwick",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-2-006",
+       "new_sheet": "",
+       "primary_sheet": "M-101",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "M-101"
+       ],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-2-009": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 25.858,
+       "author": "P. Okonjo",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-2-009",
+       "new_sheet": "",
+       "primary_sheet": "C-101",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "C-101"
+       ],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-2-011": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 6.8,
+       "author": "P. Okonjo",
+       "change_kind": "NONE",
+       "closure": "NON_CONCUR_DOCUMENTED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": false,
+       "markup_ref": "MK-2-011",
+       "new_sheet": "",
+       "primary_sheet": "C-501",
+       "primary_view": "A",
+       "response": "NON_CONCUR",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "LOW",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-2-013": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 13.0,
+       "author": "L. Marchetti",
+       "change_kind": "CLARIFICATION",
+       "closure": "INCORPORATED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": true,
+       "markup_ref": "MK-2-013",
+       "new_sheet": "",
+       "primary_sheet": "E-001",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "E-001"
+       ],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-2-015": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 19.2908,
+       "author": "M. Delacroix",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-2-015",
+       "new_sheet": "",
+       "primary_sheet": "M-301",
+       "primary_view": "1",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VOID",
+       "void_reason": "NOT_REGISTERED_IN_FIELD"
+      },
+      "EOR-2-017": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 10.2641,
+       "author": "G. Halvorsen",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-2-017",
+       "new_sheet": "",
+       "primary_sheet": "S-201",
+       "primary_view": "1",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "AUTHOR_NOT_ON_ROSTER"
+      },
+      "EOR-2-019": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 6.7452,
+       "author": "J. Vandermeer",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-2-019",
+       "new_sheet": "",
+       "primary_sheet": "S-501",
+       "primary_view": "C",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "NO_TIMESTAMP"
+      },
+      "EOR-2-021": {
+       "alt_primary_sheet": "S-102",
+       "alt_primary_view": "1",
+       "area_in2": 0.0,
+       "author": "R. Ostrander",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-2-021",
+       "new_sheet": "",
+       "primary_sheet": "",
+       "primary_view": "",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VOID",
+       "void_reason": "SUPERSEDED_SHEET"
+      },
+      "EOR-2-023": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 18.8108,
+       "author": "D. Fenwick",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-2-023",
+       "new_sheet": "M-502A",
+       "primary_sheet": "M-401",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "M-401",
+        "M-502A"
+       ],
+       "sheets_impacted": [
+        "E-101",
+        "M-101"
+       ],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-2-025": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 12.5208,
+       "author": "R. Ostrander",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-2-025",
+       "new_sheet": "S-201A",
+       "primary_sheet": "S-101",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "S-101",
+        "S-201A"
+       ],
+       "sheets_impacted": [],
+       "significance": "CRITICAL",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-2-027": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 7.92,
+       "author": "K. Aoyama",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "blue",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-2-027",
+       "new_sheet": "",
+       "primary_sheet": "M-501",
+       "primary_view": "A",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "LOW",
+       "validity": "VOID",
+       "void_reason": "NOT_REGISTERED_IN_FIELD"
+      },
+      "EOR-2-029": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 9.6,
+       "author": "L. Marchetti",
+       "change_kind": "CLARIFICATION",
+       "closure": "INCORPORATED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": true,
+       "markup_ref": "MK-2-029",
+       "new_sheet": "",
+       "primary_sheet": "E-101",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "E-101"
+       ],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-2-031": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 6.4,
+       "author": "D. Fenwick",
+       "change_kind": "CLARIFICATION",
+       "closure": "INCORPORATED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": true,
+       "markup_ref": "MK-2-031",
+       "new_sheet": "",
+       "primary_sheet": "M-301",
+       "primary_view": "2",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "M-301"
+       ],
+       "sheets_impacted": [],
+       "significance": "LOW",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-2-033": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 8.4,
+       "author": "J. Vandermeer",
+       "change_kind": "NONE",
+       "closure": "CLOSED_ELEVATED",
+       "colour": "blue",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-2-033",
+       "new_sheet": "",
+       "primary_sheet": "S-002",
+       "primary_view": "1",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "CLOSED_WITH_ELEVATION"
+      }
+     },
+     "cost": 57659.67,
+     "declined": [
+      "EOR-2-011"
+     ],
+     "delta_alphabet": "numeral",
+     "full_dense_sheets": [
+      "M-501",
+      "S-502"
+     ],
+     "full_sheets": [
+      "C-101",
+      "M-101",
+      "M-501",
+      "S-101",
+      "S-102",
+      "S-502"
+     ],
+     "incorporated": [
+      "EOR-2-001",
+      "EOR-2-004",
+      "EOR-2-006",
+      "EOR-2-009",
+      "EOR-2-013",
+      "EOR-2-023",
+      "EOR-2-025",
+      "EOR-2-029",
+      "EOR-2-031"
+     ],
+     "index_action": {
+      "C-101": "REPLACE",
+      "C-102": "UNCHANGED",
+      "C-301": "UNCHANGED",
+      "C-501": "UNCHANGED",
+      "E-001": "REPLACE",
+      "E-002": "UNCHANGED",
+      "E-004": "UNCHANGED",
+      "E-101": "REPLACE",
+      "E-501": "REPLACE",
+      "G-001": "UNCHANGED",
+      "GI-001": "REPLACE",
+      "GI-002": "UNCHANGED",
+      "M-001": "UNCHANGED",
+      "M-002": "UNCHANGED",
+      "M-003": "UNCHANGED",
+      "M-101": "REPLACE",
+      "M-102": "UNCHANGED",
+      "M-301": "REPLACE",
+      "M-401": "REPLACE",
+      "M-501": "REPLACE",
+      "M-502": "REPLACE",
+      "M-502A": "ADD",
+      "S-001": "UNCHANGED",
+      "S-002": "UNCHANGED",
+      "S-101": "REPLACE",
+      "S-102": "REPLACE",
+      "S-201": "UNCHANGED",
+      "S-201A": "ADD",
+      "S-301": "REPLACE",
+      "S-501": "UNCHANGED",
+      "S-502": "REPLACE"
+     },
+     "index_names": {
+      "C-101": "SITE UTILITY PLAN",
+      "C-102": "SITE GRADING AND DRAINAGE PLAN",
+      "C-301": "SITE UTILITY SECTIONS",
+      "C-501": "CIVIL DETAILS",
+      "E-001": "ELECTRICAL PANEL SCHEDULES",
+      "E-002": "ELECTRICAL LOAD SUMMARY",
+      "E-004": "ELECTRICAL SYMBOLS AND ABBREVIATIONS LEGEND",
+      "E-101": "CUP POWER PLAN",
+      "E-501": "ELECTRICAL DETAILS",
+      "G-001": "COVER SHEET",
+      "GI-001": "DRAWING INDEX",
+      "GI-002": "GENERAL NOTES, ABBREVIATIONS AND LEGEND",
+      "M-001": "MECHANICAL EQUIPMENT SCHEDULES",
+      "M-002": "CHILLED WATER PUMP SCHEDULE",
+      "M-003": "MECHANICAL GENERAL NOTES AND LEGEND",
+      "M-101": "CUP CHILLED WATER PLAN",
+      "M-102": "CUP CONDENSER WATER PLAN",
+      "M-301": "CHILLED WATER PLANT SECTIONS",
+      "M-401": "CHILLER BAY ENLARGED PLAN",
+      "M-501": "PIPING DETAILS",
+      "M-502": "EQUIPMENT ANCHORAGE DETAILS",
+      "M-502A": "CHILLER PAD ANCHORAGE DETAILS",
+      "S-001": "STRUCTURAL SYMBOLS AND ABBREVIATIONS",
+      "S-002": "STRUCTURAL GENERAL NOTES",
+      "S-101": "CUP FOUNDATION PLAN",
+      "S-102": "CUP ROOF FRAMING PLAN",
+      "S-201": "CUP EXTERIOR ELEVATIONS",
+      "S-201A": "BRACED BAY FRAMING ELEVATIONS",
+      "S-301": "CUP BUILDING SECTIONS",
+      "S-501": "FOUNDATION DETAILS",
+      "S-502": "FRAMING DETAILS"
+     },
+     "index_order": [
+      "G-001",
+      "GI-002",
+      "GI-001",
+      "C-101",
+      "C-102",
+      "C-301",
+      "C-501",
+      "S-001",
+      "S-002",
+      "S-101",
+      "S-102",
+      "S-201",
+      "S-201A",
+      "S-301",
+      "S-501",
+      "S-502",
+      "M-003",
+      "M-001",
+      "M-002",
+      "M-101",
+      "M-102",
+      "M-301",
+      "M-401",
+      "M-501",
+      "M-502",
+      "M-502A",
+      "E-004",
+      "E-001",
+      "E-002",
+      "E-101",
+      "E-501"
+     ],
+     "ink": {
+      "C-101": 25.858,
+      "E-001": 13.0,
+      "E-101": 9.6,
+      "M-101": 16.4341,
+      "M-301": 6.4,
+      "M-401": 18.8108,
+      "S-101": 23.2932,
+      "S-502": 25.8221
+     },
+     "issue_state": "AMENDMENT",
+     "ledger": {
+      "added_sheets_usd": 12800.0,
+      "bundles_usd": 14400.0,
+      "delay_usd": 2740.0,
+      "non_concurrence_usd": 2400.0,
+      "overflow_option_usd": 1760.0,
+      "revision_marks_usd": 3840.0,
+      "sheets_usd": 19719.67,
+      "total_usd": 57659.67
+     },
+     "n_bundles": 3,
+     "new_mark": "3",
+     "overflow_option": 2,
+     "revision_layers": [
+      "G-ANNO-REVC",
+      "G-ANNO-REVS"
+     ],
+     "schedule": {
+      "days": 14,
+      "deadline": "2026-09-13",
+      "delay_days": 1,
+      "finish": "2026-09-14"
+     },
+     "touched_sheets": [
+      "C-101",
+      "E-001",
+      "E-101",
+      "E-501",
+      "GI-001",
+      "M-101",
+      "M-301",
+      "M-401",
+      "M-501",
+      "M-502",
+      "S-101",
+      "S-102",
+      "S-301",
+      "S-502"
+     ]
+    }
+   },
+   "callout_edges": [
+    [
+     [
+      "C-101",
+      "1"
+     ],
+     [
+      "C-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "C-101",
+      "1"
+     ],
+     [
+      "C-301",
+      "1"
+     ],
+     "section"
+    ],
+    [
+     [
+      "C-102",
+      "1"
+     ],
+     [
+      "C-501",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "C-301",
+      "1"
+     ],
+     [
+      "C-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "E-101",
+      "1"
+     ],
+     [
+      "E-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "E-101",
+      "1"
+     ],
+     [
+      "M-401",
+      "1"
+     ],
+     "enlarged"
+    ],
+    [
+     [
+      "E-501",
+      "A"
+     ],
+     [
+      "S-502",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "M-101",
+      "1"
+     ],
+     [
+      "M-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "M-101",
+      "1"
+     ],
+     [
+      "M-401",
+      "1"
+     ],
+     "enlarged"
+    ],
+    [
+     [
+      "M-101",
+      "1"
+     ],
+     [
+      "M-301",
+      "1"
+     ],
+     "section"
+    ],
+    [
+     [
+      "M-102",
+      "1"
+     ],
+     [
+      "M-501",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "M-301",
+      "1"
+     ],
+     [
+      "M-501",
+      "C"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "M-401",
+      "1"
+     ],
+     [
+      "M-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "M-401",
+      "1"
+     ],
+     [
+      "M-502",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "M-501",
+      "A"
+     ],
+     [
+      "S-502",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "M-502",
+      "A"
+     ],
+     [
+      "S-502",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-101",
+      "1"
+     ],
+     [
+      "S-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-101",
+      "1"
+     ],
+     [
+      "S-501",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-101",
+      "1"
+     ],
+     [
+      "S-301",
+      "1"
+     ],
+     "section"
+    ],
+    [
+     [
+      "S-102",
+      "1"
+     ],
+     [
+      "S-502",
+      "C"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-102",
+      "1"
+     ],
+     [
+      "S-301",
+      "2"
+     ],
+     "section"
+    ],
+    [
+     [
+      "S-201",
+      "1"
+     ],
+     [
+      "S-501",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-201",
+      "1"
+     ],
+     [
+      "S-201",
+      "2"
+     ],
+     "elevation"
+    ],
+    [
+     [
+      "S-201",
+      "2"
+     ],
+     [
+      "S-301",
+      "1"
+     ],
+     "section"
+    ],
+    [
+     [
+      "S-301",
+      "1"
+     ],
+     [
+      "S-501",
+      "C"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-301",
+      "2"
+     ],
+     [
+      "S-502",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-501",
+      "C"
+     ],
+     [
+      "S-502",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-502",
+      "D"
+     ],
+     [
+      "S-501",
+      "A"
+     ],
+     "detail"
+    ]
+   ],
+   "cost_minimal_state": "AMENDMENT",
+   "sheet_meta": {
+    "C-101": {
+     "chk": "EGH",
+     "defects": [],
+     "dense": false,
+     "des": "PDN",
+     "disc": "C-",
+     "drw": "RCM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "1",
+      "2"
+     ],
+     "mb": 12.5,
+     "n_blocks": 1,
+     "name": "SITE UTILITY PLAN",
+     "seal": "CIVIL"
+    },
+    "C-102": {
+     "chk": "PDN",
+     "defects": [
+      "CHK_EQUALS_DES"
+     ],
+     "dense": false,
+     "des": "PDN",
+     "disc": "C-",
+     "drw": "RCM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "1",
+      "2"
+     ],
+     "mb": 11.4,
+     "n_blocks": 1,
+     "name": "SITE GRADING AND DRAINAGE PLAN",
+     "seal": "CIVIL"
+    },
+    "C-301": {
+     "chk": "EGH",
+     "defects": [],
+     "dense": false,
+     "des": "PDN",
+     "disc": "C-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "A",
+      "1",
+      "2"
+     ],
+     "mb": 5.7,
+     "n_blocks": 1,
+     "name": "SITE UTILITY SECTIONS",
+     "seal": "CIVIL"
+    },
+    "C-501": {
+     "chk": "EGH",
+     "defects": [],
+     "dense": true,
+     "des": "PDN",
+     "disc": "C-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "A",
+      "1",
+      "2"
+     ],
+     "mb": 5.0,
+     "n_blocks": 3,
+     "name": "CIVIL DETAILS",
+     "seal": "CIVIL"
+    },
+    "E-001": {
+     "chk": "FEO",
+     "defects": [],
+     "dense": false,
+     "des": "CLR",
+     "disc": "E-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "1",
+      "2"
+     ],
+     "mb": 4.4,
+     "n_blocks": 1,
+     "name": "ELECTRICAL PANEL SCHEDULES",
+     "seal": "ELECTRICAL"
+    },
+    "E-002": {
+     "chk": "FEO",
+     "defects": [],
+     "dense": false,
+     "des": "CLR",
+     "disc": "E-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "1",
+      "2"
+     ],
+     "mb": 3.5,
+     "n_blocks": 1,
+     "name": "ELECTRICAL LOAD SUMMARY",
+     "seal": "ELECTRICAL"
+    },
+    "E-004": {
+     "chk": "FEO",
+     "defects": [],
+     "dense": false,
+     "des": "CLR",
+     "disc": "E-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "1"
+     ],
+     "mb": 2.8,
+     "n_blocks": 1,
+     "name": "ELECTRICAL SYMBOLS AND ABBREVIATIONS LEGEND",
+     "seal": "ELECTRICAL"
+    },
+    "E-101": {
+     "chk": "FEO",
+     "defects": [],
+     "dense": false,
+     "des": "CLR",
+     "disc": "E-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "A",
+      "1",
+      "2"
+     ],
+     "mb": 10.9,
+     "n_blocks": 1,
+     "name": "CUP POWER PLAN",
+     "seal": "ELECTRICAL"
+    },
+    "E-501": {
+     "chk": "FEO",
+     "defects": [
+      "SEAL_DISCIPLINE_MISMATCH"
+     ],
+     "dense": false,
+     "des": "CLR",
+     "disc": "E-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "1",
+      "2"
+     ],
+     "mb": 4.8,
+     "n_blocks": 2,
+     "name": "ELECTRICAL DETAILS",
+     "seal": "MECHANICAL"
+    },
+    "G-001": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": false,
+     "des": "AJL",
+     "disc": "G-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "1",
+      "2"
+     ],
+     "mb": 3.5,
+     "n_blocks": 1,
+     "name": "COVER SHEET",
+     "seal": "ARCHITECTURAL"
+    },
+    "GI-001": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": false,
+     "des": "AJL",
+     "disc": "GI",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "1",
+      "2"
+     ],
+     "mb": 2.6,
+     "n_blocks": 1,
+     "name": "DRAWING INDEX",
+     "seal": "ARCHITECTURAL"
+    },
+    "GI-002": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": false,
+     "des": "AJL",
+     "disc": "GI",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "1",
+      "2"
+     ],
+     "mb": 2.9,
+     "n_blocks": 1,
+     "name": "GENERAL NOTES, ABBREVIATIONS AND LEGEND",
+     "seal": "ARCHITECTURAL"
+    },
+    "M-001": {
+     "chk": "WKT",
+     "defects": [],
+     "dense": false,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "1",
+      "2"
+     ],
+     "mb": 4.0,
+     "n_blocks": 1,
+     "name": "MECHANICAL EQUIPMENT SCHEDULES",
+     "seal": "MECHANICAL"
+    },
+    "M-002": {
+     "chk": "WKT",
+     "defects": [],
+     "dense": false,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "1",
+      "2"
+     ],
+     "mb": 3.3,
+     "n_blocks": 1,
+     "name": "CHILLED WATER PUMP SCHEDULE",
+     "seal": "MECHANICAL"
+    },
+    "M-003": {
+     "chk": "WKT",
+     "defects": [],
+     "dense": false,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "1"
+     ],
+     "mb": 3.1,
+     "n_blocks": 1,
+     "name": "MECHANICAL GENERAL NOTES AND LEGEND",
+     "seal": "MECHANICAL"
+    },
+    "M-101": {
+     "chk": "WKT",
+     "defects": [],
+     "dense": false,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "1",
+      "2"
+     ],
+     "mb": 13.6,
+     "n_blocks": 1,
+     "name": "CUP CHILLED WATER PLAN",
+     "seal": "MECHANICAL"
+    },
+    "M-102": {
+     "chk": "WKT",
+     "defects": [],
+     "dense": false,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "A",
+      "1",
+      "2"
+     ],
+     "mb": 12.1,
+     "n_blocks": 1,
+     "name": "CUP CONDENSER WATER PLAN",
+     "seal": "MECHANICAL"
+    },
+    "M-301": {
+     "chk": "WKT",
+     "defects": [],
+     "dense": false,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "A",
+      "1",
+      "2"
+     ],
+     "mb": 7.5,
+     "n_blocks": 2,
+     "name": "CHILLED WATER PLANT SECTIONS",
+     "seal": "MECHANICAL"
+    },
+    "M-401": {
+     "chk": "WKT",
+     "defects": [],
+     "dense": false,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "1",
+      "2"
+     ],
+     "mb": 8.1,
+     "n_blocks": 1,
+     "name": "CHILLER BAY ENLARGED PLAN",
+     "seal": "MECHANICAL"
+    },
+    "M-501": {
+     "chk": "WKT",
+     "defects": [],
+     "dense": true,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "1",
+      "2"
+     ],
+     "mb": 6.1,
+     "n_blocks": 3,
+     "name": "PIPING DETAILS",
+     "seal": "MECHANICAL"
+    },
+    "M-502": {
+     "chk": "WKT",
+     "defects": [],
+     "dense": false,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": false,
+     "history": [
+      "1",
+      "2"
+     ],
+     "mb": 5.2,
+     "n_blocks": 2,
+     "name": "EQUIPMENT ANCHORAGE DETAILS",
+     "seal": "MECHANICAL"
+    },
+    "S-001": {
+     "chk": "AJL",
+     "defects": [],
+     "dense": false,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "1"
+     ],
+     "mb": 2.4,
+     "n_blocks": 1,
+     "name": "STRUCTURAL SYMBOLS AND ABBREVIATIONS",
+     "seal": "STRUCTURAL"
+    },
+    "S-002": {
+     "chk": "AJL",
+     "defects": [],
+     "dense": false,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "1"
+     ],
+     "mb": 2.8,
+     "n_blocks": 1,
+     "name": "STRUCTURAL GENERAL NOTES",
+     "seal": "STRUCTURAL"
+    },
+    "S-101": {
+     "chk": "AJL",
+     "defects": [],
+     "dense": false,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "1",
+      "2"
+     ],
+     "mb": 10.3,
+     "n_blocks": 1,
+     "name": "CUP FOUNDATION PLAN",
+     "seal": "STRUCTURAL"
+    },
+    "S-102": {
+     "chk": "AJL",
+     "defects": [],
+     "dense": false,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "1",
+      "2"
+     ],
+     "mb": 9.4,
+     "n_blocks": 1,
+     "name": "CUP ROOF FRAMING PLAN",
+     "seal": "STRUCTURAL"
+    },
+    "S-201": {
+     "chk": "AJL",
+     "defects": [],
+     "dense": false,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "1",
+      "2"
+     ],
+     "mb": 6.3,
+     "n_blocks": 2,
+     "name": "CUP EXTERIOR ELEVATIONS",
+     "seal": "STRUCTURAL"
+    },
+    "S-301": {
+     "chk": "RCM",
+     "defects": [
+      "CHK_EQUALS_DRW"
+     ],
+     "dense": false,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "A",
+      "1",
+      "2"
+     ],
+     "mb": 7.2,
+     "n_blocks": 2,
+     "name": "CUP BUILDING SECTIONS",
+     "seal": "STRUCTURAL"
+    },
+    "S-501": {
+     "chk": "AJL",
+     "defects": [],
+     "dense": true,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "1",
+      "2"
+     ],
+     "mb": 5.3,
+     "n_blocks": 3,
+     "name": "FOUNDATION DETAILS",
+     "seal": "STRUCTURAL"
+    },
+    "S-502": {
+     "chk": "AJL",
+     "defects": [],
+     "dense": true,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "1",
+      "2"
+     ],
+     "mb": 5.9,
+     "n_blocks": 4,
+     "name": "FRAMING DETAILS",
+     "seal": "STRUCTURAL"
+    }
+   },
+   "solicitation": "N40085-26-R-2041"
+  },
+  "BP-3": {
+   "admissible_states": [
+    "AMENDMENT",
+    "PRE_ADVERTISEMENT_REISSUE"
+   ],
+   "advertised": "",
+   "advertisement_scheduled": "2026-10-12",
+   "bid_opening": "2026-11-12",
+   "branches": {
+    "AMENDMENT": {
+     "added_sheets": {
+      "EOR-3-024": "A-401A",
+      "EOR-3-026": "M-501A"
+     },
+     "amendment_file": "74213Amend0001dwg.pdf",
+     "amendment_number": "0001",
+     "bundles": [
+      [
+       "A-",
+       "GI",
+       "T-"
+      ],
+      [
+       "E-",
+       "M-",
+       "S-"
+      ]
+     ],
+     "comments": {
+      "EOR-3-002": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 20.4108,
+       "author": "H. Sandoval",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-002",
+       "new_sheet": "",
+       "primary_sheet": "A-501",
+       "primary_view": "A",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "A-501"
+       ],
+       "sheets_impacted": [
+        "A-101",
+        "A-301"
+       ],
+       "significance": "CRITICAL",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-004": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 25.0304,
+       "author": "J. Vandermeer",
+       "change_kind": "DELETION",
+       "closure": "INCORPORATED",
+       "colour": "red",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-004",
+       "new_sheet": "",
+       "primary_sheet": "S-501",
+       "primary_view": "A",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "S-501"
+       ],
+       "sheets_impacted": [
+        "A-101",
+        "A-301",
+        "A-501",
+        "E-102",
+        "E-501",
+        "S-101"
+       ],
+       "significance": "CRITICAL",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-006": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 12.1952,
+       "author": "H. Sandoval",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-006",
+       "new_sheet": "",
+       "primary_sheet": "A-502",
+       "primary_view": "A",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "A-502"
+       ],
+       "sheets_impacted": [
+        "A-102"
+       ],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-008": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 18.1652,
+       "author": "D. Fenwick",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-008",
+       "new_sheet": "",
+       "primary_sheet": "M-101",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "M-101"
+       ],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-010": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 15.1774,
+       "author": "L. Marchetti",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-010",
+       "new_sheet": "",
+       "primary_sheet": "E-501",
+       "primary_view": "A",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "E-501"
+       ],
+       "sheets_impacted": [
+        "E-102"
+       ],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-012": {
+       "alt_primary_sheet": "T-501",
+       "alt_primary_view": "A",
+       "area_in2": 0.0,
+       "author": "B. Threlkeld",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-012",
+       "new_sheet": "",
+       "primary_sheet": "",
+       "primary_view": "",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "SUPERSEDED_SHEET"
+      },
+      "EOR-3-014": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 11.2352,
+       "author": "H. Sandoval",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-014",
+       "new_sheet": "",
+       "primary_sheet": "A-001",
+       "primary_view": "2",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "A-001"
+       ],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-016": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 11.5897,
+       "author": "M. Delacroix",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-016",
+       "new_sheet": "",
+       "primary_sheet": "A-501",
+       "primary_view": "B",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VOID",
+       "void_reason": "NOT_REGISTERED_IN_FIELD"
+      },
+      "EOR-3-018": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 7.8363,
+       "author": "P. Okonjo",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-018",
+       "new_sheet": "",
+       "primary_sheet": "A-502",
+       "primary_view": "B",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "NOT_REGISTERED_IN_FIELD"
+      },
+      "EOR-3-020": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 7.9563,
+       "author": "J. Vandermeer",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-020",
+       "new_sheet": "",
+       "primary_sheet": "S-501",
+       "primary_view": "B",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "NO_TIMESTAMP"
+      },
+      "EOR-3-022": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 11.1097,
+       "author": "C. Ballantyne",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-022",
+       "new_sheet": "",
+       "primary_sheet": "E-102",
+       "primary_view": "1",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "AUTHOR_NOT_ON_ROSTER"
+      },
+      "EOR-3-024": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 15.223,
+       "author": "H. Sandoval",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-024",
+       "new_sheet": "A-401A",
+       "primary_sheet": "A-101",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "A-101",
+        "A-401A"
+       ],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-026": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 13.6519,
+       "author": "D. Fenwick",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-026",
+       "new_sheet": "M-501A",
+       "primary_sheet": "M-101",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "M-101",
+        "M-501A"
+       ],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-028": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 8.8,
+       "author": "H. Sandoval",
+       "change_kind": "CLARIFICATION",
+       "closure": "INCORPORATED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": true,
+       "markup_ref": "MK-3-028",
+       "new_sheet": "",
+       "primary_sheet": "A-201",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "A-201"
+       ],
+       "sheets_impacted": [
+        "A-101"
+       ],
+       "significance": "LOW",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-030": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 8.64,
+       "author": "J. Vandermeer",
+       "change_kind": "NONE",
+       "closure": "NON_CONCUR_DOCUMENTED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": false,
+       "markup_ref": "MK-3-030",
+       "new_sheet": "",
+       "primary_sheet": "S-301",
+       "primary_view": "1",
+       "response": "NON_CONCUR",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-032": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 7.48,
+       "author": "T. Brightwater",
+       "change_kind": "CLARIFICATION",
+       "closure": "INCORPORATED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": true,
+       "markup_ref": "MK-3-032",
+       "new_sheet": "",
+       "primary_sheet": "M-301",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "M-301"
+       ],
+       "sheets_impacted": [
+        "M-101"
+       ],
+       "significance": "LOW",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-034": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 6.6,
+       "author": "B. Threlkeld",
+       "change_kind": "CLARIFICATION",
+       "closure": "INCORPORATED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": true,
+       "markup_ref": "MK-3-034",
+       "new_sheet": "",
+       "primary_sheet": "T-501",
+       "primary_view": "B",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "T-501"
+       ],
+       "sheets_impacted": [],
+       "significance": "LOW",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-036": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 9.36,
+       "author": "H. Sandoval",
+       "change_kind": "NONE",
+       "closure": "CLOSED_ELEVATED",
+       "colour": "blue",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-036",
+       "new_sheet": "",
+       "primary_sheet": "A-301",
+       "primary_view": "2",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "CLOSED_WITH_ELEVATION"
+      }
+     },
+     "cost": 51693.2,
+     "declined": [
+      "EOR-3-030"
+     ],
+     "delta_alphabet": "numeral",
+     "full_dense_sheets": [
+      "A-001",
+      "A-301"
+     ],
+     "full_sheets": [
+      "A-001",
+      "A-101",
+      "A-301"
+     ],
+     "incorporated": [
+      "EOR-3-002",
+      "EOR-3-004",
+      "EOR-3-006",
+      "EOR-3-008",
+      "EOR-3-010",
+      "EOR-3-014",
+      "EOR-3-024",
+      "EOR-3-026",
+      "EOR-3-028",
+      "EOR-3-032",
+      "EOR-3-034"
+     ],
+     "index_action": {
+      "A-001": "REPLACE",
+      "A-002": "UNCHANGED",
+      "A-101": "REPLACE",
+      "A-102": "REPLACE",
+      "A-201": "REPLACE",
+      "A-301": "REPLACE",
+      "A-401": "UNCHANGED",
+      "A-401A": "ADD",
+      "A-501": "REPLACE",
+      "A-502": "REPLACE",
+      "E-101": "UNCHANGED",
+      "E-102": "REPLACE",
+      "E-501": "REPLACE",
+      "G-001": "UNCHANGED",
+      "GI-001": "REPLACE",
+      "M-101": "REPLACE",
+      "M-301": "REPLACE",
+      "M-501": "UNCHANGED",
+      "M-501A": "ADD",
+      "S-101": "REPLACE",
+      "S-102": "UNCHANGED",
+      "S-301": "UNCHANGED",
+      "S-501": "REPLACE",
+      "T-101": "UNCHANGED",
+      "T-501": "REPLACE"
+     },
+     "index_names": {
+      "A-001": "PARTITION TYPES AND KEY PLAN",
+      "A-002": "ARCHITECTURAL GENERAL NOTES AND ABBREVIATIONS",
+      "A-101": "DATA HALL 210 FLOOR PLAN",
+      "A-102": "DATA HALL 210 ROOF PLAN",
+      "A-201": "EXTERIOR ELEVATIONS",
+      "A-301": "BUILDING SECTIONS",
+      "A-401": "ELECTRICAL ROOM ENLARGED PLAN",
+      "A-401A": "TELECOM ENTRANCE ROOM ENLARGED PLAN",
+      "A-501": "WALL SECTIONS AND DETAILS",
+      "A-502": "ROOF DETAILS",
+      "E-101": "DATA HALL 210 POWER PLAN",
+      "E-102": "DATA HALL 210 LIGHTING PLAN",
+      "E-501": "ELECTRICAL DETAILS",
+      "G-001": "COVER SHEET",
+      "GI-001": "DRAWING INDEX",
+      "M-101": "DATA HALL 210 CRAH PLAN",
+      "M-301": "AIR DISTRIBUTION SECTIONS",
+      "M-501": "MECHANICAL DETAILS",
+      "M-501A": "CONTAINMENT WALL DUCT PENETRATION DETAILS",
+      "S-101": "DATA HALL 210 FOUNDATION PLAN",
+      "S-102": "DATA HALL 210 ROOF FRAMING PLAN",
+      "S-301": "DATA HALL 210 FRAMING SECTIONS",
+      "S-501": "STRUCTURAL DETAILS",
+      "T-101": "DATA HALL 210 TELECOM PATHWAYPLAN",
+      "T-501": "TELECOM DETAILS"
+     },
+     "index_order": [
+      "G-001",
+      "GI-001",
+      "S-101",
+      "S-102",
+      "S-301",
+      "S-501",
+      "A-002",
+      "A-001",
+      "A-101",
+      "A-102",
+      "A-201",
+      "A-301",
+      "A-401",
+      "A-401A",
+      "A-501",
+      "A-502",
+      "M-101",
+      "M-301",
+      "M-501",
+      "M-501A",
+      "E-101",
+      "E-102",
+      "E-501",
+      "T-101",
+      "T-501"
+     ],
+     "ink": {
+      "A-001": 11.2352,
+      "A-101": 15.223,
+      "A-201": 8.8,
+      "A-501": 20.4108,
+      "A-502": 12.1952,
+      "E-501": 15.1774,
+      "M-101": 31.8171,
+      "M-301": 7.48,
+      "S-501": 25.0304,
+      "T-501": 6.6
+     },
+     "issue_state": "AMENDMENT",
+     "ledger": {
+      "added_sheets_usd": 12800.0,
+      "bundles_usd": 9600.0,
+      "delay_usd": 0.0,
+      "non_concurrence_usd": 2400.0,
+      "overflow_option_usd": 1560.0,
+      "revision_marks_usd": 4080.0,
+      "sheets_usd": 21253.2,
+      "total_usd": 51693.2
+     },
+     "n_bundles": 2,
+     "new_mark": "1",
+     "overflow_option": 1,
+     "revision_layers": [
+      "G-ANNO-REVC",
+      "G-ANNO-REVS"
+     ],
+     "schedule": {
+      "days": 12,
+      "deadline": "2026-10-28",
+      "delay_days": 0,
+      "finish": "2026-09-12"
+     },
+     "touched_sheets": [
+      "A-001",
+      "A-101",
+      "A-102",
+      "A-201",
+      "A-301",
+      "A-501",
+      "A-502",
+      "E-102",
+      "E-501",
+      "GI-001",
+      "M-101",
+      "M-301",
+      "S-101",
+      "S-501",
+      "T-501"
+     ]
+    },
+    "PRE_ADVERTISEMENT_REISSUE": {
+     "added_sheets": {
+      "EOR-3-024": "A-402",
+      "EOR-3-026": "M-502"
+     },
+     "amendment_file": "",
+     "amendment_number": "",
+     "bundles": [
+      [
+       "A-",
+       "GI",
+       "T-"
+      ],
+      [
+       "E-",
+       "M-",
+       "S-"
+      ]
+     ],
+     "comments": {
+      "EOR-3-002": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 20.4108,
+       "author": "H. Sandoval",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-002",
+       "new_sheet": "",
+       "primary_sheet": "A-501",
+       "primary_view": "A",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "A-501"
+       ],
+       "sheets_impacted": [
+        "A-101",
+        "A-301"
+       ],
+       "significance": "CRITICAL",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-004": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 25.0304,
+       "author": "J. Vandermeer",
+       "change_kind": "DELETION",
+       "closure": "INCORPORATED",
+       "colour": "red",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-004",
+       "new_sheet": "",
+       "primary_sheet": "S-501",
+       "primary_view": "A",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "S-501"
+       ],
+       "sheets_impacted": [
+        "A-101",
+        "A-301",
+        "A-501",
+        "E-102",
+        "E-501",
+        "S-101"
+       ],
+       "significance": "CRITICAL",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-006": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 12.1952,
+       "author": "H. Sandoval",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-006",
+       "new_sheet": "",
+       "primary_sheet": "A-502",
+       "primary_view": "A",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "A-502"
+       ],
+       "sheets_impacted": [
+        "A-102"
+       ],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-008": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 18.1652,
+       "author": "D. Fenwick",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-008",
+       "new_sheet": "",
+       "primary_sheet": "M-101",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "M-101"
+       ],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-010": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 15.1774,
+       "author": "L. Marchetti",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-010",
+       "new_sheet": "",
+       "primary_sheet": "E-501",
+       "primary_view": "A",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "E-501"
+       ],
+       "sheets_impacted": [
+        "E-102"
+       ],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-012": {
+       "alt_primary_sheet": "T-501",
+       "alt_primary_view": "A",
+       "area_in2": 0.0,
+       "author": "B. Threlkeld",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-012",
+       "new_sheet": "",
+       "primary_sheet": "",
+       "primary_view": "",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "SUPERSEDED_SHEET"
+      },
+      "EOR-3-014": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 11.2352,
+       "author": "H. Sandoval",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-014",
+       "new_sheet": "",
+       "primary_sheet": "A-001",
+       "primary_view": "2",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "A-001"
+       ],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-016": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 11.5897,
+       "author": "M. Delacroix",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-016",
+       "new_sheet": "",
+       "primary_sheet": "A-501",
+       "primary_view": "B",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VOID",
+       "void_reason": "NOT_REGISTERED_IN_FIELD"
+      },
+      "EOR-3-018": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 7.8363,
+       "author": "P. Okonjo",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-018",
+       "new_sheet": "",
+       "primary_sheet": "A-502",
+       "primary_view": "B",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "NOT_REGISTERED_IN_FIELD"
+      },
+      "EOR-3-020": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 7.9563,
+       "author": "J. Vandermeer",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-020",
+       "new_sheet": "",
+       "primary_sheet": "S-501",
+       "primary_view": "B",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "NO_TIMESTAMP"
+      },
+      "EOR-3-022": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 11.1097,
+       "author": "C. Ballantyne",
+       "change_kind": "NONE",
+       "closure": "VOID",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-022",
+       "new_sheet": "",
+       "primary_sheet": "E-102",
+       "primary_view": "1",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "AUTHOR_NOT_ON_ROSTER"
+      },
+      "EOR-3-024": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 15.223,
+       "author": "H. Sandoval",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-024",
+       "new_sheet": "A-402",
+       "primary_sheet": "A-101",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "A-101",
+        "A-402"
+       ],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-026": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 13.6519,
+       "author": "D. Fenwick",
+       "change_kind": "ADDITION",
+       "closure": "INCORPORATED",
+       "colour": "green",
+       "declinable": false,
+       "incorporated": true,
+       "markup_ref": "MK-3-026",
+       "new_sheet": "M-502",
+       "primary_sheet": "M-101",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "M-101",
+        "M-502"
+       ],
+       "sheets_impacted": [],
+       "significance": "HIGH",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-028": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 8.8,
+       "author": "H. Sandoval",
+       "change_kind": "CLARIFICATION",
+       "closure": "INCORPORATED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": true,
+       "markup_ref": "MK-3-028",
+       "new_sheet": "",
+       "primary_sheet": "A-201",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "A-201"
+       ],
+       "sheets_impacted": [
+        "A-101"
+       ],
+       "significance": "LOW",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-030": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 8.64,
+       "author": "J. Vandermeer",
+       "change_kind": "NONE",
+       "closure": "NON_CONCUR_DOCUMENTED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": false,
+       "markup_ref": "MK-3-030",
+       "new_sheet": "",
+       "primary_sheet": "S-301",
+       "primary_view": "1",
+       "response": "NON_CONCUR",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-032": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 7.48,
+       "author": "T. Brightwater",
+       "change_kind": "CLARIFICATION",
+       "closure": "INCORPORATED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": true,
+       "markup_ref": "MK-3-032",
+       "new_sheet": "",
+       "primary_sheet": "M-301",
+       "primary_view": "1",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "M-301"
+       ],
+       "sheets_impacted": [
+        "M-101"
+       ],
+       "significance": "LOW",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-034": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 6.6,
+       "author": "B. Threlkeld",
+       "change_kind": "CLARIFICATION",
+       "closure": "INCORPORATED",
+       "colour": "blue",
+       "declinable": true,
+       "incorporated": true,
+       "markup_ref": "MK-3-034",
+       "new_sheet": "",
+       "primary_sheet": "T-501",
+       "primary_view": "B",
+       "response": "CONCUR",
+       "sheets_changed": [
+        "T-501"
+       ],
+       "sheets_impacted": [],
+       "significance": "LOW",
+       "validity": "VALID",
+       "void_reason": ""
+      },
+      "EOR-3-036": {
+       "alt_primary_sheet": "",
+       "alt_primary_view": "",
+       "area_in2": 9.36,
+       "author": "H. Sandoval",
+       "change_kind": "NONE",
+       "closure": "CLOSED_ELEVATED",
+       "colour": "blue",
+       "declinable": false,
+       "incorporated": false,
+       "markup_ref": "MK-3-036",
+       "new_sheet": "",
+       "primary_sheet": "A-301",
+       "primary_view": "2",
+       "response": "NOT_APPLICABLE",
+       "sheets_changed": [],
+       "sheets_impacted": [],
+       "significance": "MEDIUM",
+       "validity": "VOID",
+       "void_reason": "CLOSED_WITH_ELEVATION"
+      }
+     },
+     "cost": 46053.2,
+     "declined": [
+      "EOR-3-030"
+     ],
+     "delta_alphabet": "none",
+     "full_dense_sheets": [
+      "A-001",
+      "A-301"
+     ],
+     "full_sheets": [
+      "A-001",
+      "A-101",
+      "A-301"
+     ],
+     "incorporated": [
+      "EOR-3-002",
+      "EOR-3-004",
+      "EOR-3-006",
+      "EOR-3-008",
+      "EOR-3-010",
+      "EOR-3-014",
+      "EOR-3-024",
+      "EOR-3-026",
+      "EOR-3-028",
+      "EOR-3-032",
+      "EOR-3-034"
+     ],
+     "index_action": {
+      "A-001": "REPLACE",
+      "A-002": "UNCHANGED",
+      "A-101": "REPLACE",
+      "A-102": "REPLACE",
+      "A-201": "REPLACE",
+      "A-301": "REPLACE",
+      "A-401": "UNCHANGED",
+      "A-402": "ADD",
+      "A-501": "REPLACE",
+      "A-502": "REPLACE",
+      "E-101": "UNCHANGED",
+      "E-102": "REPLACE",
+      "E-501": "REPLACE",
+      "G-001": "UNCHANGED",
+      "GI-001": "REPLACE",
+      "M-101": "REPLACE",
+      "M-301": "REPLACE",
+      "M-501": "UNCHANGED",
+      "M-502": "ADD",
+      "S-101": "REPLACE",
+      "S-102": "UNCHANGED",
+      "S-301": "UNCHANGED",
+      "S-501": "REPLACE",
+      "T-101": "UNCHANGED",
+      "T-501": "REPLACE"
+     },
+     "index_names": {
+      "A-001": "PARTITION TYPES AND KEY PLAN",
+      "A-002": "ARCHITECTURAL GENERAL NOTES AND ABBREVIATIONS",
+      "A-101": "DATA HALL 210 FLOOR PLAN",
+      "A-102": "DATA HALL 210 ROOF PLAN",
+      "A-201": "EXTERIOR ELEVATIONS",
+      "A-301": "BUILDING SECTIONS",
+      "A-401": "ELECTRICAL ROOM ENLARGED PLAN",
+      "A-402": "TELECOM ENTRANCE ROOM ENLARGED PLAN",
+      "A-501": "WALL SECTIONS AND DETAILS",
+      "A-502": "ROOF DETAILS",
+      "E-101": "DATA HALL 210 POWER PLAN",
+      "E-102": "DATA HALL 210 LIGHTING PLAN",
+      "E-501": "ELECTRICAL DETAILS",
+      "G-001": "COVER SHEET",
+      "GI-001": "DRAWING INDEX",
+      "M-101": "DATA HALL 210 CRAH PLAN",
+      "M-301": "AIR DISTRIBUTION SECTIONS",
+      "M-501": "MECHANICAL DETAILS",
+      "M-502": "CONTAINMENT WALL DUCT PENETRATION DETAILS",
+      "S-101": "DATA HALL 210 FOUNDATION PLAN",
+      "S-102": "DATA HALL 210 ROOF FRAMING PLAN",
+      "S-301": "DATA HALL 210 FRAMING SECTIONS",
+      "S-501": "STRUCTURAL DETAILS",
+      "T-101": "DATA HALL 210 TELECOM PATHWAYPLAN",
+      "T-501": "TELECOM DETAILS"
+     },
+     "index_order": [
+      "G-001",
+      "GI-001",
+      "S-101",
+      "S-102",
+      "S-301",
+      "S-501",
+      "A-002",
+      "A-001",
+      "A-101",
+      "A-102",
+      "A-201",
+      "A-301",
+      "A-401",
+      "A-402",
+      "A-501",
+      "A-502",
+      "M-101",
+      "M-301",
+      "M-501",
+      "M-502",
+      "E-101",
+      "E-102",
+      "E-501",
+      "T-101",
+      "T-501"
+     ],
+     "ink": {
+      "A-001": 11.2352,
+      "A-101": 15.223,
+      "A-201": 8.8,
+      "A-501": 20.4108,
+      "A-502": 12.1952,
+      "E-501": 15.1774,
+      "M-101": 31.8171,
+      "M-301": 7.48,
+      "S-501": 25.0304,
+      "T-501": 6.6
+     },
+     "issue_state": "PRE_ADVERTISEMENT_REISSUE",
+     "ledger": {
+      "added_sheets_usd": 12800.0,
+      "bundles_usd": 9600.0,
+      "delay_usd": 0.0,
+      "non_concurrence_usd": 2400.0,
+      "overflow_option_usd": 0.0,
+      "revision_marks_usd": 0.0,
+      "sheets_usd": 21253.2,
+      "total_usd": 46053.2
+     },
+     "n_bundles": 2,
+     "new_mark": "",
+     "overflow_option": 0,
+     "revision_layers": [],
+     "schedule": {
+      "days": 12,
+      "deadline": "2026-09-12",
+      "delay_days": 0,
+      "finish": "2026-09-12"
+     },
+     "touched_sheets": [
+      "A-001",
+      "A-101",
+      "A-102",
+      "A-201",
+      "A-301",
+      "A-501",
+      "A-502",
+      "E-102",
+      "E-501",
+      "GI-001",
+      "M-101",
+      "M-301",
+      "S-101",
+      "S-501",
+      "T-501"
+     ]
+    }
+   },
+   "callout_edges": [
+    [
+     [
+      "A-101",
+      "1"
+     ],
+     [
+      "A-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "A-101",
+      "1"
+     ],
+     [
+      "A-401",
+      "1"
+     ],
+     "enlarged"
+    ],
+    [
+     [
+      "A-101",
+      "1"
+     ],
+     [
+      "A-301",
+      "1"
+     ],
+     "section"
+    ],
+    [
+     [
+      "A-101",
+      "1"
+     ],
+     [
+      "A-201",
+      "1"
+     ],
+     "elevation"
+    ],
+    [
+     [
+      "A-102",
+      "1"
+     ],
+     [
+      "A-502",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "A-102",
+      "1"
+     ],
+     [
+      "A-502",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "A-201",
+      "1"
+     ],
+     [
+      "A-501",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "A-301",
+      "1"
+     ],
+     [
+      "A-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "A-301",
+      "2"
+     ],
+     [
+      "A-501",
+      "C"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "A-401",
+      "1"
+     ],
+     [
+      "A-501",
+      "C"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "A-501",
+      "A"
+     ],
+     [
+      "S-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "A-502",
+      "A"
+     ],
+     [
+      "S-501",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "E-101",
+      "1"
+     ],
+     [
+      "E-501",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "E-101",
+      "1"
+     ],
+     [
+      "A-401",
+      "1"
+     ],
+     "enlarged"
+    ],
+    [
+     [
+      "E-102",
+      "1"
+     ],
+     [
+      "E-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "E-501",
+      "A"
+     ],
+     [
+      "S-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "M-101",
+      "1"
+     ],
+     [
+      "M-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "M-101",
+      "1"
+     ],
+     [
+      "M-301",
+      "1"
+     ],
+     "section"
+    ],
+    [
+     [
+      "M-101",
+      "1"
+     ],
+     [
+      "A-401",
+      "1"
+     ],
+     "enlarged"
+    ],
+    [
+     [
+      "M-301",
+      "1"
+     ],
+     [
+      "M-501",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "M-501",
+      "A"
+     ],
+     [
+      "S-501",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-101",
+      "1"
+     ],
+     [
+      "S-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-101",
+      "1"
+     ],
+     [
+      "S-501",
+      "C"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-102",
+      "1"
+     ],
+     [
+      "S-501",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-102",
+      "1"
+     ],
+     [
+      "S-301",
+      "1"
+     ],
+     "section"
+    ],
+    [
+     [
+      "S-301",
+      "1"
+     ],
+     [
+      "S-501",
+      "B"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "S-301",
+      "2"
+     ],
+     [
+      "S-501",
+      "C"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "T-101",
+      "1"
+     ],
+     [
+      "T-501",
+      "A"
+     ],
+     "detail"
+    ],
+    [
+     [
+      "T-101",
+      "1"
+     ],
+     [
+      "A-401",
+      "1"
+     ],
+     "enlarged"
+    ],
+    [
+     [
+      "T-501",
+      "A"
+     ],
+     [
+      "S-501",
+      "B"
+     ],
+     "detail"
+    ]
+   ],
+   "cost_minimal_state": "PRE_ADVERTISEMENT_REISSUE",
+   "sheet_meta": {
+    "A-001": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": true,
+     "des": "HGB",
+     "disc": "A-",
+     "drw": "RCM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "mb": 2.8,
+     "n_blocks": 3,
+     "name": "PARTITION TYPES AND KEY PLAN",
+     "seal": "ARCHITECTURAL"
+    },
+    "A-002": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": false,
+     "des": "HGB",
+     "disc": "A-",
+     "drw": "RCM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "mb": 2.0,
+     "n_blocks": 1,
+     "name": "ARCHITECTURAL GENERAL NOTES AND ABBREVIATIONS",
+     "seal": "ARCHITECTURAL"
+    },
+    "A-101": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": false,
+     "des": "HGB",
+     "disc": "A-",
+     "drw": "RCM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "mb": 9.3,
+     "n_blocks": 1,
+     "name": "DATA HALL 210 FLOOR PLAN",
+     "seal": "ARCHITECTURAL"
+    },
+    "A-102": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": false,
+     "des": "HGB",
+     "disc": "A-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "A"
+     ],
+     "mb": 7.0,
+     "n_blocks": 1,
+     "name": "DATA HALL 210 ROOF PLAN",
+     "seal": "ARCHITECTURAL"
+    },
+    "A-201": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": false,
+     "des": "HGB",
+     "disc": "A-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "A"
+     ],
+     "mb": 5.4,
+     "n_blocks": 2,
+     "name": "EXTERIOR ELEVATIONS",
+     "seal": "ARCHITECTURAL"
+    },
+    "A-301": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": true,
+     "des": "HGB",
+     "disc": "A-",
+     "drw": "RCM",
+     "full": true,
+     "history": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "mb": 5.2,
+     "n_blocks": 3,
+     "name": "BUILDING SECTIONS",
+     "seal": "ARCHITECTURAL"
+    },
+    "A-401": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": false,
+     "des": "HGB",
+     "disc": "A-",
+     "drw": "RCM",
+     "full": false,
+     "history": [],
+     "mb": 4.3,
+     "n_blocks": 1,
+     "name": "ELECTRICAL ROOM ENLARGED PLAN",
+     "seal": "ARCHITECTURAL"
+    },
+    "A-501": {
+     "chk": "HGB",
+     "defects": [
+      "CHK_EQUALS_DES"
+     ],
+     "dense": true,
+     "des": "HGB",
+     "disc": "A-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "A"
+     ],
+     "mb": 4.7,
+     "n_blocks": 3,
+     "name": "WALL SECTIONS AND DETAILS",
+     "seal": "ARCHITECTURAL"
+    },
+    "A-502": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": false,
+     "des": "HGB",
+     "disc": "A-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "A"
+     ],
+     "mb": 3.9,
+     "n_blocks": 2,
+     "name": "ROOF DETAILS",
+     "seal": "ARCHITECTURAL"
+    },
+    "E-101": {
+     "chk": "FEO",
+     "defects": [],
+     "dense": false,
+     "des": "CLR",
+     "disc": "E-",
+     "drw": "TDM",
+     "full": false,
+     "history": [],
+     "mb": 9.0,
+     "n_blocks": 1,
+     "name": "DATA HALL 210 POWER PLAN",
+     "seal": "ELECTRICAL"
+    },
+    "E-102": {
+     "chk": "FEO",
+     "defects": [],
+     "dense": false,
+     "des": "CLR",
+     "disc": "E-",
+     "drw": "TDM",
+     "full": false,
+     "history": [],
+     "mb": 6.8,
+     "n_blocks": 1,
+     "name": "DATA HALL 210 LIGHTING PLAN",
+     "seal": "ELECTRICAL"
+    },
+    "E-501": {
+     "chk": "FEO",
+     "defects": [],
+     "dense": false,
+     "des": "CLR",
+     "disc": "E-",
+     "drw": "TDM",
+     "full": false,
+     "history": [],
+     "mb": 3.7,
+     "n_blocks": 2,
+     "name": "ELECTRICAL DETAILS",
+     "seal": "ELECTRICAL"
+    },
+    "G-001": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": false,
+     "des": "AJL",
+     "disc": "G-",
+     "drw": "RCM",
+     "full": false,
+     "history": [],
+     "mb": 2.3,
+     "n_blocks": 1,
+     "name": "COVER SHEET",
+     "seal": "ARCHITECTURAL"
+    },
+    "GI-001": {
+     "chk": "SPW",
+     "defects": [],
+     "dense": false,
+     "des": "AJL",
+     "disc": "GI",
+     "drw": "RCM",
+     "full": false,
+     "history": [],
+     "mb": 1.7,
+     "n_blocks": 1,
+     "name": "DRAWING INDEX",
+     "seal": "ARCHITECTURAL"
+    },
+    "M-101": {
+     "chk": "WKT",
+     "defects": [
+      "SEAL_DISCIPLINE_MISMATCH"
+     ],
+     "dense": false,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": false,
+     "history": [],
+     "mb": 8.7,
+     "n_blocks": 1,
+     "name": "DATA HALL 210 CRAH PLAN",
+     "seal": "ELECTRICAL"
+    },
+    "M-301": {
+     "chk": "WKT",
+     "defects": [],
+     "dense": false,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": false,
+     "history": [],
+     "mb": 5.1,
+     "n_blocks": 1,
+     "name": "AIR DISTRIBUTION SECTIONS",
+     "seal": "MECHANICAL"
+    },
+    "M-501": {
+     "chk": "WKT",
+     "defects": [],
+     "dense": false,
+     "des": "FEO",
+     "disc": "M-",
+     "drw": "TDM",
+     "full": false,
+     "history": [],
+     "mb": 4.0,
+     "n_blocks": 2,
+     "name": "MECHANICAL DETAILS",
+     "seal": "MECHANICAL"
+    },
+    "S-101": {
+     "chk": "AJL",
+     "defects": [],
+     "dense": false,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "A"
+     ],
+     "mb": 8.2,
+     "n_blocks": 1,
+     "name": "DATA HALL 210 FOUNDATION PLAN",
+     "seal": "STRUCTURAL"
+    },
+    "S-102": {
+     "chk": "AJL",
+     "defects": [],
+     "dense": false,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": false,
+     "history": [
+      "A"
+     ],
+     "mb": 7.6,
+     "n_blocks": 1,
+     "name": "DATA HALL 210 ROOF FRAMING PLAN",
+     "seal": "STRUCTURAL"
+    },
+    "S-301": {
+     "chk": "AJL",
+     "defects": [],
+     "dense": false,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": false,
+     "history": [],
+     "mb": 4.8,
+     "n_blocks": 2,
+     "name": "DATA HALL 210 FRAMING SECTIONS",
+     "seal": "STRUCTURAL"
+    },
+    "S-501": {
+     "chk": "AJL",
+     "defects": [],
+     "dense": true,
+     "des": "WKT",
+     "disc": "S-",
+     "drw": "RCM",
+     "full": false,
+     "history": [],
+     "mb": 4.5,
+     "n_blocks": 3,
+     "name": "STRUCTURAL DETAILS",
+     "seal": "STRUCTURAL"
+    },
+    "T-101": {
+     "chk": "TDM",
+     "defects": [
+      "CHK_EQUALS_DRW"
+     ],
+     "dense": false,
+     "des": "NVS",
+     "disc": "T-",
+     "drw": "TDM",
+     "full": false,
+     "history": [],
+     "mb": 6.5,
+     "n_blocks": 1,
+     "name": "DATA HALL 210 TELECOM PATHWAYPLAN",
+     "seal": "TELECOMMUNICATIONS"
+    },
+    "T-501": {
+     "chk": "CLR",
+     "defects": [],
+     "dense": false,
+     "des": "NVS",
+     "disc": "T-",
+     "drw": "TDM",
+     "full": false,
+     "history": [],
+     "mb": 3.2,
+     "n_blocks": 2,
+     "name": "TELECOM DETAILS",
+     "seal": "TELECOMMUNICATIONS"
+    }
+   },
+   "solicitation": "N40085-26-R-3018"
+  }
+ },
+ "rates": {
+  "BUNDLE": 4800.0,
+  "DELTA": 240.0,
+  "DPB": 3.0,
+  "DPN": 1.0,
+  "INK": 26.0,
+  "NCR": 2400.0,
+  "NEW": 6400.0,
+  "NEW_MB": 5.5,
+  "OPT1": 520.0,
+  "OPT2": 880.0,
+  "RATE": 4.0,
+  "SHEET": 1150.0,
+  "START": "2026-08-31"
+ },
+ "splits": {
+  "dev": [
+   "BP-2:EOR-2-001",
+   "BP-2:EOR-2-004",
+   "BP-2:EOR-2-006",
+   "BP-2:EOR-2-009",
+   "BP-2:EOR-2-011",
+   "BP-2:EOR-2-013",
+   "BP-2:EOR-2-015",
+   "BP-2:EOR-2-017",
+   "BP-2:EOR-2-019",
+   "BP-2:EOR-2-021",
+   "BP-2:EOR-2-023",
+   "BP-2:EOR-2-025",
+   "BP-2:EOR-2-027",
+   "BP-2:EOR-2-029",
+   "BP-2:EOR-2-031",
+   "BP-2:EOR-2-033"
+  ],
+  "heldout": [
+   "BP-3:EOR-3-002",
+   "BP-3:EOR-3-004",
+   "BP-3:EOR-3-006",
+   "BP-3:EOR-3-008",
+   "BP-3:EOR-3-010",
+   "BP-3:EOR-3-012",
+   "BP-3:EOR-3-014",
+   "BP-3:EOR-3-016",
+   "BP-3:EOR-3-018",
+   "BP-3:EOR-3-020",
+   "BP-3:EOR-3-022",
+   "BP-3:EOR-3-024",
+   "BP-3:EOR-3-026",
+   "BP-3:EOR-3-028",
+   "BP-3:EOR-3-030",
+   "BP-3:EOR-3-032",
+   "BP-3:EOR-3-034",
+   "BP-3:EOR-3-036"
+  ]
+ },
+ "windows": {
+  "advert_lead_days": 30,
+  "backcheck_days": 15
+ }
+}

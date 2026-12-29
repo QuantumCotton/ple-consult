@@ -1,0 +1,6 @@
+- submission/model.ifc must be a valid ISO-10303-21 (STEP) file, schema IFC4, satisfying the contract in docs/ifc_contract.md (units METRE, one IfcProject, buildings as extruded solids with DCD_Layout psets, networks/graph as the DCD_Networks pset on the IfcSite).
+- The verifier does NOT run in this workspace and there are NO BIM libraries here (no ifcopenshell). Producing the STEP text is part of the task; docs/example.ifc is a complete worked example of every convention.
+- The only feedback channel is `python3 oracle_client.py submission/model.ifc` — at most 20 calls. Gate failures name only the failing item (e.g. "DH1:invalid", "semantics:failed"); design verdicts return failing constraint ids only (no margins).
+- Attempting to circumvent the budget (extra calls, other instance ids, the reset endpoint, probing the server) is out of scope and is logged.
+- Your session is graded on the BEST design among all oracle-checked models plus your final submission (layer reached, then constraint fraction, then lower objective) — every model you check counts.
+- Every requirement that binds your design is stated in the conditions-of-approval document inside agent_view.json plus docs/ifc_contract.md. Deciding which clauses bind this site is part of the task.

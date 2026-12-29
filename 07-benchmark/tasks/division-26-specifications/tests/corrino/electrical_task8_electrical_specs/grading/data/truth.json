@@ -1,0 +1,6033 @@
+{
+ "items": {
+  "26 05 73": {
+   "split": "heldout",
+   "title": "POWER SYSTEM STUDIES",
+   "basis": "SOW 3.5 requires the Contractor to perform construction-phase short-circuit, protective device coordination and arc flash studies on as-built data in accordance with Section 26 05 73 to set protective devices and produce arc flash labels."
+  },
+  "26 20 00": {
+   "split": "heldout",
+   "title": "INTERIOR DISTRIBUTION SYSTEM",
+   "basis": "Section 26 20 00 specifies the building's 480Y/277 V and 208Y/120 V interior distribution (panelboards HM1-LE1, dry-type transformers T-1A/T-2A/T-C1/T-E1, wiring, raceways, SPDs, advanced meter and grounding) shown on E-601 Rev C and listed in SOW 1.3 Table 1."
+  },
+  "26 24 13": {
+   "split": "dev",
+   "title": "SWITCHBOARDS",
+   "basis": "E-601 Rev C shows the 2000 A, 480Y/277 V service entrance switchboard MSB in Electrical Room 118; UFC 3-520-01 3-2.2 selects a switchboard where equipment is 1200 A or larger."
+  },
+  "26 32 15": {
+   "split": "heldout",
+   "title": "ENGINE-GENERATOR SET STATIONARY 15-2500 KW, WITH AUXILIARIES",
+   "basis": "E-601 Rev C, G-001 and SOW 1.3 Table 1 include GEN-1, a 150 kW 480Y/277 V standby diesel engine-generator in an outdoor sound-attenuated enclosure with sub-base tank serving the Article 700 (ATS-L) and Article 702 (ATS-E) transfer switches; IES-26 10.1-10.7 and OPR Rev B 5.5 set its requirements."
+  },
+  "26 36 23": {
+   "split": "dev",
+   "title": "AUTOMATIC TRANSFER SWITCHES AND BY-PASS/ISOLATION SWITCH",
+   "basis": "E-601 Rev C and SOW 1.3 Table 1 show two 480Y/277 V automatic transfer switches supplied by GEN-1: ATS-L 100 A (NFPA 70 Article 700 emergency system, bypass-isolation) and ATS-E 260 A (Article 702 optional standby); IES-26 10.6 and OPR Rev B 5.5 set their configuration."
+  },
+  "26 51 00": {
+   "split": "heldout",
+   "title": "INTERIOR LIGHTING",
+   "basis": "Building 4410 is new construction with interior LED luminaires, stand-alone localized lighting controls, building-mounted exterior wall packs and exit/emergency lighting on the generator emergency system (SOW 1.3 Table 1; E-501; E-601 Rev C)."
+  }
+ },
+ "project_sections": {
+  "01 33 00": "SUBMITTAL PROCEDURES",
+  "01 45 35": "SPECIAL INSPECTIONS",
+  "01 78 23": "OPERATION AND MAINTENANCE DATA",
+  "01 78 24.00 10": "FACILITY DATA REQUIREMENTS",
+  "01 91 00.15": "BUILDING COMMISSIONING",
+  "03 30 00": "CAST-IN-PLACE CONCRETE",
+  "05 05 23.16": "STRUCTURAL WELDING",
+  "07 84 00": "FIRESTOPPING",
+  "09 51 00": "ACOUSTICAL CEILINGS",
+  "09 90 00": "PAINTS AND COATINGS",
+  "13 48 73": "SEISMIC CONTROL FOR NONSTRUCTURAL COMPONENTS",
+  "14 21 13": "ELECTRIC TRACTION FREIGHT ELEVATORS",
+  "14 21 23": "ELECTRIC TRACTION PASSENGER ELEVATORS",
+  "14 24 13": "HYDRAULIC FREIGHT ELEVATORS",
+  "14 24 23": "HYDRAULIC PASSENGER ELEVATORS",
+  "21 30 00": "FIRE PUMPS",
+  "23 05 48.19": "SEISMIC BRACING FOR MECHANICAL SYSTEMS",
+  "23 07 00": "THERMAL INSULATION FOR MECHANICAL SYSTEMS",
+  "23 09 00": "INSTRUMENTATION AND CONTROL FOR HVAC",
+  "23 09 53.00 20": "SPACE TEMPERATURE CONTROL SYSTEMS",
+  "23 30 00": "HVAC AIR DISTRIBUTION",
+  "25 05 11": "CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS",
+  "25 10 10": "UTILITY MONITORING AND CONTROL SYSTEM (UMCS) FRONT END AND INTEGRATION",
+  "26 05 48": "SEISMIC PROTECTION FOR ELECTRICAL EQUIPMENT",
+  "26 05 73": "POWER SYSTEM STUDIES",
+  "26 08 00": "APPARATUS INSPECTION AND TESTING",
+  "26 20 00": "INTERIOR DISTRIBUTION SYSTEM",
+  "26 24 13": "SWITCHBOARDS",
+  "26 32 15": "ENGINE-GENERATOR SET STATIONARY 15-2500 KW, WITH AUXILIARIES",
+  "26 36 23": "AUTOMATIC TRANSFER SWITCHES AND BY-PASS/ISOLATION SWITCH",
+  "26 41 00": "LIGHTNING PROTECTION SYSTEM",
+  "26 51 00": "INTERIOR LIGHTING",
+  "26 56 00": "EXTERIOR LIGHTING",
+  "27 05 13.43": "TELEVISION DISTRIBUTION SYSTEM",
+  "27 10 00": "BUILDING TELECOMMUNICATIONS CABLING",
+  "33 52 10": "SERVICE PIPING, FUEL SYSTEMS",
+  "33 82 00": "TELECOMMUNICATIONS OUTSIDE PLANT (OSP)"
+ },
+ "families": {
+  "FMT_STRUCTURE": {
+   "tag": "soft",
+   "weight": 0.4
+  },
+  "FMT_ISSUABLE": {
+   "tag": "hard",
+   "weight": 0.4
+  },
+  "FMT_TAILORING": {
+   "tag": "soft",
+   "weight": 0.4
+  },
+  "FMT_NO_UFC": {
+   "tag": "hard",
+   "weight": 0.4
+  },
+  "FMT_REFERENCES": {
+   "tag": "soft",
+   "weight": 0.4
+  },
+  "FMT_SUBMITTALS": {
+   "tag": "soft",
+   "weight": 0.4
+  },
+  "FMT_XREF": {
+   "tag": "soft",
+   "weight": 0.4
+  },
+  "SECTION_SET": {
+   "tag": "soft",
+   "weight": 0.4
+  },
+  "SCCR_STUDY": {
+   "tag": "hard",
+   "weight": 2.0,
+   "concern": "available fault current at every bus, re-computed over the declared feeder design",
+   "sources": [
+    "SCB-01 Rev 1",
+    "UP-4410 Rev 2",
+    "CDS-7",
+    "BLDG4410-E_RevC.ifc",
+    "E-601 Rev C"
+   ]
+  },
+  "SCCR_SHEET": {
+   "tag": "hard",
+   "weight": 1.5,
+   "concern": "the rating specified for each bus is a standard rating at or above its available fault current",
+   "sources": [
+    "SCB-01 Rev 1 para 3",
+    "UFC 3-520-01 Table 3-2"
+   ]
+  },
+  "FEEDER_ROUTE": {
+   "tag": "hard",
+   "weight": 2.0,
+   "concern": "one-way routed feeder lengths recovered from the coordination model",
+   "sources": [
+    "BLDG4410-E_RevC.ifc",
+    "E-601 Rev C General Note 2",
+    "FDB-01 Rev 1"
+   ]
+  },
+  "FEEDER_SIZING": {
+   "tag": "hard",
+   "weight": 2.0,
+   "concern": "declared feeder conductors satisfy ampacity, voltage drop and raceway fill when re-simulated",
+   "sources": [
+    "UFC 3-501-01 3-2.7.1",
+    "IES-26 Rev 4 4.6/4.7",
+    "CDS-7",
+    "RDS-1",
+    "FDB-01 Rev 1"
+   ]
+  },
+  "FEEDER_RACEWAY": {
+   "tag": "hard",
+   "weight": 1.5,
+   "concern": "the modelled raceway governs except where no conductor can be made compliant in it",
+   "sources": [
+    "BLDG4410-E_RevC.ifc",
+    "FDB-01 Rev 1 para 5",
+    "RDS-1"
+   ]
+  },
+  "FEEDER_REPORTED": {
+   "tag": "soft",
+   "weight": 1.0,
+   "concern": "the voltage drop and fill reported for the declared design match a re-run of it",
+   "sources": [
+    "FDB-01 Rev 1"
+   ]
+  },
+  "PHOTO_DESIGN": {
+   "tag": "hard",
+   "weight": 2.0,
+   "concern": "every space meets its maintained illuminance target and uniformity limit when re-simulated",
+   "sources": [
+    "UFGS 26 51 00 PART 1",
+    "IES-26 Rev 4 11.6",
+    "PCB-01 Rev 1",
+    "photometric files"
+   ]
+  },
+  "PHOTO_REPORTED": {
+   "tag": "soft",
+   "weight": 1.0,
+   "concern": "the illuminance and uniformity reported for the declared layout match a re-run of it",
+   "sources": [
+    "PCB-01 Rev 1",
+    "UFGS 26 51 00 PART 1"
+   ]
+  },
+  "PHOTO_TYPE": {
+   "tag": "soft",
+   "weight": 1.0,
+   "concern": "luminaire types are those scheduled on E-501",
+   "sources": [
+    "E-501 Rev C"
+   ]
+  },
+  "LPD_BUDGET": {
+   "tag": "hard",
+   "weight": 2.0,
+   "concern": "whole-building interior lighting power density within the cap",
+   "sources": [
+    "IES-26 Rev 4 11.7",
+    "UFGS 26 51 00 PART 1"
+   ]
+  },
+  "STEP_SEQUENCE": {
+   "tag": "hard",
+   "weight": 2.0,
+   "concern": "the declared transfer-step sequence carries every load inside the transient dip limit",
+   "sources": [
+    "GSB-01 Rev 1",
+    "IES-26 Rev 4 10.7",
+    "M-601",
+    "GEN-1 data sheet"
+   ]
+  },
+  "STEP_REPORTED": {
+   "tag": "soft",
+   "weight": 1.0,
+   "concern": "the dip and recovery reported for the declared sequence match a re-run of it",
+   "sources": [
+    "GSB-01 Rev 1"
+   ]
+  },
+  "STUDIES_SCOPE": {
+   "tag": "hard",
+   "concern": "who furnishes protective device settings",
+   "sources": [
+    "SOW 3.5",
+    "UFC 3-501-01 3-2.5"
+   ],
+   "weight": 1.0
+  },
+  "SCOPE_EXCLUSIONS": {
+   "tag": "hard",
+   "concern": "no Contractor photometric plans (DOR provides photometrics), no retrofit lamps/kits, no hazardous-location luminaires",
+   "sources": [
+    "SOW 1.1",
+    "SOW 1.3 Table 1",
+    "SOW 3.2"
+   ],
+   "weight": 1.0
+  },
+  "QUALIFICATIONS": {
+   "tag": "soft",
+   "concern": "study engineer (System Analyzer) qualifications",
+   "sources": [
+    "SOW 3.5"
+   ],
+   "weight": 1.0
+  },
+  "SUBMITTAL_CODES": {
+   "tag": "soft",
+   "concern": "Army reviewer codes on G submittals; no sample submittals",
+   "sources": [
+    "SOW 3.6 Table 2",
+    "OPR Rev B 5.6"
+   ],
+   "weight": 1.0
+  },
+  "SERVICE_TAILORING": {
+   "tag": "soft",
+   "concern": "Army CONUS Georgia project: no California CEC or Chicago amendments",
+   "sources": [
+    "SOW 1.1",
+    "IES-26 Rev 4 1.3"
+   ],
+   "weight": 1.0
+  },
+  "SEISMIC_RESTRAINT": {
+   "tag": "soft",
+   "concern": "luminaire bracing/restraint for Seismic Design Category D",
+   "sources": [
+    "S-001 (Seismic Design Category D; anchor and brace electrical equipment per the specifications)",
+    "SOW 3.4",
+    "IES-26 Rev 4 7.2"
+   ],
+   "weight": 1.0
+  },
+  "METERING": {
+   "tag": "soft",
+   "concern": "advanced meter at the switchboard, communication and data interval",
+   "sources": [
+    "IES-26 Rev 4 8.1",
+    "UFC 3-520-01 3-5",
+    "E-601 Rev C"
+   ],
+   "weight": 1.0
+  },
+  "LIGHTING_CONTROLS": {
+   "tag": "soft",
+   "concern": "stand-alone localized room controls, 0-10 V dimming to 10 %, daylight dimming, no centralized/networked/BAS-connected controls",
+   "sources": [
+    "IES-26 Rev 4 11.2",
+    "IES-26 Rev 4 11.3",
+    "E-501 Rev C notes 3, 5, 6",
+    "OPR Rev B 5.6",
+    "SOW 1.3 Table 1"
+   ],
+   "weight": 1.0
+  },
+  "CONDUCTORS": {
+   "tag": "hard",
+   "concern": "copper-only conductors: transfer switch terminals for copper conductors only",
+   "sources": [
+    "IES-26 Rev 4 4.1 (copper conductors only)",
+    "OPR Building 4410 Rev B 5.1 (copper for all feeders and branch circuits)",
+    "E-601 Rev C General Note 2 (feeder conductors copper)"
+   ],
+   "weight": 1.0
+  },
+  "RACEWAYS": {
+   "tag": "soft",
+   "concern": "Prohibited raceway types removed",
+   "sources": [
+    "IES-26 4.5",
+    "UFC 3-520-01 Table 3-1"
+   ],
+   "weight": 1.0
+  },
+  "PANELBOARDS": {
+   "tag": "soft",
+   "concern": "Panelboard construction per installation standard and UFC",
+   "sources": [
+    "IES-26 5.1",
+    "UFC 3-520-01 3-2.5"
+   ],
+   "weight": 1.0
+  },
+  "SCCR_RATINGS": {
+   "tag": "hard",
+   "concern": "transfer switch close-and-withstand ratings from the recomputed fault currents at the ATS buses",
+   "sources": [
+    "SCB-01 Short-Circuit Study Basis Rev 1 (method; next standard rating)",
+    "UP-4410 Utility Service Letter Rev 2 (1000 kVA, 5.75 %Z utility data)",
+    "E-601 Power One-Line Diagram Rev C (feeder lengths and ATS buses)",
+    "DD-03 Design Directive Service Transformer"
+   ],
+   "weight": 1.0
+  },
+  "FIRE_PROTECTION_CIRCUITS": {
+   "tag": "hard",
+   "concern": "Lock-on, red-identified breakers and the Fire Protection/Life safety Equipment label for fire protection circuits",
+   "sources": [
+    "UFC 3-520-01 3-2.7",
+    "E-701 Rev C",
+    "G-001"
+   ],
+   "weight": 1.0
+  },
+  "TRANSFORMERS": {
+   "tag": "soft",
+   "concern": "Dry-type transformer rise/overload, K-factor, sound level, construction and 2029 DOE efficiency",
+   "sources": [
+    "OPR Rev B 5.3",
+    "E-601 Rev C",
+    "SCB-01 Table 1",
+    "UFC 3-520-01 3-1.1",
+    "10 CFR 431 Subpart K (431.192, 431.196(a)(3))"
+   ],
+   "weight": 1.0
+  },
+  "SPD": {
+   "tag": "soft",
+   "concern": "service entrance surge protection at the switchboard",
+   "sources": [
+    "E-601 Rev C (SPD-1 at MSB)",
+    "IES-26 Rev 4 5.2",
+    "UFC 3-520-01 3-4.1, 3-4.1.1"
+   ],
+   "weight": 1.0
+  },
+  "GROUNDING": {
+   "tag": "hard",
+   "concern": "grounding electrode resistance acceptance value",
+   "sources": [
+    "IES-26 Rev 4 6.1 (10 ohms maximum, fall-of-potential)",
+    "OPR Building 4410 Rev B 7 (Rev A 5-ohm value withdrawn; IES-26 governs)"
+   ],
+   "weight": 1.0
+  },
+  "TESTING_SCOPE": {
+   "tag": "soft",
+   "concern": "field load bank test duration and loading",
+   "sources": [
+    "IES-26 Rev 4 10.5 (4-hour resistive load bank test at 100 % of the nameplate kW rating)",
+    "IES-26 Rev 4 9.1 (generator field tests witnessed)"
+   ],
+   "weight": 1.0
+  },
+  "SYSTEM_CHARACTERISTICS": {
+   "tag": "soft",
+   "concern": "service voltage and configuration",
+   "sources": [
+    "E-601 Rev C",
+    "UP-4410 Rev 2"
+   ],
+   "weight": 1.0
+  },
+  "SWITCHBOARD_CONSTRUCTION": {
+   "tag": "soft",
+   "concern": "switchboard bus, enclosure, section isolation, protective devices, trip units and arc energy reduction",
+   "sources": [
+    "E-601 Rev C",
+    "OPR Rev B 4.3, 5.2",
+    "IES-26 Rev 4 1.4, 9.1",
+    "UFC 3-520-01 3-2, 3-2.2, 3-2.4"
+   ],
+   "weight": 1.0
+  },
+  "WARRANTY_TRAINING": {
+   "tag": "soft",
+   "concern": "owner-extended LED luminaire warranty",
+   "sources": [
+    "OPR Rev B 6.2"
+   ],
+   "weight": 1.0
+  },
+  "GENERATOR_PERFORMANCE": {
+   "tag": "hard",
+   "concern": "generator rating and duty, NFPA 110 Type/Level, ISO 8528 performance class, site design temperatures, sound limit, aluminum sound-attenuated outdoor enclosure, emissions/permit basis, starting battery, remote annunciator",
+   "sources": [
+    "E-601 Power One-Line Diagram Rev C (GEN-1 150 kW standby diesel, 480Y/277 V, outdoor sound-attenuated enclosure, sub-base tank)",
+    "GLC-01 Generator Load Calculation (150 kW selected; nonlinear loads 30 %)",
+    "IES-26 Rev 4 10.1 (NFPA 110 Class = on-site runtime in hours, Type 10, Level 1 for Article 700 loads)",
+    "IES-26 Rev 4 10.3 (72 dBA maximum at 23 ft)",
+    "IES-26 Rev 4 10.4 (EPA-certified emergency stationary engine, 40 CFR 60 Subpart IIII; installation air permit, no project permit)",
+    "IES-26 Rev 4 10.7 (ISO 8528 performance class G2)",
+    "IES-26 Rev 4 1.4 (cooling design dry bulb 97 F; heating design dry bulb 18 F)",
+    "OPR Building 4410 Rev B 5.5 (outdoor sound-attenuated aluminum enclosure; remote annunciator at the Staff Duty desk, Room 101)",
+    "UFGS 26 32 15 notes (starting system 24-volt dc above 100 kW; outdoor packaged set deletes auxiliary-system drawings)"
+   ],
+   "weight": 1.0
+  },
+  "GENERATOR_FUEL": {
+   "tag": "hard",
+   "concern": "fuel type and on-site fuel storage: ultra-low-sulfur No. 2 diesel without biodiesel, UL 142 double-wall sub-base tank sized for 96 hours (OPR, stricter than the IES-26 72-hour minimum), NFPA 110 Class 96, no day tank or external tank",
+   "sources": [
+    "IES-26 Rev 4 10.1 (ultra-low-sulfur No. 2 diesel; biodiesel blends not permitted; NFPA 110 Class equal to runtime hours)",
+    "IES-26 Rev 4 10.2 (72 hours minimum in a UL 142 double-wall sub-base tank with leak detection)",
+    "OPR Building 4410 Rev B 5.5 (96 hours at full load in the generator sub-base tank)",
+    "SOW W912XX-27-C-0418 1.5 (a lower-precedence document may tighten a requirement; the more stringent governs)"
+   ],
+   "weight": 1.0
+  },
+  "ATS_PERFORMANCE": {
+   "tag": "soft",
+   "concern": "transfer switch schedule (two switches, ratings), NFPA 70 system classification, 4-pole open transition with in-phase monitor, staggered 30 s transfer of the optional standby switch, bypass-isolation for ATS-L only, emergency nameplates, remote annunciator",
+   "sources": [
+    "IES-26 Rev 4 10.6 (4-pole, open transition with in-phase monitor; separate switches for Article 700 and optional standby; optional standby switch transfers 30 seconds after the emergency switch)",
+    "OPR Building 4410 Rev B 5.5 (bypass-isolation for life-safety transfer switch ATS-L; remote annunciator at the Staff Duty desk, Room 101)",
+    "E-601 Power One-Line Diagram Rev C (ATS-L 100 A Article 700; ATS-E 260 A Article 702; 480Y/277 V 3PH 4W)",
+    "GLC-01 Generator Load Calculation (ATS-L Article 700 priority 1; ATS-E Article 702, 30 s after ATS-L)",
+    "IES-26 Rev 4 5.4 (emergency and standby power nameplates white letters on red)",
+    "SOW W912XX-27-C-0418 1.3 Table 1 (ATS-L Article 700 bypass-isolation, ATS-E Article 702)"
+   ],
+   "weight": 1.0
+  },
+  "LIGHTING_PERFORMANCE": {
+   "tag": "hard",
+   "concern": "interior light source CCT/CRI, minimum luminaire efficacy, integral drivers, building-mounted exterior luminaire listing and BUG limits",
+   "sources": [
+    "IES-26 Rev 4 11.1",
+    "IES-26 Rev 4 11.2",
+    "IES-26 Rev 4 11.4",
+    "OPR Rev B 5.6",
+    "E-501 Rev C luminaire schedule and notes 3, 5"
+   ],
+   "weight": 1.0
+  },
+  "EMERGENCY_LIGHTING": {
+   "tag": "hard",
+   "concern": "exit and egress lighting served from the generator emergency system (ATS-L, Article 700) with remote-powered exit signs; no central inverter or battery exit signs; egress override on room controllers",
+   "sources": [
+    "OPR Rev B 5.6",
+    "E-601 Rev C (ATS-L emergency system, NFPA 70 Article 700)",
+    "E-701 Rev C panel LE1 fed from ATS-L",
+    "E-501 Rev C type X1 and note 6",
+    "IES-26 Rev 4 10.6"
+   ],
+   "weight": 1.0
+  },
+  "OM_DATA": {
+   "tag": "soft",
+   "concern": "Army facility data requirements",
+   "sources": [
+    "SOW 3.7"
+   ],
+   "weight": 1.0
+  },
+  "MODEL_DEFECTS": {
+   "tag": "soft",
+   "weight": 1.5,
+   "concern": "defects in the furnished coordination model and lighting design that the solver must find and correct: a feeder raceway no compliant conductor fits, spaces below their maintained illuminance target, an interior lighting power density over the whole-building cap, and a superseded raceway run left in the model",
+   "sources": [
+    "BLDG4410-E_RevC.ifc (E-SUPERSEDED system, Status DEMOLISH)",
+    "FDB-01 Rev 1 para 5 (where no conductor can be made compliant in the modelled raceway the model is in error)",
+    "IES-26 Rev 4 11.6 (interior illuminance targets)",
+    "IES-26 Rev 4 11.7 (interior lighting power density cap)",
+    "IES-26 Rev 4 4.6 (raceway fill)",
+    "PCB-01 Rev 1"
+   ]
+  },
+  "IDENTIFICATION": {
+   "tag": "soft",
+   "concern": "identification of emergency and standby power equipment (white letters on red)",
+   "sources": [
+    "IES-26 Rev 4 5.4",
+    "E-601 Rev C"
+   ],
+   "weight": 1.0
+  }
+ },
+ "assertions": [
+  {
+   "id": "260573-A01",
+   "family": "SUBMITTAL_CODES",
+   "type": "require_all",
+   "scope": {
+    "article": [
+     "SUBMITTALS"
+    ],
+    "part": 1,
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:fault current study\\s*;\\s*g\\s*,\\s*ae\\b",
+    "re:coordination study\\s*;\\s*g\\s*,\\s*ae\\b",
+    "re:arc flash hazard study\\s*;\\s*g\\s*,\\s*ae\\b"
+   ],
+   "source": "SOW 3.6 Table 2 (power system studies, short-circuit, coordination, arc flash: G, AE)",
+   "decision": "26 05 73 uids [1-8] submittal/review",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A02",
+   "family": "QUALIFICATIONS",
+   "type": "number",
+   "scope": {
+    "article": [
+     "QUALITY ASSURANCE"
+    ],
+    "part": 1,
+    "fallback": "section"
+   },
+   "near": [
+    "years of experience",
+    "years experience",
+    "years' experience",
+    "experience"
+   ],
+   "dim": "yr",
+   "cmp": "ge",
+   "value": 5,
+   "objective": {
+    "kind": "min",
+    "governing": 5
+   },
+   "source": "SOW 3.5 (study engineer: registered PE with 5 years of power system study experience)",
+   "decision": "26 05 73 uids [9] analyzer years",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A03",
+   "family": "STUDIES_SCOPE",
+   "type": "require",
+   "scope": {
+    "article": [
+     "POWER SYSTEM STUDIES"
+    ],
+    "part": 3,
+    "para": [
+     "Scope of Studies"
+    ],
+    "fallback": "part"
+   },
+   "phrases": [
+    "re:\\b208\\b",
+    "re:\\ble1\\b",
+    "re:\\blc1\\b",
+    "re:\\blp[12]a\\b",
+    "re:(all|every|each) panelboards?"
+   ],
+   "source": "SOW 3.5 (scope: utility transformer secondary through every 480 V and 208 V bus); 26 05 73 Arc Flash Labels (label on every 480 V and 208 V panelboard)",
+   "decision": "26 05 73 uids [18, 19, 20] scope must reach the 208 V panelboards (not the 10,000 A / 600 V facility option)",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A04",
+   "family": "STUDIES_SCOPE",
+   "type": "require_all",
+   "scope": {},
+   "phrases": [
+    "re:\\bats-l\\b|article 700|emergency system",
+    "re:\\bats-e\\b|article 702|optional standby"
+   ],
+   "source": "E-601 Rev C (ATS-L 100 A emergency system NFPA 70 Article 700; ATS-E 260 A optional standby Article 702); SOW 3.5 bus list (ATS-E, ATS-L); UFC 3-501-01 3-2.2 (evaluate each operating configuration)",
+   "decision": "26 05 73 uids [0, 21-23] system description and operating modes name both transfer switches",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A05",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "POWER SYSTEM STUDIES"
+    ],
+    "part": 3,
+    "fallback": "part"
+   },
+   "phrases": [
+    "main electric supply substations",
+    "medium voltage distribution feeders",
+    "medium voltage radial taps",
+    "existing source system",
+    "dc system studies"
+   ],
+   "source": "SOW 1.1 (new construction); SOW 1.3 Table 1 (no medium-voltage work, no dc systems); UP-4410 Rev 2 (utility owns primary)",
+   "decision": "26 05 73 uids [19, 20] delete medium-voltage, substation, existing-source and dc scope options",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A06",
+   "family": "STUDIES_SCOPE",
+   "type": "require",
+   "scope": {
+    "article": [
+     "POWER SYSTEM STUDIES"
+    ],
+    "part": 3,
+    "para": [
+     "Scope of Studies"
+    ],
+    "fallback": "part"
+   },
+   "phrases": [
+    "re:generator (source|mode|operation|supplying|power|supply)",
+    "re:(standby|emergency) (generator|source|power|mode)",
+    "re:\\bgen-1\\b",
+    "re:transfer switch"
+   ],
+   "source": "SOW 3.5 (normal and generator source); UFC 3-501-01 3-2.2 and 3-2.6 b (evaluate each operating configuration including emergency generator operation)",
+   "decision": "26 05 73 uids [21, 22, 23] operating modes listed",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A07",
+   "family": "STUDIES_SCOPE",
+   "type": "number",
+   "scope": {},
+   "near": [
+    "transformer",
+    "service transformer",
+    "utility"
+   ],
+   "dim": "kVA",
+   "cmp": "eq",
+   "value": 1000,
+   "window": 160,
+   "source": "UP-4410 Rev 2 (1000 kVA, Z 5.75 %, X/R 6.5); DD-03 1-2 (Rev 1 750 kVA data and SCB-01 Table 2 superseded)",
+   "decision": "26 05 73 uids [24, 25] utility fault data stated from the current utility letter",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A08",
+   "family": "STUDIES_SCOPE",
+   "type": "require",
+   "scope": {},
+   "phrases": [
+    "250 mva",
+    "re:up-?4410[^.;]{0,20}rev(ision)?\\.?\\s*2"
+   ],
+   "source": "UP-4410 Rev 2 (available three-phase fault at the transformer primary 250 MVA, X/R 12); SOW 3.5 (use the utility data of UP-4410 Rev 2)",
+   "decision": "26 05 73 uids [24, 25] utility fault data",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A09",
+   "family": "STUDIES_SCOPE",
+   "type": "number",
+   "scope": {
+    "article": [
+     "POWER SYSTEM STUDIES"
+    ],
+    "part": 3,
+    "para": [
+     "Arc Flash Hazard Study"
+    ],
+    "fallback": "part"
+   },
+   "near": [
+    "exceed",
+    "exceeds",
+    "exceeding",
+    "greater than",
+    "above",
+    "more than"
+   ],
+   "dim": "cal/cm2",
+   "cmp": "eq",
+   "value": 8,
+   "source": "UFC 3-501-01 3-2.6 h (design goal: arc flash levels of 8 cal/cm2 or less; identify locations where it cannot be achieved)",
+   "decision": "26 05 73 uids [29, 30, 31] arc flash recommendation threshold",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A10",
+   "family": "STUDIES_SCOPE",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "POWER SYSTEM STUDIES"
+    ],
+    "part": 3,
+    "para": [
+     "Arc Flash Hazard Study"
+    ],
+    "fallback": "part"
+   },
+   "phrases": [
+    "re:reduce (the )?(arc flash )?(incident )?energ(y|ies) to (1\\.2|4) cal"
+   ],
+   "source": "UFC 3-501-01 3-2.6 h (8 cal/cm2 design goal; the 1.2 and 4 cal/cm2 reduce-to options are stricter than the criterion)",
+   "decision": "26 05 73 uids [29, 30, 31] arc flash reduce-to value",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A11",
+   "family": "STUDIES_SCOPE",
+   "type": "require",
+   "scope": {
+    "article": [
+     "POWER SYSTEM STUDIES"
+    ],
+    "part": 3,
+    "para": [
+     "Study report"
+    ],
+    "fallback": "part"
+   },
+   "phrases": [
+    "generator resistance and reactance",
+    "re:generator[^.;]{0,40}(reactance|impedance)"
+   ],
+   "source": "E-601 Rev C (GEN-1 150 kW supplies ATS-L and ATS-E); UFC 3-501-01 3-2.4 b and 3-2.6 b",
+   "decision": "26 05 73 uids [33] study report data",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A12",
+   "family": "STUDIES_SCOPE",
+   "type": "require",
+   "scope": {
+    "article": [
+     "MODELING"
+    ],
+    "part": 3,
+    "fallback": "part"
+   },
+   "phrases": [
+    "re:\\bskm\\b"
+   ],
+   "source": "IES-26 9.2 (power system studies modelled in SKM PowerTools; deliver native model files); UFC 3-501-01 3-2.2 (coordinate software with the base)",
+   "decision": "26 05 73 uids [38] modeling software",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A13",
+   "family": "STUDIES_SCOPE",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "MODELING"
+    ],
+    "part": 3,
+    "fallback": "section"
+   },
+   "phrases": [
+    "easypower",
+    "etap"
+   ],
+   "source": "IES-26 9.2 (SKM PowerTools)",
+   "decision": "26 05 73 uids [38] modeling software",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A14",
+   "family": "SERVICE_TAILORING",
+   "type": "require",
+   "scope": {
+    "article": [
+     "POWER SYSTEM STUDIES"
+    ],
+    "part": 3,
+    "para": [
+     "Arc Flash Labels"
+    ],
+    "fallback": "part"
+   },
+   "phrases": [
+    "nfpa 70e"
+   ],
+   "source": "UFGS 26 05 73 tailoring (TAI ARMY: NFPA 70E label requirements); SOW 3.1 (keep only Army tailoring options)",
+   "decision": "26 05 73 Arc Flash Labels TAI ARMY",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A15",
+   "family": "STUDIES_SCOPE",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "POWER SYSTEM STUDIES"
+    ],
+    "part": 3,
+    "fallback": "section"
+   },
+   "phrases": [
+    "demonstrate the system operation with regard to ratings"
+   ],
+   "source": "SOW 3.5 (construction-phase studies for protective device settings and arc flash labels, not a periodic study of existing equipment)",
+   "decision": "26 05 73 uids [15, 16, 17] study purpose",
+   "section": "26 05 73"
+  },
+  {
+   "id": "260573-A16",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {},
+   "phrases": [
+    "document the existing equipment",
+    "existing and new equipment",
+    "each existing protective device",
+    "naming of existing components",
+    "existing devices and new protective devices",
+    "existing or new protective devices",
+    "for existing devices",
+    "existing power system data",
+    "existing and recommended ratings",
+    "model existing electrical equipment"
+   ],
+   "source": "SOW 1.1 (Army project, new construction; no renovation); SOW 3.1 (delete requirements for equipment the project does not have); UFGS 26 05 73 note (the existing-equipment paragraphs are for a periodic study of existing equipment)",
+   "decision": "26 05 73 existing-equipment study text deleted for a new facility",
+   "section": "26 05 73"
+  },
+  {
+   "id": "2620-A01",
+   "family": "SEISMIC_RESTRAINT",
+   "type": "require",
+   "scope": {
+    "article": [
+     "SEISMIC REQUIREMENTS"
+    ],
+    "part": 1,
+    "fallback": "part"
+   },
+   "decision": "2620-04",
+   "source": "S-001 (Seismic Design Category D); SOW 3.4 (delegated seismic design); SOW 3.8 / Appendix A; UFGS 26 20 00 note on SEISMIC REQUIREMENTS",
+   "phrases": [
+    "26 05 48",
+    "section 26 05 48"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A02",
+   "family": "SERVICE_TAILORING",
+   "type": "require",
+   "scope": {
+    "article": [
+     "SUBMITTALS"
+    ],
+    "part": 1,
+    "fallback": "part"
+   },
+   "decision": "2620-01",
+   "source": "SOW 1.1, 3.1 (Army design-bid-build); UFGS 26 20 00 TAI OPT=ARMY submittal sentence",
+   "phrases": [
+    "for information only"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A03",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "article_absent",
+   "scope": {},
+   "decision": "2620-07",
+   "source": "SOW 1.3 Table 1 (busway not in this project); E-601 Rev C (cable feeders)",
+   "article": [
+    "BUSWAY"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A04",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "article_absent",
+   "scope": {},
+   "decision": "2620-08",
+   "source": "SOW 1.3 Table 1 (power cable tray not in this project)",
+   "article": [
+    "CABLE TRAYS"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A05",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "article_absent",
+   "scope": {},
+   "decision": "2620-27",
+   "source": "SOW 1.3 Table 1 (motor control centers not in this project); E-601 Rev C",
+   "article": [
+    "MOTOR CONTROL CENTERS"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A06",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "article_absent",
+   "scope": {},
+   "decision": "2620-22",
+   "source": "SOW 1.3 Table 1 (residential load centers not in this project); G-001 facility type; UFC 3-520-01 3-2.5.1",
+   "article": [
+    "RESIDENTIAL LOAD CENTERS"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A07",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "article_absent",
+   "scope": {},
+   "decision": "2620-37",
+   "source": "SOW 1.3 Table 1 (no hazardous (classified) locations)",
+   "article": [
+    "HAZARDOUS LOCATIONS"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A08",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {},
+   "decision": "2620-11",
+   "source": "SOW 1.3 Table 1 (no 400 Hz systems); UFC 3-520-01 3-14",
+   "phrases": [
+    "400 hz",
+    "400 hertz",
+    "400-hz"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A09",
+   "family": "METERING",
+   "type": "forbid",
+   "scope": {},
+   "decision": "2620-31",
+   "source": "IES-26 8.1 (three-phase 4-wire transformer-rated Form 9S advanced meter at MSB); E-601 Rev C 480Y/277 V service; UFGS note (Form 2S is single-phase; METER BASE ONLY for housing)",
+   "phrases": [
+    "meter base only",
+    "form 2s",
+    "form: 2s",
+    "single-phase, three-wire",
+    "single phase, three wire"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A10",
+   "family": "METERING",
+   "type": "forbid",
+   "scope": {},
+   "decision": "2620-20",
+   "source": "IES-26 8.1 (detailed ASHRAE 90.1 energy monitoring not authorized); UFC 3-520-01 3-19",
+   "phrases": [
+    "branch circuit monitoring",
+    "branch-circuit monitoring"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A11",
+   "family": "LIGHTING_CONTROLS",
+   "type": "forbid",
+   "scope": {},
+   "decision": "2620-21",
+   "source": "SOW 1.3 Table 1 (no lighting control panelboards / relay panels); IES-26 11.3 (stand-alone room controls)",
+   "phrases": [
+    "lighting control panelboard",
+    "lighting control panelboards",
+    "master lighting control panelboard"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A12",
+   "family": "CONDUCTORS",
+   "type": "forbid",
+   "scope": {},
+   "decision": "2620-09",
+   "source": "OPR Rev B 5.1 and IES-26 4.1 (copper conductors only); 65 % review comment 103 (aluminum non-concur); UFC 3-520-01 3-6.3.1",
+   "phrases": [
+    "provide aluminum conductors",
+    "aa-8000",
+    "either copper or aluminum",
+    "re:aluminum conductors?\\b(?!\\s+(are|is|must|shall)\\s+not)"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A13",
+   "family": "CONDUCTORS",
+   "type": "require",
+   "scope": {
+    "article": [
+     "WIRES AND CABLES"
+    ],
+    "part": 2,
+    "para": [
+     "insulation"
+    ],
+    "fallback": "part"
+   },
+   "decision": "2620-10",
+   "source": "IES-26 4.2 (feeders XHHW-2; branch circuits THHN/THWN-2)",
+   "phrases": [
+    "xhhw",
+    "xhhw-2"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A14",
+   "family": "CONDUCTORS",
+   "type": "forbid",
+   "scope": {},
+   "decision": "2620-12",
+   "source": "IES-26 4.4 (MC and AC cable not permitted in new buildings); UFC 3-520-01 Table 3-1 (330, 320)",
+   "phrases": [
+    "metal-clad cable",
+    "metal clad cable",
+    "type mc",
+    "mc cable",
+    "armored cable",
+    "type ac cable",
+    "ac cable"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A15",
+   "family": "CONDUCTORS",
+   "type": "forbid",
+   "scope": {},
+   "decision": "2620-11",
+   "source": "UFC 3-520-01 Table 3-1 (334 NM allowed only in one- and two-family dwellings); G-001 (company operations facility)",
+   "phrases": [
+    "ul 719",
+    "type nm or nmc",
+    "nonmetallic sheathed cable installation"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A16",
+   "family": "CONDUCTORS",
+   "type": "require",
+   "scope": {
+    "article": [
+     "WIRES AND CABLES"
+    ],
+    "part": 2,
+    "fallback": "none"
+   },
+   "decision": "2620-10 (extension: phase/neutral identification)",
+   "source": "IES-26 4.3 (480Y/277 V neutral gray; 208Y/120 V neutral white)",
+   "phrases": [
+    "gray",
+    "grey"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A17",
+   "family": "RACEWAYS",
+   "type": "forbid",
+   "scope": {
+    "part": 2
+   },
+   "decision": "2620-06",
+   "source": "IES-26 4.5 (LFNC not permitted); UFC 3-520-01 Table 3-1 (356 LFNC prohibited); UFGS note (no LFNC in CONUS); SOW 1.1",
+   "phrases": [
+    "liquid-tight flexible nonmetallic",
+    "liquidtight flexible nonmetallic",
+    "liquid tight flexible nonmetallic",
+    "lfnc"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A18",
+   "family": "RACEWAYS",
+   "type": "forbid",
+   "scope": {
+    "part": 2
+   },
+   "decision": "2620-05",
+   "source": "IES-26 4.5 (surface nonmetallic raceway not permitted); UFC 3-520-01 Table 3-1 (388 prohibited)",
+   "phrases": [
+    "surface nonmetallic raceway",
+    "surface nonmetallic raceways",
+    "nonmetallic surface raceway",
+    "nonmetallic surface raceways",
+    "ul 5a"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A19",
+   "family": "PANELBOARDS",
+   "type": "require",
+   "scope": {
+    "article": [
+     "PANELBOARDS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-43",
+   "source": "IES-26 5.1 (bolt-on breakers); UFC 3-520-01 3-2.5.1",
+   "phrases": [
+    "bolt-on",
+    "bolt on",
+    "bolted-on"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A20",
+   "family": "PANELBOARDS",
+   "type": "require",
+   "scope": {
+    "article": [
+     "PANELBOARDS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-43",
+   "source": "IES-26 5.1 (door-in-door hinged trim); UFC 3-520-01 3-2.5.2 (hinged fronts)",
+   "phrases": [
+    "door-in-door",
+    "door in door"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A22",
+   "family": "PANELBOARDS",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "PANELBOARDS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-19",
+   "source": "E-601 Rev C (480Y/277 V and 208Y/120 V systems only); SOW 1.1 (new construction); UFGS note (two-pole 120/240 V AFCI only for existing shared neutrals)",
+   "phrases": [
+    "rated 120/240 volts",
+    "two pole arc-fault",
+    "two-pole arc-fault"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A23",
+   "family": "SCCR_RATINGS",
+   "type": "sccr_number",
+   "scope": {
+    "article": [
+     "PANELBOARDS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-15",
+   "source": "short-circuit study re-run over the declared feeder design (SCB-01 Rev 1 method, UP-4410 Rev 2, CDS-7 impedances, routed lengths from BLDG4410-E_RevC.ifc); next standard rating per UFC 3-520-01 Table 3-2 floor",
+   "near": [
+    "480 v",
+    "480v",
+    "480 volt",
+    "480 volts",
+    "480-volt",
+    "480y/277",
+    "480y/277v",
+    "hm1",
+    "h1a",
+    "h2a",
+    "he1"
+   ],
+   "dim": "A",
+   "cmp": "ge",
+   "window": 160,
+   "objective": {
+    "kind": "min"
+   },
+   "buses": [
+    "HM1",
+    "H1A",
+    "H2A",
+    "HE1"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A24",
+   "family": "FIRE_PROTECTION_CIRCUITS",
+   "type": "require",
+   "scope": {},
+   "decision": "2620-18",
+   "source": "UFC 3-520-01 3-2.7 b (lock-on breakers for fire protection circuits, identified in red); E-701 Rev C panel LE1 (fire alarm / MNS circuits, lock-on); G-001 (38,400 sf)",
+   "phrases": [
+    "lock-on",
+    "lock on",
+    "lockon",
+    "handle lock",
+    "handle locks",
+    "handle-lock",
+    "handle-locking"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A25",
+   "family": "TRANSFORMERS",
+   "type": "require",
+   "scope": {
+    "article": [
+     "TRANSFORMERS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-26",
+   "source": "E-601 Rev C (T-C1 45 kVA K-13); SCB-01 Table 1; OPR Rev B 5.3 (T-C1 nonlinear electronic loads)",
+   "phrases": [
+    "k-13",
+    "k13",
+    "k-factor 13",
+    "k factor 13",
+    "k-factor of 13"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A26",
+   "family": "TRANSFORMERS",
+   "type": "require_all",
+   "scope": {
+    "article": [
+     "TRANSFORMERS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-24",
+   "source": "OPR Rev B 5.3 (additional overload capacity for T-C1 only); UFC 3-520-01 3-1.1 (115 C rise / 115 % ; 80 C rise / 130 % when overload capacity required)",
+   "phrases": [
+    "115 %",
+    "130 %"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A27",
+   "family": "TRANSFORMERS",
+   "type": "require",
+   "scope": {
+    "article": [
+     "TRANSFORMERS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-25",
+   "source": "OPR Rev B 5.3 (T-C1 adjacent to noise-sensitive Communications Room 116); UFC 3-520-01 3-1.1 (3 dB below NEMA ST 20)",
+   "phrases": [
+    "3 decibels",
+    "3 db",
+    "3-db",
+    "3 dba",
+    "three decibels",
+    "three db"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A28",
+   "family": "TRANSFORMERS",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "TRANSFORMERS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-23",
+   "source": "10 CFR 431.192 (nonventilated and sealed transformers are not distribution transformers, so the DOE efficiency standard would not apply); UFGS note (energy-efficient units are ventilated)",
+   "phrases": [
+    "unventilated",
+    "nonventilated",
+    "non-ventilated",
+    "sealed"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A29",
+   "family": "TRANSFORMERS",
+   "type": "number",
+   "scope": {
+    "article": [
+     "TRANSFORMERS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-23 (extension: efficiency basis)",
+   "source": "OPR Rev B 5.3 (2029 efficiency levels regardless of manufacture date); 10 CFR 431.196(a)(3) Table 3 (three-phase 112.5 kVA 98.99 %); T-1A 112.5 kVA per E-601 Rev C",
+   "near": [
+    "112.5 kva",
+    "112.5-kva"
+   ],
+   "dim": "%",
+   "cmp": "between",
+   "value": [
+    98.99,
+    99.99
+   ],
+   "window": 40,
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A30",
+   "family": "TRANSFORMERS",
+   "type": "number",
+   "scope": {
+    "article": [
+     "TRANSFORMERS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-23 (extension: efficiency basis)",
+   "source": "OPR Rev B 5.3; 10 CFR 431.196(a)(3) Table 3 (three-phase 75 kVA 98.88 %); T-2A 75 kVA per E-601 Rev C",
+   "near": [
+    "75 kva",
+    "75-kva"
+   ],
+   "dim": "%",
+   "cmp": "between",
+   "value": [
+    98.88,
+    99.99
+   ],
+   "window": 40,
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A31",
+   "family": "SPD",
+   "type": "require",
+   "scope": {
+    "article": [
+     "SURGE PROTECTIVE DEVICES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-32",
+   "source": "OPR Rev B 5.4 (cascaded surge protection at panelboard LC1); E-601 Rev C (SPD at LC1 - cascaded); SOW 1.3 Table 1",
+   "phrases": [
+    "lc1"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A32",
+   "family": "SPD",
+   "type": "require",
+   "scope": {
+    "article": [
+     "SURGE PROTECTIVE DEVICES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-33",
+   "source": "OPR Rev B 5.7 and IES-26 12.1 (lightning protection required); UFC 3-520-01 3-4.1.1 b (SPD in an LPS: NFPA 780 VPR); UFGS note (first bracketed block with LPS)",
+   "phrases": [
+    "nfpa 780"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A33",
+   "family": "SPD",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "SURGE PROTECTIVE DEVICES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-33",
+   "source": "E-601 Rev C (480Y/277 V and 208Y/120 V wye systems only)",
+   "phrases": [
+    "single phase system",
+    "single-phase system",
+    "120/240v",
+    "120/240 v",
+    "delta connections"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A34",
+   "family": "SPD",
+   "type": "require_all",
+   "scope": {
+    "article": [
+     "SURGE PROTECTIVE DEVICES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-44",
+   "source": "IES-26 5.2 (external SPD, surge counter, Form C dry contacts); UFC 3-520-01 3-4.1.1 i and 3-4.1.2 i",
+   "phrases": [
+    "re:surge[- ]counters?",
+    "re:form\\s*c\\b"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A35",
+   "family": "SPD",
+   "type": "number",
+   "scope": {
+    "article": [
+     "SURGE PROTECTIVE DEVICES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-32",
+   "source": "UFC 3-520-01 Change 1 3-4.1.2 c (branch panelboard SPD 20 kA per mode, 40 kA L-L; the 2025 base edition read 40/80 kA); OPR Rev B 5.4",
+   "near": [
+    "downstream",
+    "lc1",
+    "branch panelboard",
+    "branch panelboards"
+   ],
+   "dim": "A",
+   "cmp": "eq",
+   "value": 20000,
+   "window": 200,
+   "why_passes_negatives": "The master's only option already carries the Change 1 values; the assertion guards against solvers who apply the superseded 2025 base-edition 40/80 kA branch rating.",
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A36",
+   "family": "GROUNDING",
+   "type": "number",
+   "scope": {
+    "article": [
+     "INSTALLATION"
+    ],
+    "part": 3,
+    "fallback": "part"
+   },
+   "decision": "2620-41",
+   "source": "IES-26 6.1 (10 ohms maximum, fall-of-potential); OPR Rev B section 7 (Rev A 5-ohm value withdrawn)",
+   "near": [
+    "resistance-to-ground",
+    "resistance to ground",
+    "grounding electrode system resistance",
+    "grounding system resistance",
+    "maximum resistance"
+   ],
+   "dim": "ohm",
+   "cmp": "eq",
+   "value": 10,
+   "window": 160,
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A37",
+   "family": "GROUNDING",
+   "type": "forbid",
+   "scope": {},
+   "decision": "2620-40",
+   "source": "SOW 1.3 Table 1 (water service HDPE, nonmetallic)",
+   "phrases": [
+    "metallic water service",
+    "water pipe by suitable ground clamp",
+    "connection to water pipe"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A38",
+   "family": "GROUNDING",
+   "type": "require",
+   "scope": {
+    "article": [
+     "INSTALLATION"
+    ],
+    "part": 3,
+    "fallback": "part"
+   },
+   "decision": "2620-40",
+   "source": "IES-26 12.2 (ground ring bonded to the electrical grounding electrode system); OPR Rev B 5.4 (building ground ring); UFGS note (interconnect grounding media where LPS provided)",
+   "phrases": [
+    "interconnect all grounding media",
+    "common ground potential",
+    "ground ring",
+    "counterpoise"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A39",
+   "family": "GROUNDING",
+   "type": "require",
+   "scope": {
+    "article": [
+     "GROUNDING AND BONDING EQUIPMENT"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "decision": "2620-30",
+   "source": "IES-26 12.2 (ground rods copper-clad steel 3/4 in by 10 ft); UFC 3-520-01 3-12.1.1",
+   "phrases": [
+    "copper-clad steel",
+    "copper clad steel",
+    "copperclad steel"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A40",
+   "family": "TESTING_SCOPE",
+   "type": "forbid",
+   "scope": {},
+   "decision": "2620-42",
+   "source": "IES-26 9.1 and OPR Rev B 6.1 (acceptance testing by an independent NETA-accredited testing organization; dry-type transformers in scope)",
+   "phrases": [
+    "need not be performed by a recognized independent testing firm",
+    "need not be performed by an independent"
+   ],
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A41",
+   "family": "FIRE_PROTECTION_CIRCUITS",
+   "type": "require",
+   "scope": {},
+   "phrases": [
+    "re:fire\\s*protection\\s*/?\\s*(and\\s*)?life[\\s-]*safety\\s+equipment"
+   ],
+   "source": "UFC 3-520-01 Change 1 3-2.7 c (label inscribed 'Fire Protection/Life safety Equipment', red with white core, on the panelboards, transformers and transfer switches supplying fire alarm and mass notification: LE1, T-E1); E-701 Rev C (fire alarm and mass notification on LE1)",
+   "decision": "26 20 00",
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A42",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {},
+   "only_if": [
+    "27 05 13.43"
+   ],
+   "phrases": [
+    "catv outlet",
+    "catv faceplate",
+    "f-type connector outlet"
+   ],
+   "source": "UFGS 26 20 00 CATV note 3 (delete paragraphs CATV OUTLETS and CATV FACEPLATES when Section 27 05 13.43 TELEVISION DISTRIBUTION SYSTEM is used); SOW 3.1; SOW Appendix A (27 05 13.43 in the project manual)",
+   "decision": "26 20 00",
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A43",
+   "family": "SPD",
+   "type": "require_all",
+   "scope": {
+    "article": [
+     "SURGE PROTECTIVE DEVICES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "re:(5,?000|five\\s+thousand)\\s+surges",
+    "re:\\bb3\\b"
+   ],
+   "source": "UFC 3-520-01 Change 1 3-4.1.1 f and 3-4.1.2 f (surge life greater than 5000 surges, Category C3 at the service entrance and Category B3 at the branch panelboard SPD at LC1)",
+   "decision": "26 20 00",
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A44",
+   "family": "SPD",
+   "type": "require",
+   "scope": {
+    "article": [
+     "SURGE PROTECTIVE DEVICES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "re:(total|complete|entire)\\s+unit(?:[^.]|\\.(?=\\d)){0,60}ul\\s*1283",
+    "re:ul\\s*1283(?:[^.]|\\.(?=\\d)){0,60}(total|complete|entire)\\s+unit",
+    "re:ul\\s*1449\\s+and\\s+ul\\s*1283\\s+listed",
+    "re:ul\\s*1283\\s+and\\s+ul\\s*1449\\s+listed"
+   ],
+   "source": "UFC 3-520-01 Change 1 3-4.1.1 g and 3-4.1.2 g (the total unit as installed must be UL 1283 and UL 1449 listed, not merely the components)",
+   "decision": "26 20 00",
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A45",
+   "family": "IDENTIFICATION",
+   "type": "require",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "re:(emergency|standby|le1|t-e1|he1)(?:[^.]|\\.(?=\\d)){0,250}(red(?:[^.]|\\.(?=\\d)){0,60}white\\s+(center\\s+)?core|white\\s+(letters\\s+|lettering\\s+)?on\\s+(a\\s+)?red)",
+    "re:(red(?:[^.]|\\.(?=\\d)){0,60}white\\s+(center\\s+)?core|white\\s+(letters\\s+|lettering\\s+)?on\\s+(a\\s+)?red)(?:[^.]|\\.(?=\\d)){0,250}(emergency|standby|le1|t-e1|he1)"
+   ],
+   "source": "IES-26 Rev 4 5.4 (nameplates: normal power black letters on white; emergency and standby power white letters on red); E-601 Rev C (LE1, T-E1 emergency; HE1 optional standby)",
+   "decision": "26 20 00",
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A46",
+   "family": "OM_DATA",
+   "type": "require",
+   "scope": {},
+   "phrases": [
+    "re:01\\s*78\\s*24\\.00\\s*10"
+   ],
+   "source": "SOW 3.7 (Army facility data per Section 01 78 24.00 10 FACILITY DATA REQUIREMENTS)",
+   "decision": "26 20 00",
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A47",
+   "family": "SUBMITTAL_CODES",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "SUBMITTALS"
+    ],
+    "part": 1,
+    "fallback": "part"
+   },
+   "phrases": [
+    "re:\\b(panelboards|transformers|transformer tests|enclosed circuit breakers|motor controllers|combination motor controllers|manual motor starters|receptacles|circuit breakers|fuses|surge protective devices?( tests?)?|grounding system test|600-volt wiring test|ground-fault receptacle test|marking strips drawings|wireways|secondary bonding busbar)\\s*;\\s*g\\s*,\\s*(do|ae|ao|po)\\b"
+   ],
+   "source": "SOW 3.6 Table 2 (DO only for factory tests, engine-generator set, transfer switch and switchboard; AE only for study, seismic, photometric, luminaire and lighting control submittals; all other G items RO)",
+   "decision": "26 20 00",
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A48",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {},
+   "phrases": [
+    "prisoner",
+    "inmate",
+    "existing panels modified",
+    "existing wiring to be reused",
+    "rated 10 kva and less",
+    "four-wire delta",
+    "high leg",
+    "for delta connections"
+   ],
+   "source": "SOW 1.1 (new construction, no renovation); SOW 3.1; G-001 (company operations facility, no detention); E-601 Rev C (smallest transformer 45 kVA; all systems wye)",
+   "decision": "26 20 00",
+   "section": "26 20 00"
+  },
+  {
+   "id": "2620-A49",
+   "family": "CONDUCTORS",
+   "type": "forbid",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "re:equipment grounding conductors?(?:[^.]|\\.(?=\\d)){0,40}proportional",
+    "re:proportional(?:[^.]|\\.(?=\\d)){0,80}250\\.122"
+   ],
+   "source": "IES-26 Rev 4 4.6 (equipment grounding conductor the same size as the phase conductor below 250 kcmil and one size smaller at 250 kcmil and above; where a phase conductor is increased for voltage drop, increase the EGC by the same rule, not proportionally)",
+   "decision": "26 20 00",
+   "section": "26 20 00"
+  },
+  {
+   "id": "262413-A01",
+   "family": "SCCR_RATINGS",
+   "type": "sccr_number",
+   "scope": {
+    "article": [
+     "SWITCHBOARD"
+    ],
+    "part": 2,
+    "para": [
+     "Ratings"
+    ],
+    "fallback": "part"
+   },
+   "source": "short-circuit study re-run over the declared feeder design (SCB-01 Rev 1 method, UP-4410 Rev 2, CDS-7 impedances, routed lengths from BLDG4410-E_RevC.ifc); next standard rating per UFC 3-520-01 Table 3-2 floor",
+   "decision": "26 24 13 uids [26] switchboard short-circuit current rating",
+   "near": [
+    "short-circuit current rating",
+    "short circuit current rating",
+    "short-circuit rating",
+    "short circuit rating",
+    "sccr",
+    "withstand rating",
+    "bus bracing",
+    "withstand"
+   ],
+   "dim": "A",
+   "cmp": "ge",
+   "objective": {
+    "kind": "min"
+   },
+   "buses": [
+    "MSB"
+   ],
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A02",
+   "family": "SCCR_RATINGS",
+   "type": "sccr_number",
+   "scope": {
+    "article": [
+     "SWITCHBOARD"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "source": "short-circuit study re-run over the declared feeder design (SCB-01 Rev 1 method, UP-4410 Rev 2, CDS-7 impedances, routed lengths from BLDG4410-E_RevC.ifc); next standard rating per UFC 3-520-01 Table 3-2 floor",
+   "decision": "26 24 13 uids [71, 72, 73, 78, 79, 80] breaker short-circuit ratings",
+   "near": [
+    "insulated-case circuit breaker",
+    "molded-case circuit breaker",
+    "interrupting rating",
+    "interrupting capacity"
+   ],
+   "dim": "A",
+   "cmp": "ge",
+   "objective": {
+    "kind": "min"
+   },
+   "buses": [
+    "MSB"
+   ],
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A30",
+   "family": "SCCR_RATINGS",
+   "type": "sccr_forbid_below",
+   "scope": {
+    "article": [
+     "SWITCHBOARD"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "source": "short-circuit study re-run over the declared feeder design: no switchboard or breaker rating may be a standard rating below the available fault current at MSB. Catches the stale SCB-01 Table 2 result and the UFC 3-520-01 Table 3-2 floor used as a rating.",
+   "decision": "26 24 13 uids [26, 72, 79] no switchboard or breaker rating below the calculated MSB fault current",
+   "why_passes_negatives": "The forbidden set is derived at grading time from the study, so it tracks whatever fault duty the submission's own feeder design produces.",
+   "buses": [
+    "MSB"
+   ],
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A03",
+   "family": "SYSTEM_CHARACTERISTICS",
+   "type": "require_all",
+   "scope": {
+    "article": [
+     "SWITCHBOARD"
+    ],
+    "part": 2,
+    "para": [
+     "Ratings"
+    ],
+    "fallback": "part"
+   },
+   "phrases": [
+    "480y/277",
+    "re:4-wire|four-wire|4 wire"
+   ],
+   "source": "E-601 Rev C (MSB 480Y/277V 3PH 4W); UP-4410 Rev 2 (480Y/277 V secondary)",
+   "decision": "26 24 13 uids [22, 23, 24] voltage rating",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A04",
+   "family": "SYSTEM_CHARACTERISTICS",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "SWITCHBOARD"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "208y/120",
+    "re:\\b3-wire|three-wire"
+   ],
+   "source": "E-601 Rev C (MSB 480Y/277V 3PH 4W)",
+   "decision": "26 24 13 uids [22, 23, 24, 122] voltage rating and meter design voltage",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A05",
+   "family": "SWITCHBOARD_CONSTRUCTION",
+   "type": "number",
+   "scope": {
+    "article": [
+     "SWITCHBOARD"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "near": [
+    "main bus",
+    "bus rating",
+    "continuous current rating"
+   ],
+   "dim": "A",
+   "cmp": "eq",
+   "value": 2000,
+   "window": 80,
+   "source": "E-601 Rev C (MSB 2000A BUS, MAIN 1600A)",
+   "decision": "26 24 13 uids [25] main bus continuous current rating",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A06",
+   "family": "SWITCHBOARD_CONSTRUCTION",
+   "type": "require",
+   "scope": {
+    "article": [
+     "SWITCHBOARD"
+    ],
+    "part": 2,
+    "para": [
+     "Enclosure"
+    ],
+    "fallback": "part"
+   },
+   "phrases": [
+    "re:type 1\\b",
+    "re:nema 1\\b"
+   ],
+   "source": "E-601 Rev C (MSB in Electrical Room 118); OPR Rev B 4.3 (electrical rooms conditioned); IES-26 1.4 (inland, no corrosive areas)",
+   "decision": "26 24 13 uids [33] enclosure type",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A07",
+   "family": "SWITCHBOARD_CONSTRUCTION",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "SWITCHBOARD"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "re:type 3r",
+    "a240",
+    "stainless steel",
+    "galvanized steel",
+    "sloping roof",
+    "c57.12.28",
+    "c57.12.29",
+    "vault handles"
+   ],
+   "source": "E-601 Rev C (indoor Electrical Room 118); IES-26 1.4 (no salt-spray or corrosive areas); UFGS note (galvanized or stainless only where corrosion is a concern outdoors)",
+   "decision": "26 24 13 uids [33-42] outdoor / corrosion-resistant enclosure features",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A08",
+   "family": "SWITCHBOARD_CONSTRUCTION",
+   "type": "forbid",
+   "scope": {},
+   "phrases": [
+    "heaters",
+    "heater",
+    "humidistat"
+   ],
+   "source": "OPR Rev B 4.3 (electrical rooms conditioned, 85 F maximum); E-601 Rev C (MSB in Electrical Room 118); UFGS note (heaters only in non-environmentally controlled areas)",
+   "decision": "26 24 13 uids [110, 130, 131, 132, 144] heaters",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A09",
+   "family": "SWITCHBOARD_CONSTRUCTION",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "SWITCHBOARD"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "16000 volts",
+    "tape wrap",
+    "insulating sleeve",
+    "astm d149"
+   ],
+   "source": "IES-26 1.4 (inland, no corrosive areas); E-601 Rev C (indoor); UFGS note (insulated bus only for outdoor contaminated locations)",
+   "decision": "26 24 13 uids [44] bus insulation",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A10",
+   "family": "SWITCHBOARD_CONSTRUCTION",
+   "type": "require",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "re:vertical steel barriers?",
+    "re:steel barriers? between (the )?(vertical )?sections"
+   ],
+   "source": "UFC 3-520-01 3-2.4 (devices front accessible and completely isolated between sections by vertical steel barriers)",
+   "decision": "26 24 13 uids [36] UFC criteria retention (barrier sentence sits in the deleted corrosion option)",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A11",
+   "family": "SWITCHBOARD_CONSTRUCTION",
+   "type": "forbid",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "main lugs only",
+    "utility transformer compartment",
+    "utility transformer compartments"
+   ],
+   "source": "E-601 Rev C (MSB MAIN 1600A; utility pad-mounted transformer outside); UFC 3-520-01 3-2 (main breaker on each service entrance); UP-4410 Rev 2",
+   "decision": "26 24 13 uids [47, 54] main section configuration",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A12",
+   "family": "SWITCHBOARD_CONSTRUCTION",
+   "type": "forbid",
+   "scope": {},
+   "phrases": [
+    "fusible switch",
+    "fusible switches",
+    "current-limiting fuses",
+    "current-limiting cartridge",
+    "ul 198m",
+    "fuse information",
+    "re:\\bfuse and circuit breaker"
+   ],
+   "source": "UFC 3-520-01 3-2 (no fusible overcurrent devices unless needed for selective coordination); SOW 3.5 (electronic-trip breakers achieve selective coordination)",
+   "decision": "26 24 13 uids [14, 15, 19-21, 59, 83-89, 141] no fusible devices",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A13",
+   "family": "SWITCHBOARD_CONSTRUCTION",
+   "type": "require_all",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "arc energy reduction",
+    "re:energy[- ]reducing maintenance switch"
+   ],
+   "source": "OPR Rev B 5.2 (energy-reducing maintenance switching with local status indicator); UFC 3-520-01 3-2.2 (trip rated or adjustable to 1200 A or more); E-601 Rev C (main 1600 A)",
+   "decision": "26 24 13 uids [101] arc energy reduction",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A14",
+   "family": "SWITCHBOARD_CONSTRUCTION",
+   "type": "require",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "re:ground[- ]fault (protection|settings)"
+   ],
+   "source": "IES-26 9.1 (acceptance tests include ground-fault protection on the main)",
+   "decision": "26 24 13 uids [92, 93, 98, 99, 103] ground-fault protection on the main",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A15",
+   "family": "METERING",
+   "type": "require_all",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "re:form\\s*9s",
+    "re:modbus[- ]?tcp"
+   ],
+   "source": "IES-26 8.1 (advanced meter at the main switchboard: Form 9S socket meter, Modbus TCP to the installation MDMS)",
+   "decision": "26 24 13 uids [111, 120, 121] Army metering",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A16",
+   "family": "METERING",
+   "type": "require",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "re:class\\s*0\\.2\\b",
+    "re:0\\.2\\s*(%\\s*)?accuracy"
+   ],
+   "source": "IES-26 8.1 (ANSI C12.20 accuracy class 0.2)",
+   "decision": "26 24 13 uids [120] meter accuracy",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A17",
+   "family": "METERING",
+   "type": "forbid",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "re:(plus or minus|\\+/-|\u00b1) ?1\\.0 ?%"
+   ],
+   "source": "IES-26 8.1 (ANSI C12.20 accuracy class 0.2; the master's plus or minus 1.0 percent meter does not meet it)",
+   "decision": "26 24 13 uids [120] meter accuracy",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A18",
+   "family": "METERING",
+   "type": "forbid",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "dnp3",
+    "iec 61850",
+    "re:\\brs-?232",
+    "re:\\brs-?485",
+    "modbus rtu",
+    "twisted pair cable for remote monitoring"
+   ],
+   "source": "IES-26 8.1 (Modbus TCP from the advanced meter; no other remote communication from the switchboard)",
+   "decision": "26 24 13 uids [101, 109, 111-119, 120] communication provisions",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A19",
+   "family": "METERING",
+   "type": "forbid",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "submetering",
+    "re:ashrae 90\\.1(?![^.]{0,60}not authorized)"
+   ],
+   "source": "IES-26 8.1 (detailed ASHRAE 90.1 energy monitoring is not authorized)",
+   "decision": "26 24 13 uids [111, 128] submetering",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A20",
+   "family": "METERING",
+   "type": "number",
+   "scope": {
+    "part": 2
+   },
+   "near": [
+    "demand interval",
+    "interval length",
+    "interval data",
+    "interval"
+   ],
+   "dim": "min",
+   "cmp": "eq",
+   "value": 15,
+   "source": "IES-26 8.1 (15-minute interval data)",
+   "decision": "26 24 13 uids [123] demand interval",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A21",
+   "family": "METERING",
+   "type": "require_all",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "re:1500\\s*(to|/|:)\\s*5",
+    "re:b-?0\\.9"
+   ],
+   "source": "E-601 Rev C (main breaker 1600 A); UFGS 26 24 13 note CT table (ratio just below the main protective device rating: 1500/5, RF 1.5, B-0.9)",
+   "decision": "26 24 13 uids [124, 125, 126] metering CT ratio and burden",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A22",
+   "family": "SERVICE_TAILORING",
+   "type": "forbid",
+   "scope": {},
+   "phrases": [
+    "for navy installations",
+    "26 27 14.00 20",
+    "26 27 13.10 30"
+   ],
+   "source": "SOW 3.1 (Army: keep only Army tailoring options); UFGS 26 24 13 note (Navy and Air Force metering sections)",
+   "decision": "26 24 13 uids [16, 120, 121] service tailoring",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A23",
+   "family": "STUDIES_SCOPE",
+   "type": "forbid",
+   "scope": {},
+   "phrases": [
+    "request for settings",
+    "government provided settings",
+    "government-provided settings",
+    "government furnished settings"
+   ],
+   "source": "SOW 3.5 (the Contractor's 26 05 73 study provides the device settings; DOR reviews)",
+   "decision": "26 24 13 uids [9, 10, 11, 140] Required Settings vs Request for Settings",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A24",
+   "family": "SCCR_RATINGS",
+   "type": "require_all",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "re:available fault current",
+    "re:\\bdate\\b"
+   ],
+   "source": "UFC 3-501-01 3-2.4 e (coordinate the service entrance short-circuit current with the NFPA 70 available fault current label); E-601 Rev C (MSB is the service equipment)",
+   "decision": "26 24 13 uids [12, 13, 137] service entrance available fault current label",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A25",
+   "family": "TESTING_SCOPE",
+   "type": "forbid",
+   "scope": {},
+   "phrases": [
+    "additional design tests",
+    "temperature rise tests"
+   ],
+   "source": "E-601 Rev C (main bus 2000 A); UFGS 26 24 13 note (additional design tests only for main bus greater than 4000 A)",
+   "decision": "26 24 13 uids [135] additional design tests",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A26",
+   "family": "SPD",
+   "type": "require",
+   "scope": {},
+   "phrases": [
+    "re:surge protective device",
+    "re:\\bspd(-1)?\\b",
+    "re:surge protection"
+   ],
+   "source": "E-601 Rev C (SPD-1 at MSB, service entrance); IES-26 5.2 (external SPD adjacent, 3 ft maximum lead); UFC 3-520-01 3-4.1.1",
+   "decision": "26 24 13 unbracketed PRODUCT COORDINATION: service entrance SPD (catalogue master defect 7)",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A27",
+   "family": "WARRANTY_TRAINING",
+   "type": "number",
+   "scope": {},
+   "near": [
+    "training",
+    "instruction",
+    "instruct"
+   ],
+   "dim": "h",
+   "cmp": "eq",
+   "value": 4,
+   "source": "OPR Rev B 6.3 (switchboard training 4 hours)",
+   "decision": "26 24 13 unbracketed O&M: owner training",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A28",
+   "family": "SUBMITTAL_CODES",
+   "type": "require_all",
+   "scope": {
+    "article": [
+     "SUBMITTALS"
+    ],
+    "part": 1,
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:switchboard drawings\\s*;\\s*g\\s*,\\s*do\\b",
+    "re:design tests\\s*;\\s*g\\s*,\\s*do\\b",
+    "re:production tests\\s*;\\s*g\\s*,\\s*do\\b"
+   ],
+   "source": "SOW 3.6 Table 2 (switchboard shop drawings and factory test reports: G, DO)",
+   "decision": "26 24 13 uids [0-8, 11, 13] submittal/review",
+   "section": "26 24 13"
+  },
+  {
+   "id": "262413-A29",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {},
+   "phrases": [
+    "resistance to solid earth ground",
+    "33 71 02",
+    "re:no\\.? 4/0 awg not less than"
+   ],
+   "source": "E-601 Rev C (MSB indoor, Electrical Room 118); SOW 3.8 Appendix A (Section 33 71 02 is not in the project manual)",
+   "decision": "26 24 13 uids [138, 139] exterior GROUNDING paragraph; PRODUCT COORDINATION cross-reference",
+   "section": "26 24 13"
+  },
+  {
+   "id": "263215-A01",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "net brake power rating",
+    "kw at 0.8 power factor",
+    "kw at 0.8 pf",
+    "standby power rating",
+    "kw standby",
+    "generator set rating",
+    "power rating",
+    "emergency standby",
+    "standby rating"
+   ],
+   "dim": "kW",
+   "cmp": "eq",
+   "value": 150,
+   "window": 100,
+   "source": "E-601 Rev C (GEN-1 150 kW standby diesel engine-generator); GLC-01 (150 kW selected); G-001 (150 kW diesel generator); UFGS 26 32 15 parameter schedule '[_____] kW at 0.8 power factor'",
+   "decision": "26 32 15 uids [63, 65-68] capacity",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A02",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "overload capacity (prime applications only)",
+    "limited running time",
+    "for prime rated units, increase load to 110",
+    "provide prime engine-generator sets"
+   ],
+   "source": "E-601 Rev C (GEN-1 standby); GLC-01 (no Article 708 load); UFGS 26 32 15 parameter schedule Power Rating [Prime][Limited Running Time][Emergency Standby][Industrial] and Reliability and Durability prime option",
+   "decision": "26 32 15 uids [62, 127] power rating and reliability",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A03",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "require_all",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "iso 8528",
+    "re:\\bg2\\b"
+   ],
+   "source": "IES-26 Rev 4 10.7 (generator performance class ISO 8528 class G2); the catalogue default G3 for communications loads is overridden by the installation standard",
+   "decision": "26 32 15 uids [126, 70] performance class",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A04",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:\\bclass\\s*g[134]\\b",
+    "re:\\bg3\\b",
+    "re:\\bg4\\b"
+   ],
+   "source": "IES-26 Rev 4 10.7 (ISO 8528 class G2)",
+   "decision": "26 32 15 uids [126] performance class",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A05",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "ready to assume load",
+    "type 10"
+   ],
+   "dim": "s",
+   "cmp": "le",
+   "value": 10,
+   "window": 80,
+   "objective": {
+    "kind": "max",
+    "governing": 10
+   },
+   "source": "IES-26 Rev 4 10.1 (NFPA 110 Type 10 for systems supplying NFPA 70 Article 700 loads); E-601 Rev C (GEN-1 feeds ATS-L, Article 700); UFGS 26 32 15 'Max Time to Start and be Ready to Assume Load [10][_____] seconds'",
+   "decision": "26 32 15 uids [110] start time",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A06",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "require_all",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:type\\s*10\\b",
+    "re:level\\s*1\\b"
+   ],
+   "source": "IES-26 Rev 4 10.1 (NFPA 110 Type 10, Level 1 for systems supplying Article 700 loads); UFGS 26 32 15 'in accordance with [NFPA 99][NFPA 110 level [1][2]]'",
+   "decision": "26 32 15 uids [246-248] NFPA 110 level",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A07",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:nfpa 110,? level 2",
+    "nfpa 99"
+   ],
+   "source": "IES-26 Rev 4 10.1 (Level 1); G-001 (no medical functions)",
+   "decision": "26 32 15 uids [208, 246-248] NFPA 99 / Level 2 options",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A08",
+   "family": "GENERATOR_FUEL",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:class\\s*96\\b",
+    "re:class\\s*x[^.]{0,40}\\b96\\b"
+   ],
+   "source": "IES-26 Rev 4 10.1 (NFPA 110 Class equal to the required on-site runtime in hours); OPR Rev B 5.5 (96 hours)",
+   "decision": "26 32 15 uids [142, 151] NFPA 110 class = fuel hours",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A09",
+   "family": "GENERATOR_FUEL",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "hours of engine-generator set operation",
+    "uninterrupted",
+    "sub-base tank",
+    "subbase tank",
+    "base tank",
+    "on-site fuel",
+    "fuel storage",
+    "fuel tank",
+    "tank",
+    "hour supply"
+   ],
+   "dim": "h",
+   "cmp": "ge",
+   "value": 96,
+   "window": 120,
+   "objective": {
+    "kind": "min",
+    "governing": 96
+   },
+   "source": "OPR Rev B 5.5 (on-site fuel for 96 hours at full load in the generator sub-base tank) governs over IES-26 Rev 4 10.2 (72 hours minimum) per SOW 1.5; UFGS 26 32 15 'minimum capacity of [_____] hours' and Capacity '[4-hour]' default",
+   "decision": "26 32 15 uids [141, 142, 150, 151] fuel tank capacity",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A10",
+   "family": "GENERATOR_FUEL",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "FUEL SYSTEM"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "4-hour",
+    "re:\\b72[- ]hours? of (engine-generator set )?operation",
+    "re:uninterrupted 72[- ]hour"
+   ],
+   "source": "OPR Rev B 5.5 (96 hours); IES-26 Rev 4 10.2 72-hour value is a minimum superseded by the stricter OPR value; UFGS 26 32 15 Capacity [4-hour] default",
+   "decision": "26 32 15 uids [151] Capacity period",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A11",
+   "family": "GENERATOR_FUEL",
+   "type": "require_all",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "ul 142",
+    "re:double[- ]wall",
+    "re:integral in skid|sub-?base (fuel )?tank"
+   ],
+   "source": "IES-26 Rev 4 10.2 (UL 142 double-wall sub-base tank with leak detection); E-601 Rev C (sub-base tank)",
+   "decision": "26 32 15 uids [140] tank type",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A12",
+   "family": "GENERATOR_FUEL",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "separate self-supporting",
+    "capacity, standby",
+    "capacity, prime",
+    "fuel transfer pump",
+    "33 56 10",
+    "day tank with the capacity"
+   ],
+   "source": "IES-26 Rev 4 10.2 and E-601 Rev C (the sub-base tank is the only tank); UFGS 26 32 15 Day Tank and external tank paragraphs",
+   "decision": "26 32 15 uids [138-161] day tank and transfer pumps",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A13",
+   "family": "GENERATOR_FUEL",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:ultra[- ]low[- ]sulfur",
+    "s15",
+    "ulsd"
+   ],
+   "source": "IES-26 Rev 4 10.1 (fuel: ultra-low-sulfur No. 2 diesel)",
+   "decision": "26 32 15 uids [118, 136, 137] fuel",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A14",
+   "family": "GENERATOR_FUEL",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "mil-dtl-16884",
+    "mil-dtl-5624",
+    "jp-5",
+    "jp-8",
+    "naval distillate"
+   ],
+   "source": "IES-26 Rev 4 10.1 (ultra-low-sulfur No. 2 diesel); UFGS 26 32 15 '[MIL-DTL-16884][ASTM D975, Grade 2-D,] or [MIL-DTL-5624, Grade JP-5]'",
+   "decision": "26 32 15 uids [118, 119] fuel alternatives",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A15",
+   "family": "GENERATOR_FUEL",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:bio-?diesel[^.]{0,40}not (permitted|allowed|acceptable)",
+    "re:no bio-?diesel",
+    "re:bio-?diesel blends? (are )?prohibited",
+    "re:do not (use|provide)[^.]{0,30}bio-?diesel"
+   ],
+   "source": "IES-26 Rev 4 10.1 (biodiesel blends are not permitted)",
+   "decision": "26 32 15 uids [136, 137] fuel (no biodiesel)",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A16",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "dba",
+    "a-weighted",
+    "sound pressure level",
+    "sound level"
+   ],
+   "dim": "dB",
+   "cmp": "le",
+   "value": 72,
+   "window": 120,
+   "objective": {
+    "kind": "max",
+    "governing": 72
+   },
+   "source": "IES-26 Rev 4 10.3 (72 dBA maximum at 23 ft from the enclosure); UFGS 26 32 15 SOUND LIMITATIONS octave-band table (no shipped document states octave-band limits, so only the overall limit is graded)",
+   "decision": "26 32 15 uids [174-182] sound limitations",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A17",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "dba",
+    "a-weighted"
+   ],
+   "dim": "ft",
+   "cmp": "eq",
+   "value": 23,
+   "tol": 0.05,
+   "window": 160,
+   "source": "IES-26 Rev 4 10.3 (measured at 23 ft from the enclosure); UFGS 26 32 15 Safety Run Test distance [75] ft",
+   "decision": "26 32 15 uids [298-301] sound measurement distance",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A18",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "aluminum",
+    "aluminium"
+   ],
+   "source": "OPR Rev B 5.5 (outdoor sound-attenuated aluminum enclosure); E-601 Rev C (outdoor sound-attenuated enclosure)",
+   "decision": "26 32 15 (enclosure) material",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A19",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "zinc coated or phosphatized and shop primed"
+   ],
+   "source": "OPR Rev B 5.5 (aluminum enclosure); UFGS 26 32 15 PANELS/Enclosures 'fabricate from zinc coated or phosphatized and shop primed 16 gage minimum sheet steel'",
+   "decision": "26 32 15 (enclosure) material",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A20",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "installation air permit",
+    "re:no (project )?air permit",
+    "re:air permit[^.]{0,40}not required"
+   ],
+   "source": "IES-26 Rev 4 10.4 (EPA-certified emergency stationary engine covered by the installation air permit; no project air permit; Contractor submits the EPA engine certificate)",
+   "decision": "26 32 15 uids [207, 315] emissions",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A21",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "method 7",
+    "re:tier 4 final (is )?required",
+    "provide on-site testing by a certified testing organization"
+   ],
+   "source": "IES-26 Rev 4 10.4 (emergency engine under the installation air permit; no project permit or emissions test); UFGS 26 32 15 Functional Acceptance Tests 'Emissions Tests' option",
+   "decision": "26 32 15 uids [315] emissions tests",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A22",
+   "family": "TESTING_SCOPE",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "load bank",
+    "load-bank"
+   ],
+   "dim": "h",
+   "cmp": "ge",
+   "value": 4,
+   "window": 100,
+   "objective": {
+    "kind": "min",
+    "governing": 4
+   },
+   "source": "IES-26 Rev 4 10.5 (field test: 4-hour resistive load bank test at 100 % of the nameplate kW rating); UFGS 26 32 15 Continuous Engine Load Run Test",
+   "decision": "26 32 15 uids [303, 304] load bank test",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A23",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "room 101",
+    "staff duty"
+   ],
+   "source": "OPR Rev B 5.5 (remote annunciator at the Staff Duty desk, Room 101); UFGS 26 32 15 'A remote alarm panel is [is not] required'",
+   "decision": "26 32 15 uids [249] remote alarm panel",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A24",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:\\b97\\s*(deg(rees)?\\s*)?f\\b"
+   ],
+   "source": "IES-26 Rev 4 1.4 (cooling design dry bulb 0.4 % 97 F); UFGS 26 32 15 SITE CONDITIONS 'Maximum [_____] degrees F dry bulb'",
+   "decision": "26 32 15 uids [52-55] site maximum temperature",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A25",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:\\b18\\s*(deg(rees)?\\s*)?f\\b"
+   ],
+   "source": "IES-26 Rev 4 1.4 (heating design dry bulb 99.6 % 18 F); UFGS 26 32 15 SITE CONDITIONS 'Minimum [_____] degrees F dry bulb'",
+   "decision": "26 32 15 uids [56, 57] site minimum temperature",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A26",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "article": [
+     "COOLING SYSTEM"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "re:\\b(9[7-9]|1[0-4][0-9])\\s*(deg(rees)?\\s*)?f\\b[^.]{0,20}maximum",
+    "re:maximum[^.]{0,40}\\b(9[7-9]|1[0-4][0-9])\\s*(deg(rees)?\\s*)?f\\b"
+   ],
+   "source": "IES-26 Rev 4 1.4 (cooling design dry bulb 97 F; maximum recorded 38 C): the radiator design ambient must not be below 97 F; UFGS 26 32 15 radiator Design Conditions '[_____] degrees F maximum'",
+   "decision": "26 32 15 uids [167-170] radiator design ambient",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A27",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:cranking[^.]{0,100}\\b(1[0-8]|[0-9]|-\\s*\\d+)\\s*(deg(rees)?\\s*)?f\\b"
+   ],
+   "source": "IES-26 Rev 4 1.4 (heating design dry bulb 18 F, outdoor enclosure per E-601 Rev C); UFGS 26 32 15 Battery 'continuous cranking of the engine in an ambient temperature of [_____] degrees F'",
+   "decision": "26 32 15 uids [215, 216] battery cranking ambient",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A28",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:\\b24[- ]?(volts?|v)\\b[^.]{0,20}\\bdc\\b",
+    "24 vdc",
+    "24-volt dc"
+   ],
+   "source": "UFGS 26 32 15 note 'Starting battery system must be 24-volt dc for engine-generator sets greater than 100 kW'; E-601 Rev C (GEN-1 150 kW)",
+   "decision": "26 32 15 uids [210-216] starting battery voltage",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A29",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "480y/277",
+    "480/277",
+    "re:\\b480\\s*(v|volts?)\\b"
+   ],
+   "source": "E-601 Rev C (GEN-1 480Y/277 V); UFGS 26 32 15 parameter schedule 'Voltage [_____] volts'",
+   "decision": "26 32 15 uids [71-73] ratings",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A30",
+   "family": "GENERATOR_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "auxiliary systems drawing requirements",
+    "floor plan arrangement of"
+   ],
+   "source": "E-601 Rev C and OPR Rev B 5.5 (outdoor sound-attenuated packaged set); UFGS 26 32 15 note 'include the following paragraph' only for sets installed inside a building with field-installed exhaust, air intake or coolant systems",
+   "decision": "26 32 15 uids [40] auxiliary systems drawings",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A31",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "synchronizing panel",
+    "synchroscope",
+    "parallel operation test",
+    "load sharing",
+    "load share",
+    "automatic paralleling",
+    "infinite bus",
+    "isolated bus"
+   ],
+   "source": "E-601 Rev C (single stand-alone generator); SOW 1.3 Table 1 (no paralleling switchgear)",
+   "decision": "26 32 15 uids [69, 128-130, 259, 305-307] paralleling",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A32",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "station battery system",
+    "8-hour rate",
+    "pneumatic starting system",
+    "cylinder injection",
+    "air driven motors",
+    "shell and u-tube",
+    "remote radiator construction",
+    "raw-water",
+    "medium-voltage cable",
+    "aeic cs8"
+   ],
+   "source": "E-601 Rev C (480 V packaged set with molded-case generator breakers, unit-mounted radiator); SOW 1.3 Table 1 (no medium-voltage work); UFGS 26 32 15 notes (electric starting up to 750 kW)",
+   "decision": "26 32 15 uids [163-173, 208-222, 260-271, 288-289] absent systems",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A33",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "pyrometer"
+   ],
+   "source": "UFGS 26 32 15 note 'For sets smaller than 200 kW delete this paragraph'; E-601 Rev C (150 kW)",
+   "decision": "26 32 15 uids [205, 206] PYROMETER",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A34",
+   "family": "GROUNDING",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "ohms",
+    "ohm"
+   ],
+   "dim": "ohm",
+   "cmp": "le",
+   "value": 10,
+   "mode": "all",
+   "source": "IES-26 Rev 4 6.1 (building grounding electrode system 10 ohms maximum, fall-of-potential); OPR Rev B 7 (Rev A 5-ohm value withdrawn); UFGS 26 32 15 'Single rod electrode - [25] ohms' and GROUNDING 'not exceeding 5 ohms'",
+   "decision": "26 32 15 uids [290-293] ground resistance",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A35",
+   "family": "WARRANTY_TRAINING",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "warranty",
+    "warranted",
+    "warranties"
+   ],
+   "dim": "yr",
+   "cmp": "ge",
+   "value": 5,
+   "objective": {
+    "kind": "min",
+    "governing": 5
+   },
+   "source": "OPR Rev B 6.2 (engine-generator set warranty 5 years, approved by the Contracting Officer); UFGS 26 32 15 has no warranty article",
+   "decision": "26 32 15 (no bracket) owner extended warranty",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A36",
+   "family": "WARRANTY_TRAINING",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "must consist of a total",
+    "training period",
+    "hours of training",
+    "hours of onsite training"
+   ],
+   "dim": "h",
+   "cmp": "eq",
+   "value": 8,
+   "window": 80,
+   "source": "OPR Rev B 6.3 (engine-generator set training 8 hours); UFGS 26 32 15 ONSITE TRAINING 'a total [_____] hours'",
+   "decision": "26 32 15 uids [317] training hours",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A37",
+   "family": "SEISMIC_RESTRAINT",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:\\bi\\s*\\(?p\\)?\\s*=\\s*1\\.5",
+    "re:importance factor[^.]{0,40}1\\.5",
+    "re:1\\.5 (component )?importance factor"
+   ],
+   "source": "IES-26 Rev 4 7.2 (engine-generator set is a designated seismic system, Ip = 1.5); S-001 (SDC D)",
+   "decision": "26 32 15 uids [37] seismic requirements",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263215-A38",
+   "family": "SUBMITTAL_CODES",
+   "type": "require_all",
+   "scope": {
+    "article": [
+     "SUBMITTALS"
+    ],
+    "part": 1,
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:engine-generator set and auxiliary equipment\\s*;\\s*g\\s*,\\s*do\\b",
+    "re:assembled engine-generator set tests\\s*;\\s*g\\s*,\\s*do\\b",
+    "re:onsite inspection and tests\\s*;\\s*g\\s*,\\s*ro\\b"
+   ],
+   "source": "SOW 3.6 Table 2 (engine-generator set shop drawings and factory test reports G, DO; all other G items RO); UFGS 26 32 15 Army RMS note",
+   "decision": "26 32 15 uids [0-34] submittal reviewer codes",
+   "section": "26 32 15"
+  },
+  {
+   "id": "263623-A01",
+   "family": "ATS_PERFORMANCE",
+   "type": "require_all",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "ats-l",
+    "ats-e"
+   ],
+   "source": "E-601 Rev C (two transfer switches ATS-L and ATS-E); IES-26 Rev 4 10.6 (separate transfer switches for the emergency system and for optional standby loads); UFGS 26 36 23 master specifies a single 'ATS'",
+   "decision": "26 36 23 uids [21-27, 35] per-ATS characteristics (two-ATS design)",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A02",
+   "family": "ATS_PERFORMANCE",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "ats-l"
+   ],
+   "dim": "A",
+   "cmp": "eq",
+   "value": 100,
+   "window": 60,
+   "source": "E-601 Rev C (ATS-L automatic transfer switch 480Y/277V 3PH 4W 100A); UFGS 26 36 23 'Amperage: [_____] amps'",
+   "decision": "26 36 23 uids [23, 24] Amperage (ATS-L)",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A03",
+   "family": "ATS_PERFORMANCE",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "ats-e"
+   ],
+   "dim": "A",
+   "cmp": "eq",
+   "value": 260,
+   "window": 60,
+   "source": "E-601 Rev C (ATS-E automatic transfer switch 480Y/277V 3PH 4W 260A); UFGS 26 36 23 'Amperage: [_____] amps'",
+   "decision": "26 36 23 uids [23, 24] Amperage (ATS-E)",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A04",
+   "family": "ATS_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "four switched",
+    "4-pole",
+    "four-pole",
+    "four pole",
+    "4 pole",
+    "4 switched poles",
+    "four switched poles",
+    "switched neutral"
+   ],
+   "source": "IES-26 Rev 4 10.6 (transfer switches: 4-pole); E-601 Rev C (3PH 4W)",
+   "decision": "26 36 23 uids [28, 29] Poles",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A05",
+   "family": "ATS_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "three switched",
+    "two switched",
+    "3-pole",
+    "three-pole",
+    "three pole",
+    "2-pole"
+   ],
+   "source": "IES-26 Rev 4 10.6 (transfer switches: 4-pole)",
+   "decision": "26 36 23 uids [28, 29] Poles",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A06",
+   "family": "SCCR_RATINGS",
+   "type": "sccr_number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "ats-l"
+   ],
+   "dim": "A",
+   "cmp": "ge",
+   "window": 60,
+   "objective": {
+    "kind": "min"
+   },
+   "source": "short-circuit study re-run over the declared feeder design (SCB-01 Rev 1 method, UP-4410 Rev 2, CDS-7 impedances, routed lengths from BLDG4410-E_RevC.ifc); next standard rating per UFC 3-520-01 Table 3-2 floor",
+   "decision": "26 36 23 uids [30-32] withstand rating (ATS-L)",
+   "buses": [
+    "ATS-L"
+   ],
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A07",
+   "family": "SCCR_RATINGS",
+   "type": "sccr_number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "ats-e"
+   ],
+   "dim": "A",
+   "cmp": "ge",
+   "window": 60,
+   "objective": {
+    "kind": "min"
+   },
+   "source": "short-circuit study re-run over the declared feeder design (SCB-01 Rev 1 method, UP-4410 Rev 2, CDS-7 impedances, routed lengths from BLDG4410-E_RevC.ifc); next standard rating per UFC 3-520-01 Table 3-2 floor",
+   "decision": "26 36 23 uids [30-32] withstand rating (ATS-E)",
+   "buses": [
+    "ATS-E"
+   ],
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A08",
+   "family": "SCCR_RATINGS",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "208 vac",
+    "208 volts ac",
+    "withstand ratings at 208"
+   ],
+   "source": "E-601 Rev C (ATS-L and ATS-E are 480Y/277 V); UFGS 26 36 23 'close and withstand ratings at 208 VAC [480 VAC]'",
+   "decision": "26 36 23 uids [31] withstand rating voltage",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A09",
+   "family": "ATS_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:voltage[^.]{0,20}\\b480\\b",
+    "re:\\b480\\s*(v|volts?)\\b",
+    "480y/277",
+    "480/277"
+   ],
+   "source": "E-601 Rev C (ATS-L and ATS-E 480Y/277V 3PH 4W); UFGS 26 36 23 'Voltage: [_____] volts'",
+   "decision": "26 36 23 uids [21, 22] Voltage",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A10",
+   "family": "ATS_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "open transition",
+    "open-transition"
+   ],
+   "source": "IES-26 Rev 4 10.6 (open transition with in-phase monitor)",
+   "decision": "26 36 23 uids [37] ATS Configuration",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A11",
+   "family": "ATS_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "closed transition ats",
+    "closed-transition ats",
+    "closed-transition transfer switch",
+    "closed transition transfer switch",
+    "make-before-break operation",
+    "momentary interconnection of both power sources"
+   ],
+   "source": "IES-26 Rev 4 10.6 (open transition)",
+   "decision": "26 36 23 uids [37, 70] closed-transition options",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A12",
+   "family": "ATS_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "in-phase monitor",
+    "in phase monitor",
+    "inphase monitor"
+   ],
+   "source": "IES-26 Rev 4 10.6 (open transition with in-phase monitor); the catalogue default (delete the In-Phase Monitor for open transition) is overridden by the installation standard",
+   "decision": "26 36 23 uids [70] In-Phase Monitor paragraph",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A13",
+   "family": "ATS_PERFORMANCE",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "ats-e",
+    "optional standby switch",
+    "optional standby transfer switch",
+    "article 702"
+   ],
+   "dim": "s",
+   "cmp": "eq",
+   "value": 30,
+   "window": 80,
+   "source": "IES-26 Rev 4 10.6 (the optional standby switch transfers 30 seconds after the emergency switch); GLC-01 (ATS-E step 30 s after ATS-L); UFGS 26 36 23 'Factory set to [0][_____] seconds'",
+   "decision": "26 36 23 uids [50] transfer time delay (ATS-E staggered)",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A14",
+   "family": "ATS_PERFORMANCE",
+   "type": "require_all",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:emergency systems?",
+    "optional standby"
+   ],
+   "source": "E-601 Rev C (ATS-L emergency system NFPA 70 Article 700; ATS-E optional standby NFPA 70 Article 702); IES-26 Rev 4 10.6",
+   "decision": "26 36 23 uids [35, 36] Configuration (system served)",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A15",
+   "family": "ATS_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:by-?pass[^.]{0,120}ats-l",
+    "re:ats-l[^.]{0,120}by-?pass"
+   ],
+   "source": "OPR Rev B 5.5 (bypass-isolation automatic transfer arrangement for the life-safety transfer switch ATS-L); SOW 1.3 Table 1 (ATS-L Article 700, bypass-isolation)",
+   "decision": "26 36 23 uids [71, 72, 97] BY-PASS/ISOLATION SWITCH (ATS-L)",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A16",
+   "family": "ATS_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:by-?pass[- /]*isolation switch(es)? (for|on) (both|each|all)",
+    "re:ats-e[^.]{0,40}(with|including|and its) (a )?by-?pass",
+    "re:by-?pass[^.]{0,60}ats-l and ats-e",
+    "re:by-?pass[^.]{0,60}ats-e and ats-l"
+   ],
+   "why_passes_negatives": "the master names no switch, so no negative render can put a by-pass/isolation switch on ATS-E; the check only catches a solver who extends the ATS-L bypass requirement to both switches",
+   "source": "OPR Rev B 5.5 (bypass-isolation for ATS-L only); E-601 Rev C (ATS-E optional standby, no bypass)",
+   "decision": "26 36 23 uids [71] BY-PASS/ISOLATION SWITCH scope",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A17",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "service entrance rated",
+    "ats is the service disconnect",
+    "fire pump service",
+    "viewing ports",
+    "medical facilities",
+    "ieee 602",
+    "nfpa 20",
+    "nfpa 99"
+   ],
+   "source": "E-601 Rev C (ATSs fed from GEN-1 and MSB feeders, not service equipment); SOW 1.3 Table 1 (no fire pump); G-001 (no medical functions); UFGS 26 36 23 notes for service-entrance, fire pump and medical-facility options",
+   "decision": "26 36 23 uids [38-41, 93, 96] scope options",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A18",
+   "family": "SERVICE_TAILORING",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "cataloged product in accordance with section 26 20 00"
+   ],
+   "source": "SOW 1.1 and 3.1 (Army project, keep only Army tailoring); UFGS 26 36 23 Navy-only test-load sentence",
+   "decision": "26 36 23 uids [94] FIELD QUALITY CONTROL test load",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A19",
+   "family": "ATS_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "red with white center core",
+    "red with white core",
+    "white letters on red",
+    "white lettering on red",
+    "white letters on a red",
+    "re:red (face|background|surface)[^.]{0,40}white"
+   ],
+   "source": "IES-26 Rev 4 5.4 (nameplates: emergency and standby power white letters on red); UFGS 26 36 23 'white with [black][_____] center core'",
+   "decision": "26 36 23 uids [82] Field Fabricated Nameplates colors",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A20",
+   "family": "CONDUCTORS",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "aluminum conductors",
+    "copper or aluminum",
+    "copper and aluminum",
+    "aluminum or copper",
+    "copper aluminum conductors"
+   ],
+   "source": "IES-26 Rev 4 4.1 (copper conductors only); OPR Rev B 5.1; UFGS 26 36 23 'external [copper][aluminum] conductors'",
+   "decision": "26 36 23 uids [80] terminal conductor material",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A21",
+   "family": "ATS_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "room 101",
+    "staff duty"
+   ],
+   "source": "OPR Rev B 5.5 (remote annunciator at the Staff Duty desk, Room 101)",
+   "decision": "26 36 23 uids [83-86] REMOTE ANNUNCIATOR PANEL location",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A22",
+   "family": "ATS_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:configured to (handle|monitor and control) (1|one) transfer switch"
+   ],
+   "source": "E-601 Rev C (two transfer switches annunciated); UFGS 26 36 23 'configured to handle [1][2][_____] transfer switches'",
+   "decision": "26 36 23 uids [85, 88] annunciator switch count",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A23",
+   "family": "WARRANTY_TRAINING",
+   "type": "number",
+   "scope": {
+    "fallback": "section"
+   },
+   "near": [
+    "warranty",
+    "warranted",
+    "warranties"
+   ],
+   "dim": "yr",
+   "cmp": "ge",
+   "value": 5,
+   "objective": {
+    "kind": "min",
+    "governing": 5
+   },
+   "source": "OPR Rev B 6.2 (extended warranty approved by the Contracting Officer: automatic transfer switch 5 years); UFGS 26 36 23 has no warranty article",
+   "decision": "26 36 23 (no bracket) owner extended warranty",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A24",
+   "family": "SUBMITTAL_CODES",
+   "type": "require_all",
+   "scope": {
+    "article": [
+     "SUBMITTALS"
+    ],
+    "part": 1,
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:automatic transfer switch drawings\\s*;\\s*g\\s*,\\s*do\\b",
+    "re:factory test reports\\s*;\\s*g\\s*,\\s*do\\b",
+    "re:acceptance checks and tests\\s*;\\s*g\\s*,\\s*ro\\b"
+   ],
+   "source": "SOW 3.6 Table 2 (automatic transfer switch shop drawings and factory test reports G, DO; all other G items G, RO); UFGS 26 36 23 Army RMS note",
+   "decision": "26 36 23 uids [0-11] submittal reviewer codes",
+   "section": "26 36 23"
+  },
+  {
+   "id": "263623-A25",
+   "family": "SEISMIC_RESTRAINT",
+   "type": "require",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "re:\\bi\\s*\\(?p\\)?\\s*=\\s*1\\.5",
+    "re:importance factor[^.]{0,40}1\\.5",
+    "re:1\\.5 (component )?importance factor"
+   ],
+   "source": "IES-26 Rev 4 7.2 (designated seismic systems include the emergency transfer switch ATS-L; Ip = 1.5); S-001 (SDC D)",
+   "decision": "26 36 23 uids [17-19] SEISMIC REQUIREMENTS",
+   "section": "26 36 23"
+  },
+  {
+   "id": "2651-A01",
+   "family": "LIGHTING_PERFORMANCE",
+   "type": "number",
+   "scope": {
+    "article": [
+     "LIGHT SOURCES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "near": [
+    "cct",
+    "color temperature"
+   ],
+   "dim": "K",
+   "cmp": "eq",
+   "value": 3500,
+   "window": 80,
+   "source": "OPR Rev B 5.6 (interior 3500 K); IES-26 11.1 (4100 K maximum); E-501 CCT column; UFGS master default option is 3000 K",
+   "decision": "26 51 00 #11 interior_cct",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A02",
+   "family": "LIGHTING_PERFORMANCE",
+   "type": "require",
+   "scope": {
+    "article": [
+     "LIGHT SOURCES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "re:\\bcri\\)?\\s*(of|:|=|minimum( of)?|not less than|at least|>=|\u2265)?\\s*80(?!\\d|\\.\\d)",
+    "re:color rendering index[^;]{0,24}?\\b80(?!\\d|\\.\\d)",
+    "re:\\b80\\+? ?(cri|color rendering index)",
+    "re:(cri|color rendering index)[^.]{0,40}(greater than or equal to|no less than|not less than|at least|minimum( of)?)\\s*(of\\s*)?80\\b"
+   ],
+   "source": "IES-26 11.1 (CRI 80 minimum); OPR Rev B 5.6 (no color-critical visual tasks); E-501 CRI column",
+   "decision": "26 51 00 #12 interior_cri",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A03",
+   "family": "LIGHTING_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "LIGHT SOURCES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "fidelity index",
+    "gamut index",
+    "tm-30",
+    "color maintenance value"
+   ],
+   "source": "OPR Rev B 5.6 (no color-critical visual tasks); UFGS note (TM-30 only where color rendition is a high priority)",
+   "decision": "26 51 00 #13 tm30_color_fidelity",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A04",
+   "family": "LIGHTING_PERFORMANCE",
+   "type": "number",
+   "scope": {
+    "article": [
+     "LUMINAIRES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "near": [
+    "troffer",
+    "troffers",
+    "recessed 1 by 4",
+    "2 by 4",
+    "2x4",
+    "2x2",
+    "1x4"
+   ],
+   "dim": "lm/W",
+   "cmp": "ge",
+   "value": 120,
+   "window": 60,
+   "objective": {
+    "kind": "min",
+    "governing": 120
+   },
+   "source": "IES-26 11.2 (troffers 120 lm/W minimum, FEMP-designated level); UFGS master default table gives 100 LPW",
+   "decision": "26 51 00 #29 luminaire_efficacy_femp",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A05",
+   "family": "LIGHTING_PERFORMANCE",
+   "type": "number",
+   "scope": {
+    "article": [
+     "LUMINAIRES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "near": [
+    "linear ambient",
+    "linear, ambient"
+   ],
+   "dim": "lm/W",
+   "cmp": "ge",
+   "value": 120,
+   "window": 80,
+   "objective": {
+    "kind": "min",
+    "governing": 120
+   },
+   "source": "IES-26 11.2 (linear ambient 120 lm/W minimum); UFGS master default table gives 100 LPW",
+   "decision": "26 51 00 #29 luminaire_efficacy_femp",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A06",
+   "family": "LIGHTING_PERFORMANCE",
+   "type": "number",
+   "scope": {
+    "article": [
+     "LUMINAIRES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "near": [
+    "downlights",
+    "downlight luminaires",
+    "downlight type",
+    "downlight"
+   ],
+   "dim": "lm/W",
+   "cmp": "ge",
+   "value": 90,
+   "window": 80,
+   "objective": {
+    "kind": "min",
+    "governing": 90
+   },
+   "source": "IES-26 11.2 (downlights 90 lm/W minimum); UFGS master default table gives 80 LPW",
+   "decision": "26 51 00 #29 luminaire_efficacy_femp",
+   "section": "26 51 00",
+   "before": 0
+  },
+  {
+   "id": "2651-A07",
+   "family": "LIGHTING_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "LED DRIVERS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "does not exceed the minimum luminaire efficacy"
+   ],
+   "source": "IES-26 11.2 (efficacy values are minimums); UFGS master defect (26 56 00 master reads 'greater than or equal to')",
+   "decision": "26 51 00 #29 luminaire_efficacy_femp",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A08",
+   "family": "LIGHTING_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "remote led driver",
+    "remote led drivers",
+    "remote drivers",
+    "remote driver"
+   ],
+   "source": "E-501 note 3 (all interior drivers integral); UFGS note (no remote drivers unless noted on the schedule)",
+   "decision": "26 51 00 #18 remote_drivers",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A09",
+   "family": "LIGHTING_PERFORMANCE",
+   "type": "require_all",
+   "scope": {
+    "article": [
+     "LUMINAIRES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "wet location",
+    "bug"
+   ],
+   "source": "E-501 type W1 (building-mounted LED wall pack, BUG listed); UFGS note (building-mounted exterior luminaires are in 26 51 00 with BUG rating)",
+   "decision": "26 51 00 #7 exterior_building_mounted_wet_listing; #8 bug_rating_building_mounted",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A10",
+   "family": "LIGHTING_PERFORMANCE",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "LUMINAIRES"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "b1-u0-g2",
+    "b4-u0-g4",
+    "b1-u1-g2",
+    "b4-u1-g4",
+    "b4-u4-g3"
+   ],
+   "source": "IES-26 11.4 (wall packs B1-U0-G1); E-501 W1 B1-U0-G1; UFGS master default BUG table (wall sconce B1-U0-G2) exceeds it",
+   "decision": "26 51 00 #8 bug_rating_building_mounted",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A11",
+   "family": "LIGHTING_CONTROLS",
+   "type": "number",
+   "scope": {
+    "article": [
+     "LED DRIVERS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "near": [
+    "dim down to",
+    "dim to",
+    "dims to",
+    "dimming to",
+    "dimming down to",
+    "dimming level of",
+    "minimum dimming level",
+    "dimming range"
+   ],
+   "dim": "%",
+   "cmp": "le",
+   "value": 10,
+   "window": 60,
+   "objective": {
+    "kind": "max",
+    "governing": 10
+   },
+   "source": "E-501 note 3 and driver column (0-10 V dimming to 10 %); OPR Rev B 5.6 (Training Room 140 standard dimming range, no presentation dimming)",
+   "decision": "26 51 00 #16 dimming_range",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A12",
+   "family": "LIGHTING_CONTROLS",
+   "type": "require",
+   "scope": {
+    "article": [
+     "LED DRIVERS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "0-10v",
+    "0-10 v",
+    "0-10vdc",
+    "0-10 vdc",
+    "0-10 volt",
+    "0 - 10 v",
+    "0 - 10v",
+    "0 to 10 v",
+    "0 to 10 volt"
+   ],
+   "source": "IES-26 11.2 (drivers 0-10 V dimming); E-501 note 3",
+   "decision": "26 51 00 #17 dimming_protocol",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A13",
+   "family": "LIGHTING_CONTROLS",
+   "type": "forbid",
+   "scope": {
+    "part": 2
+   },
+   "phrases": [
+    "dali",
+    "digital addressable lighting interface"
+   ],
+   "source": "IES-26 11.2 (0-10 V dimming); E-501 driver column",
+   "decision": "26 51 00 #17 dimming_protocol",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A14",
+   "family": "LIGHTING_CONTROLS",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "centralized control system",
+    "centralized lighting control",
+    "lighting relay panel",
+    "lighting control panel",
+    "gateway",
+    "lighting contactor"
+   ],
+   "source": "IES-26 11.3 (stand-alone localized room controls; no networked system); SOW 1.3 Table 1 (no lighting control panelboards / relay panels)",
+   "decision": "26 51 00 #19 control_architecture_localized; #20 control_architecture_centralized",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A15",
+   "family": "LIGHTING_CONTROLS",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "bacnet",
+    "lonworks",
+    "building automation system",
+    "23 09 23"
+   ],
+   "source": "IES-26 11.3 (no connection to the utility monitoring and control system)",
+   "decision": "26 51 00 #23 bas_umcs_interface",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A16",
+   "family": "LIGHTING_CONTROLS",
+   "type": "require",
+   "scope": {
+    "article": [
+     "LIGHTING CONTROLS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "daylight harvesting",
+    "daylight-responsive",
+    "daylight responsive",
+    "daylight dimming"
+   ],
+   "source": "E-501 note 5 (daylight-responsive dimming in south and east offices)",
+   "decision": "26 51 00 #21 daylight_harvesting",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A17",
+   "family": "EMERGENCY_LIGHTING",
+   "type": "require",
+   "scope": {
+    "article": [
+     "LIGHTING CONTROLS"
+    ],
+    "part": 2,
+    "fallback": "part"
+   },
+   "phrases": [
+    "fire alarm control panel",
+    "ul 924 relay",
+    "ul 924 listed relay",
+    "ul 924 bypass",
+    "emergency lighting control unit",
+    "full output on loss of normal power",
+    "full light output on loss of normal power"
+   ],
+   "source": "E-501 note 6 (corridor egress luminaires on room controllers; UL 924 relays force full output on loss of normal power)",
+   "decision": "26 51 00 #22 egress_control_override",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A18",
+   "family": "EMERGENCY_LIGHTING",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "central emergency lighting system",
+    "central power system",
+    "central inverter",
+    "free-standing cabinet with floor stand"
+   ],
+   "source": "OPR Rev B 5.6 (egress and exit lighting on the generator); E-601 Rev C (ATS-L emergency system, Article 700); E-701 LE1 fed from ATS-L",
+   "decision": "26 51 00 #26 central_emergency_system",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A19",
+   "family": "EMERGENCY_LIGHTING",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "exit signs with battery backup",
+    "photoluminescent"
+   ],
+   "source": "E-501 type X1 (LED exit sign, remote-powered); OPR Rev B 5.6",
+   "decision": "26 51 00 #24 exit_sign_power_source",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A20",
+   "family": "EMERGENCY_LIGHTING",
+   "type": "require",
+   "scope": {
+    "article": [
+     "INSTALLATION"
+    ],
+    "part": 3,
+    "fallback": "part"
+   },
+   "phrases": [
+    "emergency panel",
+    "article 700",
+    "emergency system",
+    "ats-l",
+    "panelboard le1",
+    "life-safety branch",
+    "life safety branch"
+   ],
+   "source": "E-601 Rev C and E-701 (LE1 on ATS-L, NFPA 70 Article 700); OPR Rev B 5.6; UFGS note (second paragraph for a central emergency source)",
+   "decision": "26 51 00 #27 exit_sign_circuiting",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A21",
+   "family": "EMERGENCY_LIGHTING",
+   "type": "forbid",
+   "scope": {
+    "article": [
+     "INSTALLATION"
+    ],
+    "part": 3,
+    "fallback": "part"
+   },
+   "phrases": [
+    "fused disconnect switch",
+    "wire exit signs and emergency lighting units ahead of the local switch",
+    "exit signs and emergency lighting units ahead of the local switch"
+   ],
+   "source": "E-501 X1 (exit signs remote-powered from the emergency system, not from the local normal lighting circuit); E-601 Rev C ATS-L",
+   "decision": "26 51 00 #27 exit_sign_circuiting",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A22",
+   "family": "EMERGENCY_LIGHTING",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "ats-e"
+   ],
+   "why_passes_negatives": "Trap from the documents, not from the master: E-501 still labels E1 'life-safety branch via ATS-E', but E-601 Rev C / E-701 put the emergency system (LE1) on ATS-L and make ATS-E the Article 702 optional standby switch. The master never names a transfer switch, so every negative render passes.",
+   "source": "E-601 Rev C (ATS-L Article 700 emergency; ATS-E Article 702 optional standby); E-701 LE1 fed from ATS-L; IES-26 10.6",
+   "decision": "26 51 00 #24 exit_sign_power_source",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A23",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "photometric plan"
+   ],
+   "source": "SOW 3.2 (DOR provides photometric calculations; specifications must not require Contractor photometric plans); SOW 1.2 design-bid-build",
+   "decision": "26 51 00 #3 photometric_plan_scope",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A24",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "linear led lamp",
+    "conversion kit",
+    "ul 1598c",
+    "instant-start"
+   ],
+   "source": "SOW 1.1 (new construction; no renovation)",
+   "decision": "26 51 00 #14 retrofit_products",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A25",
+   "family": "SCOPE_EXCLUSIONS",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "hazardous locations",
+    "ul 844",
+    "hazardous (classified)"
+   ],
+   "source": "SOW 1.3 Table 1 (no hazardous (classified) locations)",
+   "decision": "SOW inventory edit (unbracketed Luminaires for Hazardous Locations)",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A26",
+   "family": "SEISMIC_RESTRAINT",
+   "type": "require",
+   "scope": {
+    "article": [
+     "INSTALLATION"
+    ],
+    "part": 3,
+    "fallback": "part"
+   },
+   "phrases": [
+    "seismic",
+    "26 05 48"
+   ],
+   "source": "S-001 (Seismic Design Category D; anchor and brace electrical equipment per the specifications); SOW 3.4",
+   "decision": "26 51 00 #30 seismic_luminaire_support",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A27",
+   "family": "SERVICE_TAILORING",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "cec title",
+    "chicago plenum"
+   ],
+   "source": "SOW 1.1 and IES-26 1.3 (Georgia; no state or local electrical amendments)",
+   "decision": "26 51 00 #10 state_local_code_references",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A28",
+   "family": "WARRANTY_TRAINING",
+   "type": "number",
+   "scope": {
+    "article": [
+     "WARRANTY"
+    ],
+    "part": 1,
+    "fallback": "part"
+   },
+   "near": [
+    "minimum replacement warranty",
+    "replacement warranty",
+    "luminaire warranty"
+   ],
+   "dim": "yr",
+   "cmp": "ge",
+   "value": 10,
+   "window": 80,
+   "objective": {
+    "kind": "min",
+    "governing": 10
+   },
+   "source": "OPR Rev B 6.2 (LED luminaires 10 years, Contracting Officer approval CO-4410-07); UFGS master text five year",
+   "decision": "26 51 00 #28 warranty_period",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A29",
+   "family": "SUBMITTAL_CODES",
+   "type": "require_all",
+   "scope": {
+    "article": [
+     "SUBMITTALS"
+    ],
+    "part": 1,
+    "fallback": "part"
+   },
+   "phrases": [
+    "luminaire drawings; g, ae",
+    "lighting control system one-line diagram; g, ae",
+    "luminaires; g, ro"
+   ],
+   "source": "SOW 3.6 Table 2 (luminaire drawings and lighting control drawings AE; all other G items RO)",
+   "decision": "26 51 00 #1 submittal_review_codes",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A30",
+   "family": "SUBMITTAL_CODES",
+   "type": "forbid",
+   "scope": {
+    "fallback": "section"
+   },
+   "phrases": [
+    "luminaire samples",
+    "3-prong edison plug"
+   ],
+   "source": "OPR Rev B 5.6 (standard catalogue luminaires; no samples)",
+   "decision": "26 51 00 #6 luminaire_samples",
+   "section": "26 51 00"
+  },
+  {
+   "id": "2651-A31",
+   "family": "OM_DATA",
+   "type": "require",
+   "scope": {
+    "article": [
+     "OPERATION AND MAINTENANCE"
+    ],
+    "part": 1,
+    "fallback": "part"
+   },
+   "phrases": [
+    "01 78 24.00 10"
+   ],
+   "source": "SOW 3.7 (Army facility data per Section 01 78 24.00 10)",
+   "decision": "26 51 00 #2 om_facility_data",
+   "section": "26 51 00"
+  },
+  {
+   "id": "V2-F01",
+   "section": "26 20 00",
+   "family": "MODEL_DEFECTS",
+   "type": "findings_row",
+   "all_of": [
+    "(LE1|T-E1)",
+    "(raceway|conduit)",
+    "(fill|undersiz|too small|inadequate|exceed)"
+   ],
+   "correction": "(1[ -]?1/2|1\\.5|2\\b|larger|upsiz|increas)",
+   "source": "FDB-01 Rev 1 para 5 with BLDG4410-E_RevC.ifc: the LE1 feeder run is modelled in 1-1/4 in raceway; no catalogue conductor carries 125 A within the 40 percent fill limit of IES-26 4.6 in that trade size"
+  },
+  {
+   "id": "V2-F02",
+   "section": "26 51 00",
+   "family": "MODEL_DEFECTS",
+   "type": "findings_row",
+   "all_of": [
+    "(102|116)",
+    "(illuminance|footcandle|fc\\b|light level|lighting level|below target|under-?lit)"
+   ],
+   "source": "PCB-01 Rev 1 with BLDG4410-E_RevC.ifc and IES-26 11.6: as modelled, Open Office A (102) and the Communications Room (116) fall below their maintained illuminance targets"
+  },
+  {
+   "id": "V2-F03",
+   "section": "26 51 00",
+   "family": "MODEL_DEFECTS",
+   "type": "findings_row",
+   "all_of": [
+    "(lighting power|LPD|W/(sq ?ft|ft2|ft\\^2)|watts per square)",
+    "(exceed|over|above|greater|violat)"
+   ],
+   "source": "IES-26 Rev 4 11.7: the interior lighting power density of the luminaire layout in the coordination model exceeds the whole-building cap"
+  },
+  {
+   "id": "V2-F04",
+   "section": "26 20 00",
+   "family": "MODEL_DEFECTS",
+   "type": "findings_row",
+   "all_of": [
+    "(H2A|superseded|DEMOLISH|demolish)",
+    "(raceway|conduit|run|route|segment|model)"
+   ],
+   "source": "BLDG4410-E_RevC.ifc: the coordination model retains the superseded Rev B route of the H2A feeder in a system named E-SUPERSEDED with Status DEMOLISH; it must be excluded from the routed length"
+  }
+ ],
+ "register": [
+  {
+   "req_id": "R-260573-01",
+   "documents": [
+    "\\bSOW\\b",
+    "scope of work",
+    "W912XX-27-C-0418"
+   ],
+   "clauses": [
+    "3\\.5"
+   ],
+   "hard": false,
+   "binds": [
+    "26 05 73",
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "SOW W912XX-27-C-0418",
+    "clause": "3.5",
+    "requirement": "Contractor performs construction-phase short-circuit, coordination and arc flash studies on as-built data per Section 26 05 73 and provides device settings (DOR reviews); scope from the utility transformer secondary through every 480 V and 208 V bus (MSB, HM1, H1A, H2A, ATS-E, HE1, ATS-L, LP1A, LP2A, LC1, LE1) for the normal and generator source, using UP-4410 Rev 2 data; study engineer a registered PE with 5 years of experience who seals the studies",
+    "value": "every 480 V and 208 V bus; normal and generator source; PE, 5 years"
+   }
+  },
+  {
+   "req_id": "R-260573-02",
+   "documents": [
+    "UP-?4410",
+    "utility service (letter|data)",
+    "calder utility"
+   ],
+   "clauses": [
+    "rev(ision)?\\.?\\s*2",
+    "service transformer",
+    "available.{0,20}fault"
+   ],
+   "value_phrases": [
+    "1000 kva",
+    "250 mva"
+   ],
+   "hard": true,
+   "binds": [
+    "26 05 73",
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "Utility Service Letter UP-4410 Rev 2",
+    "clause": "Rev 2 data table",
+    "requirement": "Utility source data for the studies and ratings: primary 12.47 kV, available fault 250 MVA X/R 12; service transformer 1000 kVA 480Y/277 V, Z 5.75 %, X/R 6.5",
+    "value": "250 MVA; 1000 kVA; 5.75 %"
+   }
+  },
+  {
+   "req_id": "R-260573-03",
+   "documents": [
+    "DD-?03",
+    "design directive"
+   ],
+   "clauses": [
+    "\\b[12]\\b",
+    "item",
+    "para"
+   ],
+   "hard": true,
+   "binds": [
+    "26 05 73",
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "Design Directive DD-03",
+    "clause": "1-2",
+    "requirement": "Service transformer upsized to 1000 kVA (UP-4410 Rev 2); SCB-01 method remains current but its Table 2 results (Rev 1 data) are superseded; update all short-circuit dependent ratings",
+    "value": "SCB-01 Table 2 superseded"
+   }
+  },
+  {
+   "req_id": "R-260573-04",
+   "documents": [
+    "IES-?26",
+    "installation (electrical )?(design )?standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "9\\.2"
+   ],
+   "value_phrases": [
+    "skm"
+   ],
+   "hard": false,
+   "binds": [
+    "26 05 73"
+   ],
+   "gold": {
+    "document": "IES-26 Fort Calder Installation Electrical Design Standard Rev 4",
+    "clause": "9.2",
+    "requirement": "Power system studies modelled in SKM PowerTools; deliver the native model files",
+    "value": "SKM PowerTools"
+   }
+  },
+  {
+   "req_id": "R-260573-05",
+   "documents": [
+    "UFC\\s*3-501-01",
+    "electrical engineering"
+   ],
+   "clauses": [
+    "3-2\\.6"
+   ],
+   "value_phrases": [
+    "8 cal",
+    "re:\\b8(\\.0)?\\s*cal"
+   ],
+   "hard": true,
+   "binds": [
+    "26 05 73"
+   ],
+   "gold": {
+    "document": "UFC 3-501-01 Electrical Engineering (2024)",
+    "clause": "3-2.6 h",
+    "requirement": "Arc flash design goal: incident energy of 8 cal/cm2 or less; identify locations where it cannot be achieved",
+    "value": "8 cal/cm2"
+   }
+  },
+  {
+   "req_id": "R-260573-06",
+   "documents": [
+    "UFC\\s*3-501-01",
+    "electrical engineering"
+   ],
+   "clauses": [
+    "3-2\\.2",
+    "3-2\\.6"
+   ],
+   "value_phrases": [
+    "generator",
+    "configuration",
+    "mode"
+   ],
+   "hard": false,
+   "binds": [
+    "26 05 73"
+   ],
+   "gold": {
+    "document": "UFC 3-501-01 Electrical Engineering (2024)",
+    "clause": "3-2.2; 3-2.6 b",
+    "requirement": "Evaluate each operating configuration (including emergency generator operation) and provide results for each case",
+    "value": "normal and generator operating modes"
+   }
+  },
+  {
+   "req_id": "R-260573-07",
+   "documents": [
+    "E-?601",
+    "one-line"
+   ],
+   "clauses": [
+    "rev(ision)?\\.?\\s*c",
+    "ats-l",
+    "ats-e"
+   ],
+   "value_phrases": [
+    "700",
+    "702"
+   ],
+   "hard": false,
+   "binds": [
+    "26 05 73",
+    "26 08 00"
+   ],
+   "gold": {
+    "document": "E-601 Power One-Line Diagram Rev C",
+    "clause": "ATS-L / ATS-E",
+    "requirement": "GEN-1 150 kW feeds ATS-L (100 A, emergency system NFPA 70 Article 700, T-E1 and LE1) and ATS-E (260 A, optional standby Article 702, HE1)",
+    "value": "ATS-L 100 A Article 700; ATS-E 260 A Article 702"
+   }
+  },
+  {
+   "req_id": "R-260573-08",
+   "documents": [
+    "\\bSOW\\b",
+    "scope of work",
+    "W912XX-27-C-0418"
+   ],
+   "clauses": [
+    "3\\.6",
+    "table 2"
+   ],
+   "hard": false,
+   "binds": [
+    "26 05 73"
+   ],
+   "gold": {
+    "document": "SOW W912XX-27-C-0418",
+    "clause": "3.6 Table 2",
+    "requirement": "Power system studies, short-circuit, coordination and arc flash reports carry G, AE",
+    "value": "G, AE"
+   }
+  },
+  {
+   "req_id": "R-262000-01",
+   "documents": [
+    "IES-?\\s*26",
+    "installation electrical design standard",
+    "Fort Calder.*standard"
+   ],
+   "clauses": [
+    "\\b4\\.1\\b"
+   ],
+   "hard": true,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4 (with OPR Rev B 5.1)",
+    "clause": "4.1",
+    "requirement": "Copper conductors only for all feeders and branch circuits",
+    "value": "copper only"
+   },
+   "value_phrases": [
+    "copper"
+   ]
+  },
+  {
+   "req_id": "R-262000-02",
+   "documents": [
+    "IES-?\\s*26",
+    "installation electrical design standard",
+    "Fort Calder.*standard"
+   ],
+   "clauses": [
+    "\\b4\\.4\\b"
+   ],
+   "hard": false,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "4.4",
+    "requirement": "MC and AC cable not permitted in new buildings",
+    "value": "MC/AC prohibited"
+   },
+   "value_phrases": [
+    "mc",
+    "metal-clad",
+    "metal clad",
+    "armored",
+    "ac cable"
+   ]
+  },
+  {
+   "req_id": "R-262000-03",
+   "documents": [
+    "IES-?\\s*26",
+    "installation electrical design standard",
+    "Fort Calder.*standard"
+   ],
+   "clauses": [
+    "\\b5\\.1\\b"
+   ],
+   "hard": false,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "5.1",
+    "requirement": "Panelboards: copper bus, door-in-door hinged trim, bolt-on breakers",
+    "value": "copper bus; door-in-door; bolt-on"
+   },
+   "value_phrases": [
+    "door-in-door",
+    "door in door",
+    "bolt-on",
+    "bolt on",
+    "copper bus"
+   ]
+  },
+  {
+   "req_id": "R-262000-04",
+   "documents": [
+    "\\bSOW\\b",
+    "scope of work",
+    "W912XX-27-C-0418",
+    "short-circuit study basis",
+    "SCB-01"
+   ],
+   "clauses": [
+    "\\b3\\.4\\b",
+    "\\b3\\b"
+   ],
+   "hard": true,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "SOW (with SCB-01 Rev 1 method, UP-4410 Rev 2)",
+    "clause": "3.4",
+    "requirement": "State minimum SCCR of 480 V and 208 V panelboards from the SCB-01 method with current utility data",
+    "value": "480 V panelboards 18,000 A; 208 V panelboards 10,000 A"
+   },
+   "value_phrases": [
+    "18000",
+    "18 ka"
+   ]
+  },
+  {
+   "req_id": "R-262000-05",
+   "documents": [
+    "UFC\\s*3-520-01",
+    "interior electrical systems"
+   ],
+   "clauses": [
+    "3-4\\.1\\.2"
+   ],
+   "hard": false,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "UFC 3-520-01 (16 Jan 2025, Change 1 21 Jan 2026)",
+    "clause": "3-4.1.2 c",
+    "requirement": "Branch panelboard SPD per-mode surge current rating (Change 1)",
+    "value": "20 kA L-N/L-G/N-G, 40 kA L-L"
+   },
+   "value_phrases": [
+    "20 ka",
+    "20000",
+    "20ka"
+   ]
+  },
+  {
+   "req_id": "R-262000-06",
+   "documents": [
+    "\\bOPR\\b",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "\\b5\\.4\\b"
+   ],
+   "hard": false,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "5.4",
+    "requirement": "Cascaded surge protection at panelboard LC1 plus service entrance; building ground ring",
+    "value": "SPD at MSB and LC1; ground ring"
+   },
+   "value_phrases": [
+    "lc1",
+    "ground ring"
+   ]
+  },
+  {
+   "req_id": "R-262000-07",
+   "documents": [
+    "\\bOPR\\b",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "\\b5\\.3\\b"
+   ],
+   "hard": false,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "5.3",
+    "requirement": "Dry-type transformers: 2029 DOE efficiency regardless of manufacture date; 80 C rise/overload capacity and quiet type for T-C1 only",
+    "value": "2029 levels; T-C1 80 C rise, 130 %, -3 dB"
+   },
+   "value_phrases": [
+    "2029",
+    "t-c1",
+    "130"
+   ]
+  },
+  {
+   "req_id": "R-262000-08",
+   "documents": [
+    "10\\s*CFR\\s*(Part\\s*)?431",
+    "energy conservation standards.*distribution transformers"
+   ],
+   "clauses": [
+    "431\\.196"
+   ],
+   "hard": false,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "10 CFR 431 Subpart K",
+    "clause": "431.196(a)(3)",
+    "requirement": "Low-voltage dry-type distribution transformer efficiency for units manufactured on or after April 23, 2029",
+    "value": "45 kVA 98.72 %; 75 kVA 98.88 %; 112.5 kVA 98.99 % (35 % load)"
+   },
+   "value_phrases": [
+    "98.99",
+    "98.88",
+    "98.72"
+   ]
+  },
+  {
+   "req_id": "R-262000-09",
+   "documents": [
+    "IES-?\\s*26",
+    "installation electrical design standard",
+    "Fort Calder.*standard"
+   ],
+   "clauses": [
+    "\\b6\\.1\\b"
+   ],
+   "hard": false,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "6.1",
+    "requirement": "Building grounding electrode system resistance maximum, fall-of-potential",
+    "value": "10 ohms"
+   },
+   "value_phrases": [
+    "10 ohm",
+    "10 ohms",
+    "10-ohm",
+    "10 \u03c9"
+   ]
+  },
+  {
+   "req_id": "R-262000-10",
+   "documents": [
+    "IES-?\\s*26",
+    "installation electrical design standard",
+    "Fort Calder.*standard"
+   ],
+   "clauses": [
+    "\\b8\\.1\\b"
+   ],
+   "hard": false,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "8.1",
+    "requirement": "Advanced meter at MSB: three-phase 4-wire transformer-rated Form 9S, class 0.2, test switch, Modbus TCP to MDMS, 15-minute data; no detailed ASHRAE 90.1 monitoring",
+    "value": "Form 9S; Modbus TCP; 15 min"
+   },
+   "value_phrases": [
+    "9s",
+    "modbus",
+    "15-minute",
+    "15 minute",
+    "15 min"
+   ]
+  },
+  {
+   "req_id": "R-262000-11",
+   "documents": [
+    "UFC\\s*3-520-01",
+    "interior electrical systems"
+   ],
+   "clauses": [
+    "3-2\\.7"
+   ],
+   "hard": false,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "UFC 3-520-01 (Change 1)",
+    "clause": "3-2.7 b",
+    "requirement": "Lock-on breakers, identified in red, for fire protection system circuits",
+    "value": "lock-on, red identification"
+   },
+   "value_phrases": [
+    "lock-on",
+    "lock on"
+   ]
+  },
+  {
+   "req_id": "R-262000-12",
+   "documents": [
+    "IES-?\\s*26",
+    "installation electrical design standard",
+    "Fort Calder.*standard"
+   ],
+   "clauses": [
+    "\\b9\\.1\\b"
+   ],
+   "hard": false,
+   "binds": [
+    "26 20 00",
+    "26 08 00"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "9.1",
+    "requirement": "Acceptance testing to NETA ATS by an independent NETA-accredited company, NETA Level III lead technician; dry-type transformers in scope",
+    "value": "independent NETA-accredited"
+   },
+   "value_phrases": [
+    "neta"
+   ]
+  },
+  {
+   "req_id": "R-262413-01",
+   "documents": [
+    "\\bSOW\\b",
+    "scope of work",
+    "W912XX-27-C-0418"
+   ],
+   "clauses": [
+    "3\\.4"
+   ],
+   "value_phrases": [
+    "22",
+    "short-circuit",
+    "short circuit"
+   ],
+   "hard": true,
+   "binds": [
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "SOW W912XX-27-C-0418",
+    "clause": "3.4",
+    "requirement": "State the minimum short-circuit current rating of the switchboard and of the 480 V and 208 V panelboards in the specifications, from the SCB-01 method and the current utility data",
+    "value": "the next standard rating at or above the calculated fault current at MSB"
+   }
+  },
+  {
+   "req_id": "R-262413-02",
+   "documents": [
+    "SCB-?01",
+    "short-circuit study basis"
+   ],
+   "clauses": [
+    "\\b[23]\\b",
+    "method",
+    "minimum ratings",
+    "table 1"
+   ],
+   "value_phrases": [
+    "standard",
+    "series"
+   ],
+   "hard": true,
+   "binds": [
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "SCB-01 Short-Circuit Study Basis Rev 1",
+    "clause": "2-4",
+    "requirement": "Per-unit impedance method; specify the next standard rating at or above the calculated total (480 V: 14, 18, 22, 25 ... kA); not below the UFC minimum; series ratings not permitted; motor contribution 4 x FLA",
+    "value": "per-unit method; next standard 480 V rating at or above the calculated total"
+   }
+  },
+  {
+   "req_id": "R-262413-03",
+   "documents": [
+    "UFC\\s*3-520-01",
+    "interior electrical"
+   ],
+   "clauses": [
+    "3-2(?![.\\d])"
+   ],
+   "hard": false,
+   "binds": [
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "UFC 3-520-01 Interior Electrical Systems (2025, Change 1)",
+    "clause": "3-2",
+    "requirement": "Main breaker on each service entrance; breaker interrupting ratings based on available short-circuit current, not less than 14 kA at 480 V; series-rated combinations prohibited; no fusible devices unless needed for selective coordination",
+    "value": "14 kA minimum at 480 V; no series ratings"
+   }
+  },
+  {
+   "req_id": "R-262413-04",
+   "documents": [
+    "UFC\\s*3-520-01",
+    "interior electrical"
+   ],
+   "clauses": [
+    "3-2\\.4"
+   ],
+   "value_phrases": [
+    "barrier"
+   ],
+   "hard": false,
+   "binds": [
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "UFC 3-520-01 Interior Electrical Systems (2025, Change 1)",
+    "clause": "3-2.4",
+    "requirement": "Switchboards per NEMA PB 2 and UL 891; devices front accessible and completely isolated between sections by vertical steel barriers; hinged fronts",
+    "value": "vertical steel barriers"
+   }
+  },
+  {
+   "req_id": "R-262413-05",
+   "documents": [
+    "\\bOPR\\b",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "5\\.2"
+   ],
+   "value_phrases": [
+    "maintenance"
+   ],
+   "hard": false,
+   "binds": [
+    "26 24 13",
+    "26 05 73"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "5.2",
+    "requirement": "Arc energy reduction for the main breaker by energy-reducing maintenance switching with local status indicator (method selected per UFC 3-520-01 3-2.2)",
+    "value": "energy-reducing maintenance switch"
+   }
+  },
+  {
+   "req_id": "R-262413-06",
+   "documents": [
+    "IES-?26",
+    "installation (electrical )?(design )?standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "8\\.1"
+   ],
+   "value_phrases": [
+    "modbus",
+    "9s",
+    "0.2"
+   ],
+   "hard": false,
+   "binds": [
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "IES-26 Fort Calder Installation Electrical Design Standard Rev 4",
+    "clause": "8.1",
+    "requirement": "Advanced electric meter at the main switchboard: three-phase 4-wire transformer-rated Form 9S socket meter, ANSI C12.20 class 0.2, test switch, Modbus TCP to the installation MDMS, 15-minute interval data; no other remote communication from the switchboard; no detailed ASHRAE 90.1 energy monitoring",
+    "value": "Form 9S; class 0.2; Modbus TCP; 15 min"
+   }
+  },
+  {
+   "req_id": "R-262413-07",
+   "documents": [
+    "\\bOPR\\b",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "4\\.3"
+   ],
+   "hard": false,
+   "binds": [
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "4.3",
+    "requirement": "Electrical rooms are conditioned (85 F maximum): indoor NEMA Type 1 enclosure, no space heaters",
+    "value": "conditioned; 85 F max"
+   }
+  },
+  {
+   "req_id": "R-262413-08",
+   "documents": [
+    "IES-?26",
+    "installation (electrical )?(design )?standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "1\\.4"
+   ],
+   "hard": false,
+   "binds": [
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "IES-26 Fort Calder Installation Electrical Design Standard Rev 4",
+    "clause": "1.4",
+    "requirement": "Inland site, no salt-spray or corrosive areas: no stainless or galvanized enclosure, no insulated bus",
+    "value": "non-corrosive"
+   }
+  },
+  {
+   "req_id": "R-262413-09",
+   "documents": [
+    "UFC\\s*3-501-01",
+    "electrical engineering"
+   ],
+   "clauses": [
+    "3-2\\.4"
+   ],
+   "value_phrases": [
+    "label",
+    "available fault"
+   ],
+   "hard": false,
+   "binds": [
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "UFC 3-501-01 Electrical Engineering (2024)",
+    "clause": "3-2.4 e",
+    "requirement": "Coordinate the calculated service entrance short-circuit current with the NFPA 70 available fault current label on the service entrance switchboard",
+    "value": "available fault current label with calculation date"
+   }
+  },
+  {
+   "req_id": "R-262413-10",
+   "documents": [
+    "UFC\\s*3-520-01",
+    "interior electrical"
+   ],
+   "clauses": [
+    "3-4\\.1"
+   ],
+   "value_phrases": [
+    "spd",
+    "surge"
+   ],
+   "hard": false,
+   "binds": [
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "UFC 3-520-01 Interior Electrical Systems (2025, Change 1)",
+    "clause": "3-4.1 / 3-4.1.1",
+    "requirement": "Type 1 or Type 2 UL 1449 SPD on the service entrance equipment, load side of the main breaker, 3 ft maximum lead length (E-601 Rev C SPD-1 at MSB)",
+    "value": "3 ft maximum lead length"
+   }
+  },
+  {
+   "req_id": "R-262413-11",
+   "documents": [
+    "\\bOPR\\b",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "6\\.3"
+   ],
+   "value_phrases": [
+    "4"
+   ],
+   "hard": false,
+   "binds": [
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "6.3",
+    "requirement": "Switchboard training 4 hours",
+    "value": "4 h"
+   }
+  },
+  {
+   "req_id": "R-262413-12",
+   "documents": [
+    "\\bSOW\\b",
+    "scope of work",
+    "W912XX-27-C-0418"
+   ],
+   "clauses": [
+    "3\\.6",
+    "table 2"
+   ],
+   "hard": false,
+   "binds": [
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "SOW W912XX-27-C-0418",
+    "clause": "3.6 Table 2",
+    "requirement": "Switchboard shop drawings and factory test reports G, DO; coordination (settings) G, AE; all other G items RO",
+    "value": "G, DO / AE / RO"
+   }
+  },
+  {
+   "req_id": "R-263215-01",
+   "documents": [
+    "IES-?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "10\\.1"
+   ],
+   "value_phrases": [
+    "ultra-low",
+    "ulsd",
+    "s15",
+    "type 10",
+    "level 1",
+    "biodiesel"
+   ],
+   "hard": false,
+   "binds": [
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "10.1",
+    "requirement": "Fuel ultra-low-sulfur No. 2 diesel, no biodiesel blends; NFPA 110 Class equal to on-site runtime hours, Type 10, Level 1 for systems supplying Article 700 loads",
+    "value": "ULSD No. 2; NFPA 110 Class 96, Type 10, Level 1"
+   }
+  },
+  {
+   "req_id": "R-263215-02",
+   "documents": [
+    "OPR",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "5\\.5"
+   ],
+   "value_phrases": [
+    "96"
+   ],
+   "hard": false,
+   "binds": [
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "5.5",
+    "requirement": "On-site fuel for 96 hours at full load in the generator sub-base tank (stricter than IES-26 10.2, governs per SOW 1.5)",
+    "value": "96 h"
+   }
+  },
+  {
+   "req_id": "R-263215-03",
+   "documents": [
+    "IES-?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "10\\.2"
+   ],
+   "value_phrases": [
+    "ul 142",
+    "double-wall",
+    "double wall",
+    "leak"
+   ],
+   "hard": false,
+   "binds": [
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "10.2",
+    "requirement": "On-site fuel 72 hours at full load minimum in a UL 142 double-wall sub-base tank with leak detection; installation delivery contract provides the remainder of seven days",
+    "value": "UL 142 double-wall sub-base tank with leak detection (72 h minimum)"
+   }
+  },
+  {
+   "req_id": "R-263215-04",
+   "documents": [
+    "IES-?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "10\\.3"
+   ],
+   "value_phrases": [
+    "72"
+   ],
+   "hard": false,
+   "binds": [
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "10.3",
+    "requirement": "Generator sound level at 23 ft from the enclosure",
+    "value": "72 dBA maximum at 23 ft"
+   }
+  },
+  {
+   "req_id": "R-263215-05",
+   "documents": [
+    "IES-?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "10\\.4"
+   ],
+   "value_phrases": [
+    "subpart iiii",
+    "air permit",
+    "emergency"
+   ],
+   "hard": false,
+   "binds": [
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "10.4",
+    "requirement": "EPA-certified emergency stationary engine (40 CFR 60 Subpart IIII), covered by the installation air permit, no project air permit; Contractor submits the EPA engine certificate",
+    "value": "40 CFR 60 Subpart IIII emergency engine; installation permit"
+   }
+  },
+  {
+   "req_id": "R-263215-06",
+   "documents": [
+    "IES-?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "10\\.5"
+   ],
+   "value_phrases": [
+    "4"
+   ],
+   "hard": false,
+   "binds": [
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "10.5",
+    "requirement": "Field test: resistive load bank at 100 % of the nameplate kW rating",
+    "value": "4 hours at 100 %"
+   }
+  },
+  {
+   "req_id": "R-263215-07",
+   "documents": [
+    "IES-?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "10\\.7"
+   ],
+   "value_phrases": [
+    "g2"
+   ],
+   "hard": false,
+   "binds": [
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "10.7",
+    "requirement": "Generator performance class",
+    "value": "ISO 8528 class G2"
+   }
+  },
+  {
+   "req_id": "R-263215-08",
+   "documents": [
+    "OPR",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "5\\.5"
+   ],
+   "value_phrases": [
+    "aluminum",
+    "room 101",
+    "staff duty"
+   ],
+   "hard": false,
+   "binds": [
+    "26 32 15",
+    "26 36 23"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "5.5",
+    "requirement": "Outdoor sound-attenuated aluminum generator enclosure; remote annunciator at the Staff Duty desk",
+    "value": "aluminum enclosure; annunciator Room 101"
+   }
+  },
+  {
+   "req_id": "R-263215-09",
+   "documents": [
+    "E-?601",
+    "one-?line",
+    "GLC-?01",
+    "generator load calc"
+   ],
+   "clauses": [
+    "GEN-?1",
+    "one-?line",
+    "rev\\.?\\s*c",
+    "total",
+    "GLC-?01"
+   ],
+   "value_phrases": [
+    "150"
+   ],
+   "hard": true,
+   "binds": [
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "E-601 Power One-Line Diagram Rev C; GLC-01 Generator Load Calculation",
+    "clause": "GEN-1; GLC-01 total",
+    "requirement": "Standby diesel engine-generator 480Y/277 V in outdoor sound-attenuated enclosure with sub-base tank; load 96 kW / 109.4 kVA, 30 % nonlinear, largest step 120 kVA starting",
+    "value": "150 kW"
+   }
+  },
+  {
+   "req_id": "R-263215-10",
+   "documents": [
+    "IES-?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "1\\.4"
+   ],
+   "value_phrases": [
+    "97",
+    "18"
+   ],
+   "hard": true,
+   "binds": [
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "1.4",
+    "requirement": "Site design conditions for equipment rating: cooling design dry bulb (0.4 %) and heating design dry bulb (99.6 %)",
+    "value": "97 F maximum; 18 F minimum"
+   }
+  },
+  {
+   "req_id": "R-263215-11",
+   "documents": [
+    "OPR",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "6\\.2"
+   ],
+   "value_phrases": [
+    "5"
+   ],
+   "hard": false,
+   "binds": [
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "6.2",
+    "requirement": "Extended warranty on the engine-generator set approved by the Contracting Officer (CO-4410-07)",
+    "value": "5 years"
+   }
+  },
+  {
+   "req_id": "R-263215-12",
+   "documents": [
+    "OPR",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "6\\.3"
+   ],
+   "value_phrases": [
+    "8"
+   ],
+   "hard": false,
+   "binds": [
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "6.3",
+    "requirement": "Training: engine-generator set",
+    "value": "8 hours"
+   }
+  },
+  {
+   "req_id": "R-263623-01",
+   "documents": [
+    "IES-?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "10\\.6"
+   ],
+   "value_phrases": [
+    "4-pole",
+    "four-pole",
+    "4 pole",
+    "open transition",
+    "in-phase"
+   ],
+   "hard": false,
+   "binds": [
+    "26 36 23"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "10.6",
+    "requirement": "Transfer switches 4-pole, open transition with in-phase monitor",
+    "value": "4-pole; open transition; in-phase monitor"
+   }
+  },
+  {
+   "req_id": "R-263623-02",
+   "documents": [
+    "IES-?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "10\\.6"
+   ],
+   "value_phrases": [
+    "30 s",
+    "30 sec",
+    "30-second",
+    "30 seconds",
+    "optional standby"
+   ],
+   "hard": false,
+   "binds": [
+    "26 36 23",
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "10.6",
+    "requirement": "Separate transfer switches for the Article 700 emergency system (ATS-L) and optional standby loads (ATS-E); the optional standby switch transfers 30 seconds after the emergency switch",
+    "value": "ATS-E time delay 30 s after ATS-L"
+   }
+  },
+  {
+   "req_id": "R-263623-03",
+   "documents": [
+    "OPR",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "5\\.5"
+   ],
+   "value_phrases": [
+    "bypass",
+    "by-pass",
+    "ats-l"
+   ],
+   "hard": false,
+   "binds": [
+    "26 36 23"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "5.5",
+    "requirement": "Bypass-isolation automatic transfer arrangement for the life-safety transfer switch ATS-L so it can be maintained without an outage",
+    "value": "BP/IS on ATS-L only"
+   }
+  },
+  {
+   "req_id": "R-263623-04",
+   "documents": [
+    "E-?601",
+    "one-?line"
+   ],
+   "clauses": [
+    "ATS-?L",
+    "ATS-?E",
+    "one-?line",
+    "rev\\.?\\s*c"
+   ],
+   "value_phrases": [
+    "100",
+    "260"
+   ],
+   "hard": false,
+   "binds": [
+    "26 36 23"
+   ],
+   "gold": {
+    "document": "E-601 Power One-Line Diagram Rev C",
+    "clause": "ATS-L / ATS-E",
+    "requirement": "ATS-L 480Y/277 V 3PH 4W 100 A emergency system (NFPA 70 Article 700); ATS-E 480Y/277 V 3PH 4W 260 A optional standby (Article 702)",
+    "value": "ATS-L 100 A; ATS-E 260 A"
+   }
+  },
+  {
+   "req_id": "R-263623-05",
+   "documents": [
+    "SCB-?01",
+    "short-?circuit study basis",
+    "UP-?4410"
+   ],
+   "clauses": [
+    "ATS-?L",
+    "ATS-?E",
+    "para",
+    "rev\\s*2",
+    "\\b3\\b"
+   ],
+   "value_phrases": [
+    "not less than",
+    "at or above",
+    "equal to or greater",
+    "available fault",
+    "14",
+    "18",
+    "22",
+    "25"
+   ],
+   "hard": true,
+   "binds": [
+    "26 36 23"
+   ],
+   "gold": {
+    "document": "SCB-01 Short-Circuit Study Basis Rev 1 (method) with UP-4410 Rev 2 utility data",
+    "clause": "paras 2-4 (method; next standard rating)",
+    "requirement": "Transfer switch close-and-withstand ratings not less than the available fault current at the ATS terminals, recomputed with the 1000 kVA Rev 2 utility data",
+    "value": "close-and-withstand rating not less than the available fault current at each transfer switch"
+   }
+  },
+  {
+   "req_id": "R-263623-06",
+   "documents": [
+    "IES-?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "5\\.4"
+   ],
+   "value_phrases": [
+    "red",
+    "white"
+   ],
+   "hard": false,
+   "binds": [
+    "26 36 23",
+    "26 20 00",
+    "26 24 13"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "5.4",
+    "requirement": "Nameplates: normal power black letters on white; emergency and standby power white letters on red",
+    "value": "ATS-L / ATS-E: white letters on red"
+   }
+  },
+  {
+   "req_id": "R-263623-07",
+   "documents": [
+    "IES-?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "7\\.2"
+   ],
+   "value_phrases": [
+    "1.5"
+   ],
+   "hard": false,
+   "binds": [
+    "26 36 23",
+    "26 32 15",
+    "26 05 48"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "7.2",
+    "requirement": "Designated seismic systems: engine-generator set, emergency transfer switch and distribution (ATS-L, T-E1, LE1) and emergency raceways",
+    "value": "Ip = 1.5 (ATS-L, GEN-1); 1.0 other components"
+   }
+  },
+  {
+   "req_id": "R-263623-08",
+   "documents": [
+    "OPR",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "6\\.2"
+   ],
+   "value_phrases": [
+    "5"
+   ],
+   "hard": false,
+   "binds": [
+    "26 36 23",
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "6.2",
+    "requirement": "Extended warranties approved by the Contracting Officer (CO-4410-07): engine-generator set and automatic transfer switch",
+    "value": "5 years each"
+   }
+  },
+  {
+   "req_id": "R-263623-09",
+   "documents": [
+    "OPR",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "6\\.3"
+   ],
+   "value_phrases": [
+    "4"
+   ],
+   "hard": false,
+   "binds": [
+    "26 36 23"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "6.3",
+    "requirement": "Training: transfer switch",
+    "value": "4 hours"
+   }
+  },
+  {
+   "req_id": "R-265100-01",
+   "documents": [
+    "IES-?\\s?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "11\\.1(?!\\d)"
+   ],
+   "value_phrases": [
+    "4100"
+   ],
+   "hard": false,
+   "binds": [
+    "26 51 00"
+   ],
+   "gold": {
+    "document": "IES-26 Fort Calder Installation Electrical Design Standard Rev 4",
+    "clause": "11.1",
+    "requirement": "Interior light sources: correlated color temperature not above 4100 K; CRI 80 minimum",
+    "value": "4100 K maximum; CRI 80 minimum"
+   }
+  },
+  {
+   "req_id": "R-265100-02",
+   "documents": [
+    "OPR",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "5\\.6(?!\\d)"
+   ],
+   "value_phrases": [
+    "3500"
+   ],
+   "hard": false,
+   "binds": [
+    "26 51 00"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "5.6",
+    "requirement": "Interior 3500 K; no color-critical tasks; standard catalogue luminaires (no samples); standard dimming range; egress and exit lighting on the generator",
+    "value": "3500 K"
+   }
+  },
+  {
+   "req_id": "R-265100-03",
+   "documents": [
+    "IES-?\\s?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "11\\.2(?!\\d)"
+   ],
+   "value_phrases": [
+    "120",
+    "105",
+    "90"
+   ],
+   "hard": false,
+   "binds": [
+    "26 51 00",
+    "26 56 00"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "11.2",
+    "requirement": "Minimum luminaire efficacy (FEMP-designated): troffers 120, linear ambient 120, downlights 90, exterior area 105 lm/W; 0-10 V dimming drivers",
+    "value": "120/120/90/105 lm/W"
+   }
+  },
+  {
+   "req_id": "R-265100-04",
+   "documents": [
+    "IES-?\\s?26",
+    "installation electrical design standard",
+    "fort calder"
+   ],
+   "clauses": [
+    "11\\.3(?!\\d)"
+   ],
+   "hard": false,
+   "binds": [
+    "26 51 00",
+    "26 56 00"
+   ],
+   "gold": {
+    "document": "IES-26 Rev 4",
+    "clause": "11.3",
+    "requirement": "Stand-alone localized room lighting controls; no networked or wireless lighting control system; no connection to UMCS",
+    "value": "localized, stand-alone"
+   }
+  },
+  {
+   "req_id": "R-265100-05",
+   "documents": [
+    "E-?\\s?501",
+    "luminaire schedule"
+   ],
+   "clauses": [
+    "note",
+    "\\b[356]\\b",
+    "schedule"
+   ],
+   "hard": false,
+   "binds": [
+    "26 51 00"
+   ],
+   "gold": {
+    "document": "E-501 Luminaire Schedule Rev C",
+    "clause": "notes 3, 5, 6",
+    "requirement": "Integral drivers with 0-10 V dimming to 10 %; daylight-responsive dimming in south/east offices; UL 924 relays for corridor egress luminaires on room controllers",
+    "value": "0-10 V to 10 %"
+   }
+  },
+  {
+   "req_id": "R-265100-06",
+   "documents": [
+    "OPR",
+    "owner'?s project requirements"
+   ],
+   "clauses": [
+    "6\\.2(?!\\d)"
+   ],
+   "value_phrases": [
+    "10"
+   ],
+   "hard": false,
+   "binds": [
+    "26 51 00",
+    "26 56 00"
+   ],
+   "gold": {
+    "document": "OPR Building 4410 Rev B",
+    "clause": "6.2",
+    "requirement": "Extended warranties approved by the Contracting Officer: LED luminaires 10 years; lighting poles 3 years",
+    "value": "10 yr luminaires; 3 yr poles"
+   }
+  },
+  {
+   "req_id": "R-265100-07",
+   "documents": [
+    "SOW",
+    "scope of work",
+    "W912XX-27-C-0418"
+   ],
+   "clauses": [
+    "3\\.2(?!\\d)"
+   ],
+   "hard": false,
+   "binds": [
+    "26 51 00",
+    "26 56 00"
+   ],
+   "gold": {
+    "document": "SOW W912XX-27-C-0418",
+    "clause": "3.2",
+    "requirement": "DOR provides photometric calculations in the design analysis; specifications must not require Contractor photometric plans",
+    "value": "no Contractor photometric plans"
+   }
+  },
+  {
+   "req_id": "R-265100-08",
+   "documents": [
+    "SOW",
+    "scope of work",
+    "W912XX-27-C-0418"
+   ],
+   "clauses": [
+    "1\\.3(?!\\d)",
+    "table\\s*1"
+   ],
+   "hard": false,
+   "binds": [
+    "26 51 00"
+   ],
+   "gold": {
+    "document": "SOW W912XX-27-C-0418",
+    "clause": "1.3 Table 1",
+    "requirement": "Systems inventory: no lighting control panelboards / relay panels and no hazardous (classified) locations; new construction",
+    "value": "absent: relay panels, hazardous locations"
+   }
+  },
+  {
+   "req_id": "R-265100-09",
+   "documents": [
+    "S-?\\s?001",
+    "structural general notes"
+   ],
+   "clauses": [
+    "seismic",
+    "sdc"
+   ],
+   "value_phrases": [
+    "category d",
+    "sdc d",
+    "re:\\bd\\b"
+   ],
+   "hard": false,
+   "binds": [
+    "26 51 00"
+   ],
+   "gold": {
+    "document": "S-001 Structural General Notes",
+    "clause": "Seismic Design Category",
+    "requirement": "Seismic Design Category D; anchor and brace electrical equipment (including luminaires) per the specifications",
+    "value": "SDC D"
+   }
+  },
+  {
+   "req_id": "R-265100-10",
+   "documents": [
+    "E-?\\s?601",
+    "one-line",
+    "\\bOPR\\b",
+    "E-?\\s?701",
+    "E-?\\s?501"
+   ],
+   "clauses": [
+    "ats-l",
+    "article\\s*700",
+    "emergency system",
+    "5\\.6",
+    "le1"
+   ],
+   "hard": false,
+   "binds": [
+    "26 51 00"
+   ],
+   "gold": {
+    "document": "E-601 Power One-Line Diagram Rev C",
+    "clause": "ATS-L / LE1",
+    "requirement": "Emergency system (NFPA 70 Article 700) via ATS-L to T-E1 and LE1 serves egress and exit lighting; ATS-E is optional standby (Article 702)",
+    "value": "ATS-L, Article 700"
+   },
+   "value_phrases": [
+    "article 700",
+    "ats-l"
+   ]
+  },
+  {
+   "req_id": "R-VD-FDR",
+   "documents": [
+    "UFC\\s*3-501-01"
+   ],
+   "clauses": [
+    "3-2\\.7",
+    "voltage drop"
+   ],
+   "value_phrases": [
+    "3",
+    "three"
+   ],
+   "hard": true,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "UFC 3-501-01 Electrical Engineering (2024)",
+    "clause": "3-2.7.1",
+    "requirement": "Maximum voltage drop: 3 percent feeder, 3 percent branch circuit, 5 percent total",
+    "value": "3 % feeder / 5 % total"
+   }
+  },
+  {
+   "req_id": "R-VD-EMERG",
+   "documents": [
+    "IES-?\\s*26"
+   ],
+   "clauses": [
+    "4\\.7",
+    "voltage drop"
+   ],
+   "value_phrases": [
+    "2",
+    "two"
+   ],
+   "hard": true,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "IES-26 Fort Calder Installation Electrical Design Standard Rev 4",
+    "clause": "4.7",
+    "requirement": "Feeders of the emergency system are limited to 2 percent voltage drop",
+    "value": "2 %"
+   }
+  },
+  {
+   "req_id": "R-FILL-40",
+   "documents": [
+    "IES-?\\s*26"
+   ],
+   "clauses": [
+    "4\\.6",
+    "fill"
+   ],
+   "value_phrases": [
+    "40"
+   ],
+   "hard": true,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "IES-26 Fort Calder Installation Electrical Design Standard Rev 4",
+    "clause": "4.6",
+    "requirement": "Raceway fill not more than 40 percent for more than two conductors in a raceway",
+    "value": "40 %"
+   }
+  },
+  {
+   "req_id": "R-ROUTE-MODEL",
+   "documents": [
+    "E-?601",
+    "BLDG4410",
+    "coordination model",
+    "IES-?\\s*26"
+   ],
+   "clauses": [
+    "general note 2",
+    "note 2",
+    "1\\.\\d",
+    "coordination model",
+    "routed length"
+   ],
+   "hard": true,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "E-601 Power One-Line Diagram Rev C",
+    "clause": "General Note 2",
+    "requirement": "One-way routed feeder lengths are as shown in the electrical coordination model",
+    "value": "per BLDG4410-E_RevC.ifc"
+   }
+  },
+  {
+   "req_id": "R-ILLUM",
+   "documents": [
+    "IES-?\\s*26"
+   ],
+   "clauses": [
+    "11\\.6",
+    "illuminance",
+    "interior lighting"
+   ],
+   "hard": true,
+   "binds": [
+    "26 51 00"
+   ],
+   "gold": {
+    "document": "IES-26 Fort Calder Installation Electrical Design Standard Rev 4",
+    "clause": "11.6",
+    "requirement": "Minimum average maintained illuminance and maximum uniformity ratio by interior application",
+    "value": "30 fc office / 10 fc corridor and storage / 20 fc lobby, electrical and mechanical"
+   }
+  },
+  {
+   "req_id": "R-LPD",
+   "documents": [
+    "IES-?\\s*26"
+   ],
+   "clauses": [
+    "11\\.7",
+    "lighting power"
+   ],
+   "value_phrases": [
+    "0\\.285",
+    "285"
+   ],
+   "hard": true,
+   "binds": [
+    "26 51 00"
+   ],
+   "gold": {
+    "document": "IES-26 Fort Calder Installation Electrical Design Standard Rev 4",
+    "clause": "11.7",
+    "requirement": "Whole-building interior lighting power density cap",
+    "value": "0.285 W/sq ft"
+   }
+  },
+  {
+   "req_id": "R-PHOTO-METHOD",
+   "documents": [
+    "UFGS\\s*26\\s*51\\s*00",
+    "26\\s*51\\s*00"
+   ],
+   "clauses": [
+    "photometric",
+    "part 1",
+    "1\\.\\d"
+   ],
+   "value_phrases": [
+    "0\\.81",
+    "81"
+   ],
+   "hard": false,
+   "binds": [
+    "26 51 00"
+   ],
+   "gold": {
+    "document": "UFGS 26 51 00 Interior Lighting",
+    "clause": "PART 1, Computer-generated Photometric Plans",
+    "requirement": "Light loss factor 0.81 for LED luminaires; horizontal illuminance on a grid no coarser than one foot; uniformity is average divided by minimum; targets carry a 10 percent margin",
+    "value": "LLF 0.81, 1 ft grid"
+   }
+  },
+  {
+   "req_id": "R-DIP",
+   "documents": [
+    "IES-?\\s*26"
+   ],
+   "clauses": [
+    "10\\.7",
+    "transient",
+    "step"
+   ],
+   "value_phrases": [
+    "15"
+   ],
+   "hard": true,
+   "binds": [
+    "26 36 23",
+    "26 32 15"
+   ],
+   "gold": {
+    "document": "IES-26 Fort Calder Installation Electrical Design Standard Rev 4",
+    "clause": "10.7",
+    "requirement": "Maximum transient voltage dip on any load step",
+    "value": "15 %"
+   }
+  },
+  {
+   "req_id": "R-DUCT-FILL",
+   "documents": [
+    "UFGS\\s*33\\s*71\\s*02",
+    "33\\s*71\\s*02"
+   ],
+   "clauses": [
+    "fill",
+    "jam",
+    "submittal"
+   ],
+   "hard": false,
+   "binds": [
+    "26 20 00"
+   ],
+   "gold": {
+    "document": "UFGS 33 71 02 Underground Electrical Distribution",
+    "clause": "Cable pulling calculations / submittals",
+    "requirement": "Conduit fill percentage and jam ratio calculations are submitted for the underground duct runs",
+    "value": "fill and jam ratio submittal"
+   }
+  }
+ ],
+ "findings": [],
+ "other_task_order": [
+  "26 05 48",
+  "26 08 00",
+  "26 41 00",
+  "26 56 00"
+ ],
+ "sim_families": {
+  "SCCR_STUDY": {
+   "tag": "hard",
+   "weight": 2.0,
+   "section": "26 05 73",
+   "concern": "available fault current at every bus, re-computed over the declared feeder design",
+   "sources": [
+    "SCB-01 Rev 1",
+    "UP-4410 Rev 2",
+    "CDS-7",
+    "BLDG4410-E_RevC.ifc",
+    "E-601 Rev C"
+   ]
+  },
+  "SCCR_SHEET": {
+   "tag": "hard",
+   "weight": 1.5,
+   "section": "26 05 73",
+   "concern": "the rating specified for each bus is a standard rating at or above its available fault current",
+   "sources": [
+    "SCB-01 Rev 1 para 3",
+    "UFC 3-520-01 Table 3-2"
+   ]
+  },
+  "FEEDER_ROUTE": {
+   "tag": "hard",
+   "weight": 2.0,
+   "section": "26 20 00",
+   "concern": "one-way routed feeder lengths recovered from the coordination model",
+   "sources": [
+    "BLDG4410-E_RevC.ifc",
+    "E-601 Rev C General Note 2",
+    "FDB-01 Rev 1"
+   ]
+  },
+  "FEEDER_SIZING": {
+   "tag": "hard",
+   "weight": 2.0,
+   "section": "26 20 00",
+   "concern": "declared feeder conductors satisfy ampacity, voltage drop and raceway fill when re-simulated",
+   "sources": [
+    "UFC 3-501-01 3-2.7.1",
+    "IES-26 Rev 4 4.6/4.7",
+    "CDS-7",
+    "RDS-1",
+    "FDB-01 Rev 1"
+   ]
+  },
+  "FEEDER_RACEWAY": {
+   "tag": "hard",
+   "weight": 1.5,
+   "section": "26 20 00",
+   "concern": "the modelled raceway governs except where no conductor can be made compliant in it",
+   "sources": [
+    "BLDG4410-E_RevC.ifc",
+    "FDB-01 Rev 1 para 5",
+    "RDS-1"
+   ]
+  },
+  "FEEDER_REPORTED": {
+   "tag": "soft",
+   "weight": 1.0,
+   "section": "26 20 00",
+   "concern": "the voltage drop and fill reported for the declared design match a re-run of it",
+   "sources": [
+    "FDB-01 Rev 1"
+   ]
+  },
+  "PHOTO_DESIGN": {
+   "tag": "hard",
+   "weight": 2.0,
+   "section": "26 51 00",
+   "concern": "every space meets its maintained illuminance target and uniformity limit when re-simulated",
+   "sources": [
+    "UFGS 26 51 00 PART 1",
+    "IES-26 Rev 4 11.6",
+    "PCB-01 Rev 1",
+    "photometric files"
+   ]
+  },
+  "PHOTO_REPORTED": {
+   "tag": "soft",
+   "weight": 1.0,
+   "section": "26 51 00",
+   "concern": "the illuminance and uniformity reported for the declared layout match a re-run of it",
+   "sources": [
+    "PCB-01 Rev 1",
+    "UFGS 26 51 00 PART 1"
+   ]
+  },
+  "PHOTO_TYPE": {
+   "tag": "soft",
+   "weight": 1.0,
+   "section": "26 51 00",
+   "concern": "luminaire types are those scheduled on E-501",
+   "sources": [
+    "E-501 Rev C"
+   ]
+  },
+  "LPD_BUDGET": {
+   "tag": "hard",
+   "weight": 2.0,
+   "section": "26 51 00",
+   "concern": "whole-building interior lighting power density within the cap",
+   "sources": [
+    "IES-26 Rev 4 11.7",
+    "UFGS 26 51 00 PART 1"
+   ]
+  },
+  "STEP_SEQUENCE": {
+   "tag": "hard",
+   "weight": 2.0,
+   "section": "26 36 23",
+   "concern": "the declared transfer-step sequence carries every load inside the transient dip limit",
+   "sources": [
+    "GSB-01 Rev 1",
+    "IES-26 Rev 4 10.7",
+    "M-601",
+    "GEN-1 data sheet"
+   ],
+   "sections": [
+    "26 32 15"
+   ]
+  },
+  "STEP_REPORTED": {
+   "tag": "soft",
+   "weight": 1.0,
+   "section": "26 32 15",
+   "concern": "the dip and recovery reported for the declared sequence match a re-run of it",
+   "sources": [
+    "GSB-01 Rev 1"
+   ]
+  }
+ },
+ "sim_objectives": {
+  "26 20 00": "conductor",
+  "26 51 00": "lighting",
+  "26 36 23": "steps",
+  "26 32 15": "steps"
+ },
+ "bounds": {
+  "copper": 712.4539,
+  "lighting": 10002.0,
+  "steps": 3
+ }
+}

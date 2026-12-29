@@ -1,0 +1,13 @@
+# Third-party packages the vendored grading code imports when it grades.
+# Pinned to the versions in the grading venv (Python 3.10.17).
+#
+#   python -m venv .venv && .venv/bin/pip install -r grading/requirements.txt
+#   .venv/bin/python grading/verification/run_grade.py <submission.zip> \
+#       --metrics-out metrics.json --artifacts-out artifacts.json
+#
+# Transitive dependencies are listed too, at the versions this package was
+# graded against, so the environment is reproducible rather than merely
+# resolvable.
+charset-normalizer==3.5.1
+numpy==2.2.6
+scipy==1.15.3

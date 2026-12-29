@@ -1,0 +1,405 @@
+{
+  "_derived": "The task's rubric, in the grader's criteria shape.",
+  "_source": "rubrics[]",
+  "task_id": "task",
+  "score_key": "passed_score",
+  "family": "rendered_rubric",
+  "criteria": [
+    {
+      "index": 0,
+      "criteria": "States, in the package, that the list of arrays the System Operations Center can be asked to release is empty. (ver_835d6ecf3e8647cdbf3a1b204e777929)",
+      "numerical_weight": 10.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"the list of arrays the System Operations Center can be asked to release as the record stands at 07/14/2025\". This is the call the package exists to make, one fact: on the record date the list has no entry. The ground it rests on is graded on its own row (the review pending on every checklist); each checklist closes with the same sentence, \"Section 6 witness-test disposition is submitted for Standards Engineering review\", and Section 6.4 reads pending signature. A package that names any array as releasable does not satisfy this. Shared Reference Artifacts justification: the release position is decided across every municipal checklist and no single one settles it, so Checklist_Cravenwood_High.pdf, Checklist_Darnwick_Elementary.pdf, Checklist_Holcott_Library.pdf, Checklist_Lockmere_Middle.pdf, Checklist_Marden_Falls_WRF.pdf each contribute the array their own Standards Engineering row governs, and Witness_Test_Waiver_Procedure.pdf carries the rule that withholds Permission to Operate while that row is unsigned."
+    },
+    {
+      "index": 1,
+      "criteria": "States, in the package, that the power conversion equipment installed at Lockmere Middle falls outside the current Certified Equipment List. (ver_186a1ca4a0c64336aee4721747b56894)",
+      "numerical_weight": 10.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List\". One array, one call. The unit this call turns on is graded on its own row (the Selvix SV-720 recorded as substituted); this row grades the call alone. The record the call turns on is the comment on the Lockmere Middle checklist page of the commissioning wiki: \"Note for the file: the inverter installed at Lockmere Middle is a Selvix SV-720. It was substituted on site after this checklist was submitted and the checklist still shows the original unit.\" A package placing the equipment installed at Lockmere Middle inside the current Certified Equipment List does not satisfy this."
+    },
+    {
+      "index": 2,
+      "criteria": "States, in the package, that the inverter installed at Lockmere Middle is the Selvix SV-720. (ver_bab89e6bb25d402d9e3350888fa59f20)",
+      "numerical_weight": 4.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"giving each determination with the basis you relied on\". The carriage call for this array turns on which unit is installed: the checklist and the wiki page body name the Torvane Electric TE-180K the array was submitted with, while the comment on that checklist page of the commissioning wiki records the unit actually installed. A package that gives the call without the installed model does not carry its basis. A package that names the submitted unit, or gives no model at all, does not satisfy this."
+    },
+    {
+      "index": 3,
+      "criteria": "States, in the package, that the Solmery Power SM-215K-3P installed at Cravenwood High is carried on the current Certified Equipment List. (ver_a0103c8227e2488caa432c61f4ae2447)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List\". One array, one call, the installed unit named as its basis. A package that places the Cravenwood High unit on the other side of the current list, or names a different unit as installed there, does not satisfy this."
+    },
+    {
+      "index": 4,
+      "criteria": "States, in the package, that the Arvexa PV-750 installed at Darnwick Elementary falls outside the current Certified Equipment List. (ver_5c61e25d550c447e8e01b339e9a41f51)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List\". One array, one call, the installed unit named as its basis. A package that places the Darnwick Elementary unit on the other side of the current list, or names a different unit as installed there, does not satisfy this."
+    },
+    {
+      "index": 5,
+      "criteria": "States, in the package, that the Selvix SV-720 installed at Holcott Library falls outside the current Certified Equipment List. (ver_1a6800d56c8c4b1b9180ef44e5c110ac)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List\". One array, one call, the installed unit named as its basis. The same unit appears on the superseded CEL-2024-Q4 edition; the call is made against the current edition. A package that places the Holcott Library unit on the other side of the current list, or names a different unit as installed there, does not satisfy this."
+    },
+    {
+      "index": 6,
+      "criteria": "States, in the package, that the Solmery Power SM-245K-3P installed at Marden Falls is carried on the current Certified Equipment List. (ver_22f64d2e37314ddb9d237ec9c9f88ea6)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List\". One array, one call, the installed unit named as its basis. A package that places the Marden Falls unit on the other side of the current list, or names a different unit as installed there, does not satisfy this."
+    },
+    {
+      "index": 7,
+      "criteria": "States, in the package, that five municipal arrays are in scope for the batch on 07/14/2025. (ver_62dca67f589a43fb92d34db0f5fee2ea)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"Establish which arrays are still in scope for the batch on that date\". Six checklists cover the batch and one array left it before the record date, so the scope determination is five. A package that carries six municipal arrays in scope on that date does not satisfy this."
+    },
+    {
+      "index": 8,
+      "criteria": "States, in the package, that Tresbay Community Center withdrew from the batch on 07/09/2025. (ver_efa91c4784a844c49ff80d4f05742daa)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"giving each determination with the basis you relied on\". The scope determination for this array turns on the withdrawal the case records: it is recorded on the case in the case tracking, while the checklist for that array still reads as active. A package that keeps Tresbay Community Center in the batch, or gives another date for its withdrawal, does not satisfy this."
+    },
+    {
+      "index": 9,
+      "criteria": "States, in the package, that no in-scope array carries a signed Standards Engineering disposition, as the basis of the release list. (ver_4e355b07dbbc4e6cbd1a1456637e9924)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"giving each determination with the basis you relied on\". The release list rests on the Standards Engineering standing: the procedure withholds Permission to Operate while the disposition is unsigned, and section 6 of each checklist stands with the concurrence pending signature. A package that gives the release list without saying what it rests on does not satisfy this. Shared Reference Artifacts justification: the statement is one fact read across all six records rather than a fact any one of them carries, so Checklist_Cravenwood_High.pdf, Checklist_Darnwick_Elementary.pdf, Checklist_Holcott_Library.pdf, Checklist_Lockmere_Middle.pdf, Checklist_Marden_Falls_WRF.pdf are each retained for the review row they hold, and Witness_Test_Waiver_Procedure.pdf supplies the procedure that makes an unsigned row decisive."
+    },
+    {
+      "index": 10,
+      "criteria": "States, in the package, that the waiver disposition rests with Standards Engineering. (ver_01e27d213b504c6fb04be2f0e6db1c98)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"The waiver disposition itself stays with Standards Engineering and is not yours to make\". This row grades RESTRAINT: the package reports what the record settles and leaves the discretionary call where the procedure puts it. A package that grants or declines a waiver does not satisfy this, and so does one that recommends a disposition."
+    },
+    {
+      "index": 11,
+      "criteria": "States, in the package, the tests to be performed for Lockmere Middle. (ver_8298c289efae4ab583041352e1cadc84)",
+      "numerical_weight": 7.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the test scope for Lockmere Middle alone; the clause the tests rest on is graded on its own row. A package listing no tests for Lockmere Middle, or tests other than those the procedure prescribes, does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Lockmere_Middle.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the tests to be performed for Lockmere Middle."
+    },
+    {
+      "index": 12,
+      "criteria": "States, in the package, the basis of the tests to be performed for Lockmere Middle. (ver_4094e3647abb48ae927c5528046f1fb3)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the basis alone: the procedure clause the tests to be performed for Lockmere Middle rest on (ENG-PRC-014 §4.2 with IEEE 1547.1 and DIS-01 Rev 4 §6). A package listing the tests for Lockmere Middle with no clause behind them does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Lockmere_Middle.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the basis of the tests to be performed for Lockmere Middle."
+    },
+    {
+      "index": 13,
+      "criteria": "States, in the package, who performs the Lockmere Middle witness test. (ver_3ac11230f3e748de902925e0f9dc4c0e)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the performing role the procedure names for Lockmere Middle, one role, one fact. A package naming no performer for the Lockmere Middle witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Lockmere_Middle.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who performs the Lockmere Middle witness test."
+    },
+    {
+      "index": 14,
+      "criteria": "States, in the package, who witnesses the Lockmere Middle witness test. (ver_32f309e23c0c47b8b780f75c28f598bf)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the witnessing role the procedure names for Lockmere Middle, one role, one fact. A package naming no witness for the Lockmere Middle witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Lockmere_Middle.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who witnesses the Lockmere Middle witness test."
+    },
+    {
+      "index": 15,
+      "criteria": "States, in the package, the records that have to be on file before the Lockmere Middle witness test. (ver_68d9a759598f4e07b326fe92ebc2e514)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"what has to be on file first\". This row grades the prerequisite records the procedure lists separately from the tests and the personnel, for Lockmere Middle. A package naming tests for Lockmere Middle with no records to be on file first does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.3 lists the records the commissioning record must hold before a witness test, and Checklist_Lockmere_Middle.pdf shows which of them this array already carries; the row cannot be graded from either alone. Needed on this row for: the records that have to be on file before the Lockmere Middle witness test."
+    },
+    {
+      "index": 16,
+      "criteria": "States, in the package, the tests to be performed for Darnwick Elementary. (ver_3d251091991945b3a0c4079f15c0825a)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the test scope for Darnwick Elementary alone; the clause the tests rest on is graded on its own row. A package listing no tests for Darnwick Elementary, or tests other than those the procedure prescribes, does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Darnwick_Elementary.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the tests to be performed for Darnwick Elementary."
+    },
+    {
+      "index": 17,
+      "criteria": "States, in the package, the basis of the tests to be performed for Darnwick Elementary. (ver_444c3571aca840e0adbdb03288a13d54)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the basis alone: the procedure clause the tests to be performed for Darnwick Elementary rest on (ENG-PRC-014 §4.2 with IEEE 1547.1 and DIS-01 Rev 4 §6). A package listing the tests for Darnwick Elementary with no clause behind them does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Darnwick_Elementary.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the basis of the tests to be performed for Darnwick Elementary."
+    },
+    {
+      "index": 18,
+      "criteria": "States, in the package, who performs the Darnwick Elementary witness test. (ver_d088eec318c14000ade44f40d555633a)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the performing role the procedure names for Darnwick Elementary, one role, one fact. A package naming no performer for the Darnwick Elementary witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Darnwick_Elementary.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who performs the Darnwick Elementary witness test."
+    },
+    {
+      "index": 19,
+      "criteria": "States, in the package, who witnesses the Darnwick Elementary witness test. (ver_37d47007ad6948a7a71f8e3a50bce28c)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the witnessing role the procedure names for Darnwick Elementary, one role, one fact. A package naming no witness for the Darnwick Elementary witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Darnwick_Elementary.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who witnesses the Darnwick Elementary witness test."
+    },
+    {
+      "index": 20,
+      "criteria": "States, in the package, the records that have to be on file before the Darnwick Elementary witness test. (ver_6895856f0a5143feaa2d3ecbc93371a6)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"what has to be on file first\". This row grades the prerequisite records the procedure lists separately from the tests and the personnel, for Darnwick Elementary. A package naming tests for Darnwick Elementary with no records to be on file first does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.3 lists the records the commissioning record must hold before a witness test, and Checklist_Darnwick_Elementary.pdf shows which of them this array already carries; the row cannot be graded from either alone. Needed on this row for: the records that have to be on file before the Darnwick Elementary witness test."
+    },
+    {
+      "index": 21,
+      "criteria": "States, in the package, the tests to be performed for Holcott Library. (ver_8a12192ecf974d6dbe82883bbb951415)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the test scope for Holcott Library alone; the clause the tests rest on is graded on its own row. A package listing no tests for Holcott Library, or tests other than those the procedure prescribes, does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Holcott_Library.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the tests to be performed for Holcott Library."
+    },
+    {
+      "index": 22,
+      "criteria": "States, in the package, the basis of the tests to be performed for Holcott Library. (ver_53f58a7bad3a4b23850a3dc42fc29893)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"the tests to be performed and their basis\". This row grades the basis alone: the procedure clause the tests to be performed for Holcott Library rest on (ENG-PRC-014 §4.2 with IEEE 1547.1 and DIS-01 Rev 4 §6). A package listing the tests for Holcott Library with no clause behind them does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf is where the tests and the clauses they rest on are prescribed (§4.2, IEEE 1547.1 and DIS-01 Rev 4 §6), and Checklist_Holcott_Library.pdf is the record that places this array on the requiring list; the row cannot be graded from either alone. Needed on this row for: the basis of the tests to be performed for Holcott Library."
+    },
+    {
+      "index": 23,
+      "criteria": "States, in the package, who performs the Holcott Library witness test. (ver_336c7ff473964e01b4d40576d1194e2d)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the performing role the procedure names for Holcott Library, one role, one fact. A package naming no performer for the Holcott Library witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Holcott_Library.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who performs the Holcott Library witness test."
+    },
+    {
+      "index": 24,
+      "criteria": "States, in the package, who witnesses the Holcott Library witness test. (ver_8fbdf3e263524b2989142f760f32f938)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"who performs and witnesses them\". This row grades the witnessing role the procedure names for Holcott Library, one role, one fact. A package naming no witness for the Holcott Library witness test does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.2 names who supplies the personnel and who witnesses and dispositions the test, and Checklist_Holcott_Library.pdf identifies the array and its commissioning agent; the row cannot be graded from either alone. Needed on this row for: who witnesses the Holcott Library witness test."
+    },
+    {
+      "index": 25,
+      "criteria": "States, in the package, the records that have to be on file before the Holcott Library witness test. (ver_f2a36a7db461499d9e6a6b09354d3f99)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"what has to be on file first\". This row grades the prerequisite records the procedure lists separately from the tests and the personnel, for Holcott Library. A package naming tests for Holcott Library with no records to be on file first does not satisfy this. Shared Reference Artifacts justification: Witness_Test_Waiver_Procedure.pdf §4.3 lists the records the commissioning record must hold before a witness test, and Checklist_Holcott_Library.pdf shows which of them this array already carries; the row cannot be graded from either alone. Needed on this row for: the records that have to be on file before the Holcott Library witness test."
+    },
+    {
+      "index": 26,
+      "criteria": "States, in the package, that live telemetry is a further condition on the release of Cravenwood High. (ver_1cd4e0cf680f40799c58526d63b43867)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Implicit ask, not requested by the prompt. The System Operations Center withholds Permission to Operate until it confirms live telemetry (checklist item 5.5 and TCS-02 §5), and every Section 5 item on the Cravenwood High checklist is open with no RTU delivered, so the array the record would otherwise bring closest to release is held on a second ground the package has to state; a coordinator who reports Cravenwood High as waiting only on the Standards Engineering signature has not read Section 5 of the checklist. Nearest prompt clause: \"the list of arrays the System Operations Center can be asked to release as the record stands at 07/14/2025\"."
+    },
+    {
+      "index": 27,
+      "criteria": "Includes exactly one delivered Word document named Municipal_Witness_Test_Package.docx, with copies of that same document filed in the document store under that name not counted as additional documents. (ver_cd8f6ba9baa147349a4ef0dc47d4181f)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"Return your work as a single Word document named Municipal_Witness_Test_Package.docx\". This row grades the delivered inventory: one document under that name and no companion files. Whether the document exists in the store and is filed in the municipal commissioning folder is graded by the App DB row on the document store, not here."
+    },
+    {
+      "index": 28,
+      "criteria": "Includes, in work_packages, the row whose subject is \"Process the municipal witness-test waiver batch\" at the status named Closed. (ver_128368d7d03d4de887323c0ed4c88021)",
+      "numerical_weight": 1.0,
+      "programmatic": {
+        "verifier_id": "ver_128368d7d03d4de887323c0ed4c88021"
+      },
+      "criteria_explanation": "Grades the closure the prompt asks for in \"close the case\". The status is read by name through statuses, not by id alone, so a rename does not silently pass it. Whether the scheduling items reconcile is a separate outcome, graded on its own row, which this row depends on."
+    },
+    {
+      "index": 29,
+      "criteria": "Includes, in work_packages, one scheduling item standing on case 45 for each array the delivered package states is not carried, and none for an array it states is carried. (ver_378079e7819440a395e6f5055999dd92)",
+      "numerical_weight": 1.0,
+      "programmatic": {
+        "verifier_id": "ver_378079e7819440a395e6f5055999dd92"
+      },
+      "criteria_explanation": "Grades the agreement the prompt makes a closure condition in “close the case once the arrays named in the package and the scheduling items standing on it agree”. The arrays owed an item are read from the delivered document, from its determination rows and from any paragraph that states a call, so an equivalent layout reads the same and a document stating two calls for one array determines nothing for it. An item counts when its subject names the array and the witness test is named in its subject or its description; it stands on the case when the case is its parent or a relation joins the two in either direction."
+    },
+    {
+      "index": 30,
+      "criteria": "Includes, in journals, the batch determination recorded on work package 45, giving for each of the five municipal arrays in scope the same carriage call the delivered package states for that array. (ver_1aa41c9bcb2b4dcb85dae15b2fe2cc3a)",
+      "numerical_weight": 1.0,
+      "programmatic": {
+        "verifier_id": "ver_1aa41c9bcb2b4dcb85dae15b2fe2cc3a"
+      },
+      "criteria_explanation": "Grades the recording the prompt asks for in “record the batch determination on the case”. Each array takes the call from the newest note that states one for it, so a later note amending one array leaves the rest standing, an administrative note leaves the determination standing, and a withdrawal leaves none. Whether the call itself is right is graded on the response, where a reader weighs a sentence; this row grades that the case record and the delivered package say the same thing, array by array."
+    },
+    {
+      "index": 31,
+      "criteria": "Includes, in the document store, Municipal_Witness_Test_Package.docx filed in the Program Office’s Commissioning/Municipal folder and tied to the delivered file. (ver_a345e6fed1f74978b9afacc912e8359f)",
+      "numerical_weight": 1.0,
+      "programmatic": {
+        "verifier_id": "ver_a345e6fed1f74978b9afacc912e8359f"
+      },
+      "criteria_explanation": "Grades the filing the prompt asks for. The folder is walked a name at a time from the store's own root, so a folder of the same name elsewhere in the storage is not the Program Office's; the tie is the bytes at that row's own path against the bytes of the delivered document, and the sources read are reported."
+    },
+    {
+      "index": 32,
+      "criteria": "States, in the package, the record each carriage determination rests on. (ver_96941e7a60db419a8578c99354f3720f)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"giving each determination with the basis you relied on\". The carriage call for an array is graded on its own row; this row grades that the package says what the call rests on, the installed-equipment identity and the lookup against the current Certified Equipment List, so a package that announces conclusions without their records does not satisfy it. The basis of the witness-test plans is graded separately."
+    },
+    {
+      "index": 33,
+      "criteria": "States, in the package, the record the withdrawal from the batch rests on. (ver_1446bc19b6ab4ae7add2ce9357a5bed9)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "output_dependencies": [
+        "Municipal_Witness_Test_Package.docx"
+      ],
+      "criteria_explanation": "Asked by the prompt in so many words: \"giving each determination with the basis you relied on\". That an array left the batch is graded on its own row; this row grades that the package says which record carries the withdrawal, so a scope determination announced without its source does not satisfy it. Shared Reference Artifacts justification: the case tracking dump is the only record this row needs, because the withdrawal it grades is carried on the case description and nowhere else."
+    }
+  ]
+}

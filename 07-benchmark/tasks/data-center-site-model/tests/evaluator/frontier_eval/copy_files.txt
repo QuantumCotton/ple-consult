@@ -1,0 +1,6 @@
+Task.md
+agent_view.json
+oracle_client.py
+submission/model.ifc
+docs/ifc_contract.md
+docs/example.ifc

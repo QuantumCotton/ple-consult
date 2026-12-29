@@ -1,0 +1,8 @@
+{
+ "O_base": 0.4737011692349668,
+ "O_max": 0.945972920587066,
+ "baseline_name": "geotech-recommendation copy: frost-minimum bearing elevation, every footing sized to the report's presumptive 3,000 psf, every pad improved",
+ "baseline_cost_usd": 774688.3849450756,
+ "gold_cost_usd": 387929.49116713635,
+ "lower_bound_usd": 366970.7937412304
+}

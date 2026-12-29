@@ -1,0 +1,1277 @@
+{
+ "Ta": 0.2434436882891952,
+ "W_base": 2171.0142857142855,
+ "W_future": 2187.0142857142855,
+ "anchor_phi": 0.75,
+ "base_anchors": {
+  "BA1": {
+   "Tn_kip": 44.0,
+   "cost_ea": 520.0,
+   "desc": "2-#8 dowel + grouted sleeve"
+  },
+  "BA2": {
+   "Tn_kip": 88.0,
+   "cost_ea": 910.0,
+   "desc": "4-#8 dowel + grouted sleeve"
+  },
+  "BA3": {
+   "Tn_kip": 168.0,
+   "cost_ea": 1680.0,
+   "desc": "4-#11 dowel + qualified coupler"
+  }
+ },
+ "capital_cap": 395000.0,
+ "collector_lines": {
+  "CH-E": [
+   "X",
+   240.0,
+   0.0,
+   180.0
+  ],
+  "CH-N": [
+   "Y",
+   180.0,
+   0.0,
+   240.0
+  ],
+  "CH-S": [
+   "Y",
+   0.0,
+   0.0,
+   240.0
+  ],
+  "CH-W": [
+   "X",
+   0.0,
+   0.0,
+   180.0
+  ],
+  "DR-E1": [
+   "X",
+   240.0,
+   0.0,
+   90.0
+  ],
+  "DR-E2": [
+   "X",
+   240.0,
+   90.0,
+   180.0
+  ],
+  "DR-N1": [
+   "Y",
+   180.0,
+   0.0,
+   120.0
+  ],
+  "DR-N2": [
+   "Y",
+   180.0,
+   120.0,
+   240.0
+  ],
+  "DR-S1": [
+   "Y",
+   0.0,
+   0.0,
+   120.0
+  ],
+  "DR-S2": [
+   "Y",
+   0.0,
+   120.0,
+   240.0
+  ],
+  "DR-W1": [
+   "X",
+   0.0,
+   0.0,
+   90.0
+  ],
+  "DR-W2": [
+   "X",
+   0.0,
+   90.0,
+   180.0
+  ],
+  "OP-1E": [
+   "X",
+   156.0,
+   108.0,
+   148.0
+  ],
+  "OP-1N": [
+   "Y",
+   148.0,
+   96.0,
+   156.0
+  ],
+  "OP-1S": [
+   "Y",
+   108.0,
+   96.0,
+   156.0
+  ],
+  "OP-1W": [
+   "X",
+   96.0,
+   108.0,
+   148.0
+  ],
+  "OP-2E": [
+   "X",
+   116.0,
+   36.0,
+   56.0
+  ],
+  "OP-2N": [
+   "Y",
+   56.0,
+   36.0,
+   116.0
+  ],
+  "OP-2S": [
+   "Y",
+   36.0,
+   36.0,
+   116.0
+  ],
+  "OP-2W": [
+   "X",
+   36.0,
+   36.0,
+   56.0
+  ]
+ },
+ "collectors": {
+  "C0": {
+   "A_in2": 0.0,
+   "I_in4": 0.0,
+   "Pn_kip": 0.0,
+   "cost_plf": 0.0,
+   "desc": "deck edge angle only (no collector)"
+  },
+  "C1": {
+   "A_in2": 2.86,
+   "I_in4": 4.32,
+   "Pn_kip": 143.0,
+   "cost_plf": 11.4,
+   "desc": "L4x4x3/8 continuous"
+  },
+  "C2": {
+   "A_in2": 4.75,
+   "I_in4": 17.4,
+   "Pn_kip": 237.5,
+   "cost_plf": 18.9,
+   "desc": "L6x4x1/2 continuous"
+  },
+  "C3": {
+   "A_in2": 9.13,
+   "I_in4": 110.0,
+   "Pn_kip": 456.5,
+   "cost_plf": 36.2,
+   "desc": "W8x31 drag strut"
+  },
+  "C4": {
+   "A_in2": 15.6,
+   "I_in4": 425.0,
+   "Pn_kip": 780.0,
+   "cost_plf": 62.5,
+   "desc": "W12x53 drag strut"
+  }
+ },
+ "conflicts": {
+  "opening_D3_width_ft": {
+   "value": "15.5",
+   "why": "the erected dock opening measured in the scan and recorded in the erection log is 15.5 ft, not the 14 ft on PC-101"
+  },
+  "risk_category": {
+   "value": "III",
+   "why": "the owner's basis of design places a 911 emergency communications tenant in Building B; the architectural code-analysis sheet still shows the superseded Risk Category II"
+  },
+  "site_class": {
+   "value": "D",
+   "why": "GEO-2026-071 for THIS parcel (measured vs30) supersedes the 2019 Parcel 4B report that gives Site Class C"
+  }
+ },
+ "deck_asd_omega": 2.55,
+ "deck_patterns": {
+  "P1": {
+   "Gp_kip_in": 18.0,
+   "Sn_plf": 555.0,
+   "cost_psf": 0.86,
+   "sidelap": "#10 TEK @ 36 in o.c. (1 per span)",
+   "support": "36/4"
+  },
+  "P2": {
+   "Gp_kip_in": 26.5,
+   "Sn_plf": 790.0,
+   "cost_psf": 1.14,
+   "sidelap": "#10 TEK @ 18 in o.c. (2 per span)",
+   "support": "36/4"
+  },
+  "P3": {
+   "Gp_kip_in": 38.0,
+   "Sn_plf": 1105.0,
+   "cost_psf": 1.52,
+   "sidelap": "#10 TEK @ 18 in o.c. (2 per span)",
+   "support": "36/7"
+  },
+  "P4": {
+   "Gp_kip_in": 49.0,
+   "Sn_plf": 1420.0,
+   "cost_psf": 1.93,
+   "sidelap": "#10 TEK @ 12 in o.c. (3 per span)",
+   "support": "36/7"
+  },
+  "P5": {
+   "Gp_kip_in": 61.0,
+   "Sn_plf": 1835.0,
+   "cost_psf": 2.47,
+   "sidelap": "#12 TEK @ 9 in o.c. (4 per span)",
+   "support": "36/9"
+  }
+ },
+ "deck_phi": 0.6,
+ "deck_zones": {
+  "Z1": [
+   0.0,
+   60.0,
+   0.0,
+   60.0
+  ],
+  "Z10": [
+   60.0,
+   120.0,
+   120.0,
+   180.0
+  ],
+  "Z11": [
+   120.0,
+   180.0,
+   120.0,
+   180.0
+  ],
+  "Z12": [
+   180.0,
+   240.0,
+   120.0,
+   180.0
+  ],
+  "Z2": [
+   60.0,
+   120.0,
+   0.0,
+   60.0
+  ],
+  "Z3": [
+   120.0,
+   180.0,
+   0.0,
+   60.0
+  ],
+  "Z4": [
+   180.0,
+   240.0,
+   0.0,
+   60.0
+  ],
+  "Z5": [
+   0.0,
+   60.0,
+   60.0,
+   120.0
+  ],
+  "Z6": [
+   60.0,
+   120.0,
+   60.0,
+   120.0
+  ],
+  "Z7": [
+   120.0,
+   180.0,
+   60.0,
+   120.0
+  ],
+  "Z8": [
+   180.0,
+   240.0,
+   60.0,
+   120.0
+  ],
+  "Z9": [
+   0.0,
+   60.0,
+   120.0,
+   180.0
+  ]
+ },
+ "diaphragm_deflection_limit_in": 4.0,
+ "drift_limit_coef": 0.015,
+ "erection": {
+  "deck_absent_box": [
+   180.0,
+   240.0,
+   0.0,
+   180.0
+  ],
+  "osha_clause": "29 CFR 1926.704(a)",
+  "seismic_factor": 0.5,
+  "temporary_brace_capacity_kip": 12.0,
+  "temporary_brace_spacing_ft": 20.0
+ },
+ "h_panel": 31.0,
+ "h_parapet": 3.0,
+ "h_roof": 28.0,
+ "joint_connectors": {
+  "JC0": {
+   "Vn_kip": 0.0,
+   "cost_ea": 0.0,
+   "desc": "no structural joint connector (isolated panel piers)",
+   "family": "ANY",
+   "k_kip_in": 0.0
+  },
+  "JC1": {
+   "Vn_kip": 24.0,
+   "cost_ea": 385.0,
+   "desc": "RPC-24 plate-and-bar weld connector",
+   "family": "IPC",
+   "k_kip_in": 210.0
+  },
+  "JC2": {
+   "Vn_kip": 40.0,
+   "cost_ea": 610.0,
+   "desc": "RPC-40 heavy plate weld connector",
+   "family": "IPC",
+   "k_kip_in": 320.0
+  },
+  "JC3": {
+   "Vn_kip": 60.0,
+   "cost_ea": 1240.0,
+   "desc": "RPC-60D ductile qualified connector (ACI ITG-5.2)",
+   "family": "SPC",
+   "k_kip_in": 410.0
+  }
+ },
+ "joint_phi": 0.75,
+ "ka_cap": 2.0,
+ "lx": 240.0,
+ "ly": 180.0,
+ "material": {
+  "Ec_ksi": 4415.201014676455,
+  "Es_ksi": 29000.0,
+  "Gc_ksi": 1839.667089448523,
+  "cracked": 0.5,
+  "fy_ksi": 50.0,
+  "phi_c": 0.9,
+  "phi_t": 0.9
+ },
+ "n_panels": 69,
+ "omega0_flex_reduction": 0.5,
+ "openings_asbuilt": {
+  "E": [
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 72.0,
+    "tag": "D-6",
+    "width": 14.0
+   },
+   {
+    "head": 24.0,
+    "sill": 14.0,
+    "start": 108.0,
+    "tag": "L-3",
+    "width": 12.0
+   },
+   {
+    "head": 8.0,
+    "sill": 0.0,
+    "start": 150.0,
+    "tag": "P-4",
+    "width": 4.0
+   }
+  ],
+  "N": [
+   {
+    "head": 8.0,
+    "sill": 0.0,
+    "start": 24.0,
+    "tag": "P-2",
+    "width": 4.0
+   },
+   {
+    "head": 24.0,
+    "sill": 14.0,
+    "start": 60.0,
+    "tag": "L-1",
+    "width": 12.0
+   },
+   {
+    "head": 24.0,
+    "sill": 14.0,
+    "start": 154.0,
+    "tag": "L-2",
+    "width": 16.0
+   }
+  ],
+  "S": [
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 18.0,
+    "tag": "D-1",
+    "width": 14.0
+   },
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 48.0,
+    "tag": "D-2",
+    "width": 14.0
+   },
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 78.0,
+    "tag": "D-3",
+    "width": 15.5
+   },
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 109.5,
+    "tag": "D-4",
+    "width": 14.0
+   },
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 138.0,
+    "tag": "D-5",
+    "width": 14.0
+   },
+   {
+    "head": 8.0,
+    "sill": 0.0,
+    "start": 196.0,
+    "tag": "P-1",
+    "width": 4.0
+   }
+  ],
+  "W": [
+   {
+    "head": 8.0,
+    "sill": 0.0,
+    "start": 12.0,
+    "tag": "P-3",
+    "width": 4.0
+   },
+   {
+    "head": 20.0,
+    "sill": 0.0,
+    "start": 66.0,
+    "tag": "EY-1",
+    "width": 44.0
+   }
+  ]
+ },
+ "openings_drawn": {
+  "E": [
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 72.0,
+    "tag": "D-6",
+    "width": 14.0
+   },
+   {
+    "head": 24.0,
+    "sill": 14.0,
+    "start": 108.0,
+    "tag": "L-3",
+    "width": 12.0
+   },
+   {
+    "head": 8.0,
+    "sill": 0.0,
+    "start": 150.0,
+    "tag": "P-4",
+    "width": 4.0
+   }
+  ],
+  "N": [
+   {
+    "head": 8.0,
+    "sill": 0.0,
+    "start": 24.0,
+    "tag": "P-2",
+    "width": 4.0
+   },
+   {
+    "head": 24.0,
+    "sill": 14.0,
+    "start": 60.0,
+    "tag": "L-1",
+    "width": 12.0
+   },
+   {
+    "head": 24.0,
+    "sill": 14.0,
+    "start": 156.0,
+    "tag": "L-2",
+    "width": 12.0
+   }
+  ],
+  "S": [
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 18.0,
+    "tag": "D-1",
+    "width": 14.0
+   },
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 48.0,
+    "tag": "D-2",
+    "width": 14.0
+   },
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 78.0,
+    "tag": "D-3",
+    "width": 14.0
+   },
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 108.0,
+    "tag": "D-4",
+    "width": 14.0
+   },
+   {
+    "head": 16.0,
+    "sill": 0.0,
+    "start": 138.0,
+    "tag": "D-5",
+    "width": 14.0
+   },
+   {
+    "head": 8.0,
+    "sill": 0.0,
+    "start": 196.0,
+    "tag": "P-1",
+    "width": 4.0
+   }
+  ],
+  "W": [
+   {
+    "head": 8.0,
+    "sill": 0.0,
+    "start": 12.0,
+    "tag": "P-3",
+    "width": 4.0
+   },
+   {
+    "head": 20.0,
+    "sill": 0.0,
+    "start": 66.0,
+    "tag": "EY-1",
+    "width": 40.0
+   }
+  ]
+ },
+ "panel_t_in": 8.0,
+ "panel_w": 10.0,
+ "piers_asbuilt": {
+  "E": [
+   {
+    "id": "EP01",
+    "kind": "pier",
+    "length": 72.0,
+    "line": "E",
+    "start": 0.0
+   },
+   {
+    "id": "EP02",
+    "kind": "pier",
+    "length": 22.0,
+    "line": "E",
+    "start": 86.0
+   },
+   {
+    "id": "EP03",
+    "kind": "spandrel",
+    "length": 12.0,
+    "line": "E",
+    "start": 108.0
+   },
+   {
+    "id": "EP04",
+    "kind": "pier",
+    "length": 30.0,
+    "line": "E",
+    "start": 120.0
+   },
+   {
+    "id": "EP05",
+    "kind": "pier",
+    "length": 26.0,
+    "line": "E",
+    "start": 154.0
+   }
+  ],
+  "N": [
+   {
+    "id": "NP01",
+    "kind": "pier",
+    "length": 24.0,
+    "line": "N",
+    "start": 0.0
+   },
+   {
+    "id": "NP02",
+    "kind": "pier",
+    "length": 32.0,
+    "line": "N",
+    "start": 28.0
+   },
+   {
+    "id": "NP03",
+    "kind": "spandrel",
+    "length": 12.0,
+    "line": "N",
+    "start": 60.0
+   },
+   {
+    "id": "NP04",
+    "kind": "pier",
+    "length": 82.0,
+    "line": "N",
+    "start": 72.0
+   },
+   {
+    "id": "NP05",
+    "kind": "spandrel",
+    "length": 16.0,
+    "line": "N",
+    "start": 154.0
+   },
+   {
+    "id": "NP06",
+    "kind": "pier",
+    "length": 70.0,
+    "line": "N",
+    "start": 170.0
+   }
+  ],
+  "S": [
+   {
+    "id": "SP01",
+    "kind": "pier",
+    "length": 18.0,
+    "line": "S",
+    "start": 0.0
+   },
+   {
+    "id": "SP02",
+    "kind": "pier",
+    "length": 16.0,
+    "line": "S",
+    "start": 32.0
+   },
+   {
+    "id": "SP03",
+    "kind": "pier",
+    "length": 16.0,
+    "line": "S",
+    "start": 62.0
+   },
+   {
+    "id": "SP04",
+    "kind": "pier",
+    "length": 16.0,
+    "line": "S",
+    "start": 93.5
+   },
+   {
+    "id": "SP05",
+    "kind": "pier",
+    "length": 14.5,
+    "line": "S",
+    "start": 123.5
+   },
+   {
+    "id": "SP06",
+    "kind": "pier",
+    "length": 44.0,
+    "line": "S",
+    "start": 152.0
+   },
+   {
+    "id": "SP07",
+    "kind": "pier",
+    "length": 40.0,
+    "line": "S",
+    "start": 200.0
+   }
+  ],
+  "W": [
+   {
+    "id": "WP01",
+    "kind": "pier",
+    "length": 12.0,
+    "line": "W",
+    "start": 0.0
+   },
+   {
+    "id": "WP02",
+    "kind": "pier",
+    "length": 50.0,
+    "line": "W",
+    "start": 16.0
+   },
+   {
+    "id": "WP03",
+    "kind": "pier",
+    "length": 70.0,
+    "line": "W",
+    "start": 110.0
+   }
+  ]
+ },
+ "piers_drawn": {
+  "E": [
+   {
+    "id": "EP01",
+    "kind": "pier",
+    "length": 72.0,
+    "line": "E",
+    "start": 0.0
+   },
+   {
+    "id": "EP02",
+    "kind": "pier",
+    "length": 22.0,
+    "line": "E",
+    "start": 86.0
+   },
+   {
+    "id": "EP03",
+    "kind": "spandrel",
+    "length": 12.0,
+    "line": "E",
+    "start": 108.0
+   },
+   {
+    "id": "EP04",
+    "kind": "pier",
+    "length": 30.0,
+    "line": "E",
+    "start": 120.0
+   },
+   {
+    "id": "EP05",
+    "kind": "pier",
+    "length": 26.0,
+    "line": "E",
+    "start": 154.0
+   }
+  ],
+  "N": [
+   {
+    "id": "NP01",
+    "kind": "pier",
+    "length": 24.0,
+    "line": "N",
+    "start": 0.0
+   },
+   {
+    "id": "NP02",
+    "kind": "pier",
+    "length": 32.0,
+    "line": "N",
+    "start": 28.0
+   },
+   {
+    "id": "NP03",
+    "kind": "spandrel",
+    "length": 12.0,
+    "line": "N",
+    "start": 60.0
+   },
+   {
+    "id": "NP04",
+    "kind": "pier",
+    "length": 84.0,
+    "line": "N",
+    "start": 72.0
+   },
+   {
+    "id": "NP05",
+    "kind": "spandrel",
+    "length": 12.0,
+    "line": "N",
+    "start": 156.0
+   },
+   {
+    "id": "NP06",
+    "kind": "pier",
+    "length": 72.0,
+    "line": "N",
+    "start": 168.0
+   }
+  ],
+  "S": [
+   {
+    "id": "SP01",
+    "kind": "pier",
+    "length": 18.0,
+    "line": "S",
+    "start": 0.0
+   },
+   {
+    "id": "SP02",
+    "kind": "pier",
+    "length": 16.0,
+    "line": "S",
+    "start": 32.0
+   },
+   {
+    "id": "SP03",
+    "kind": "pier",
+    "length": 16.0,
+    "line": "S",
+    "start": 62.0
+   },
+   {
+    "id": "SP04",
+    "kind": "pier",
+    "length": 16.0,
+    "line": "S",
+    "start": 92.0
+   },
+   {
+    "id": "SP05",
+    "kind": "pier",
+    "length": 16.0,
+    "line": "S",
+    "start": 122.0
+   },
+   {
+    "id": "SP06",
+    "kind": "pier",
+    "length": 44.0,
+    "line": "S",
+    "start": 152.0
+   },
+   {
+    "id": "SP07",
+    "kind": "pier",
+    "length": 40.0,
+    "line": "S",
+    "start": 200.0
+   }
+  ],
+  "W": [
+   {
+    "id": "WP01",
+    "kind": "pier",
+    "length": 12.0,
+    "line": "W",
+    "start": 0.0
+   },
+   {
+    "id": "WP02",
+    "kind": "pier",
+    "length": 50.0,
+    "line": "W",
+    "start": 16.0
+   },
+   {
+    "id": "WP03",
+    "kind": "pier",
+    "length": 74.0,
+    "line": "W",
+    "start": 106.0
+   }
+  ]
+ },
+ "project": "Continental Divide Data Center - Building B",
+ "project_no": "CDDC-2026-004",
+ "protocol": {
+  "accidental_ecc": 0.05,
+  "deck_axial_kip_in": 1740.0,
+  "envelope": [
+   "flexible",
+   "rigid",
+   "semirigid"
+  ],
+  "id": "DAP-2",
+  "mesh_ft": 10.0,
+  "poisson": 0.0,
+  "report_basis": "LRFD",
+  "solver_tol": 1e-09,
+  "torsion_application": "applied plan moment at the mass centroid",
+  "wall_stiffness": "cantilever pier, flexural + shear, cracked 0.50 EcIg, fixed at base, free at top",
+  "zone_shear_rule": "max over the mesh section lines of the mean |q| on that line within the zone"
+ },
+ "resist": {
+  "X": [
+   "S",
+   "N"
+  ],
+  "Y": [
+   "W",
+   "E"
+  ]
+ },
+ "roof_area_sf": 39200.0,
+ "roof_dl_psf": 20.0,
+ "roof_openings": [
+  {
+   "box": [
+    96.0,
+    156.0,
+    108.0,
+    148.0
+   ],
+   "tag": "RO-1",
+   "what": "mechanical well / RTU yard"
+  },
+  {
+   "box": [
+    36.0,
+    116.0,
+    36.0,
+    56.0
+   ],
+   "tag": "RO-2",
+   "what": "clerestory skylight band"
+  }
+ ],
+ "rtus": [
+  {
+   "tag": "RTU-1",
+   "w": 9.5,
+   "xy": [
+    108.0,
+    156.0
+   ]
+  },
+  {
+   "tag": "RTU-2",
+   "w": 9.5,
+   "xy": [
+    132.0,
+    156.0
+   ]
+  },
+  {
+   "tag": "RTU-3",
+   "w": 7.0,
+   "xy": [
+    156.0,
+    132.0
+   ]
+  },
+  {
+   "tag": "RTU-4",
+   "w": 7.0,
+   "xy": [
+    84.0,
+    132.0
+   ]
+  },
+  {
+   "tag": "RTU-5",
+   "w": 6.0,
+   "xy": [
+    192.0,
+    60.0
+   ]
+  },
+  {
+   "tag": "RTU-6",
+   "w": 6.0,
+   "xy": [
+    48.0,
+    150.0
+   ]
+  }
+ ],
+ "rtus_future": [
+  {
+   "tag": "RTU-7F",
+   "w": 8.0,
+   "xy": [
+    204.0,
+    132.0
+   ]
+  },
+  {
+   "tag": "RTU-8F",
+   "w": 8.0,
+   "xy": [
+    216.0,
+    108.0
+   ]
+  }
+ ],
+ "scan_registration": {
+  "frame": "scanner",
+  "theta_deg": 1.742,
+  "tx_ft": -31.664,
+  "ty_ft": 17.259,
+  "tz_ft": 0.412,
+  "units": "feet"
+ },
+ "scenarios": [
+  {
+   "dir": "X",
+   "ecc": 1,
+   "id": "S01",
+   "mass": "base",
+   "ortho": false,
+   "stage": "final"
+  },
+  {
+   "dir": "X",
+   "ecc": -1,
+   "id": "S02",
+   "mass": "base",
+   "ortho": false,
+   "stage": "final"
+  },
+  {
+   "dir": "Y",
+   "ecc": 1,
+   "id": "S03",
+   "mass": "base",
+   "ortho": false,
+   "stage": "final"
+  },
+  {
+   "dir": "Y",
+   "ecc": -1,
+   "id": "S04",
+   "mass": "base",
+   "ortho": false,
+   "stage": "final"
+  },
+  {
+   "dir": "X",
+   "ecc": 1,
+   "id": "S05",
+   "mass": "base",
+   "ortho": true,
+   "stage": "final"
+  },
+  {
+   "dir": "Y",
+   "ecc": -1,
+   "id": "S06",
+   "mass": "base",
+   "ortho": true,
+   "stage": "final"
+  },
+  {
+   "dir": "X",
+   "ecc": 1,
+   "id": "S07",
+   "mass": "future",
+   "ortho": false,
+   "stage": "final"
+  },
+  {
+   "dir": "Y",
+   "ecc": 1,
+   "id": "S08",
+   "mass": "future",
+   "ortho": false,
+   "stage": "final"
+  },
+  {
+   "dir": "X",
+   "ecc": -1,
+   "id": "S09",
+   "mass": "future",
+   "ortho": true,
+   "stage": "final"
+  },
+  {
+   "dir": "Y",
+   "ecc": -1,
+   "id": "S10",
+   "mass": "future",
+   "ortho": true,
+   "stage": "final"
+  },
+  {
+   "dir": "X",
+   "ecc": 1,
+   "id": "S11",
+   "mass": "erection",
+   "ortho": false,
+   "stage": "erection"
+  },
+  {
+   "dir": "Y",
+   "ecc": -1,
+   "id": "S12",
+   "mass": "erection",
+   "ortho": false,
+   "stage": "erection"
+  }
+ ],
+ "seismic": {
+  "ie": 1.25,
+  "pgam": 0.27,
+  "risk_category": "III",
+  "s1": 0.13,
+  "sd1": 0.24,
+  "sdc": "D",
+  "sds": 0.44,
+  "site_class": "D",
+  "sm1": 0.36,
+  "sms": 0.66,
+  "ss": 0.49,
+  "standard": "ASCE/SEI 7-22",
+  "tl": 6.0
+ },
+ "seismic_superseded": {
+  "ie": 1.0,
+  "report": "GEO-2019-118 (Parcel 4B, adjacent)",
+  "risk_category": "II",
+  "sd1": 0.149,
+  "sdc": "C",
+  "sds": 0.407,
+  "site_class": "C",
+  "standard": "ASCE/SEI 7-16"
+ },
+ "sfrs_catalogue": {
+  "intermediate_precast": {
+   "R": 4.0,
+   "cd": 4.0,
+   "connector_family": "IPC",
+   "detail_cost_per_panel": 1850.0,
+   "h_limit_sdc_d_ft": 40.0,
+   "name": "Intermediate precast shear walls",
+   "omega0": 2.5
+  },
+  "ordinary_precast": {
+   "R": 3.0,
+   "cd": 3.0,
+   "connector_family": "OPC",
+   "detail_cost_per_panel": 940.0,
+   "h_limit_sdc_d_ft": 0.0,
+   "name": "Ordinary precast shear walls",
+   "omega0": 2.5
+  },
+  "special_precast": {
+   "R": 5.0,
+   "cd": 5.0,
+   "connector_family": "SPC",
+   "detail_cost_per_panel": 4120.0,
+   "h_limit_sdc_d_ft": 160.0,
+   "name": "Special reinforced concrete shear walls (special precast, ACI 318 18.5.2)",
+   "omega0": 2.5
+  }
+ },
+ "spandrel_open_h": 10.0,
+ "splits": {
+  "dev": [
+   "S01",
+   "S04",
+   "S07",
+   "S11",
+   "S06"
+  ],
+  "heldout": [
+   "S02",
+   "S03",
+   "S05",
+   "S08",
+   "S09",
+   "S10",
+   "S12"
+  ]
+ },
+ "subdiaphragm_max_aspect": 2.5,
+ "wall_anchor_min_coef": 0.2,
+ "wall_anchor_spacings": [
+  4.0,
+  6.0,
+  8.0,
+  10.0
+ ],
+ "wall_anchors": {
+  "WA1": {
+   "Tn_kip": 9.4,
+   "cost_ea": 96.0,
+   "desc": "joist seat anchor, 3/4 in"
+  },
+  "WA2": {
+   "Tn_kip": 18.6,
+   "cost_ea": 172.0,
+   "desc": "embed plate + strap to subdiaphragm tie"
+  },
+  "WA3": {
+   "Tn_kip": 31.0,
+   "cost_ea": 305.0,
+   "desc": "heavy embed + continuous tie rod"
+  }
+ },
+ "wall_lines": {
+  "E": [
+   "X",
+   240.0,
+   [
+    0.0,
+    180.0
+   ]
+  ],
+  "N": [
+   "Y",
+   180.0,
+   [
+    0.0,
+    240.0
+   ]
+  ],
+  "S": [
+   "Y",
+   0.0,
+   [
+    0.0,
+    240.0
+   ]
+  ],
+  "W": [
+   "X",
+   0.0,
+   [
+    0.0,
+    180.0
+   ]
+  ]
+ },
+ "wall_psf": 100.0,
+ "wall_trib_height_ft": 17.160714285714285,
+ "wall_trib_kips": {
+  "E": 293.89285714285717,
+  "N": 392.40000000000003,
+  "S": 378.71428571428584,
+  "W": 277.00714285714287
+ },
+ "wall_trib_plf": {
+  "E": 1632.7380952380954,
+  "N": 1635.0000000000002,
+  "S": 1577.976190476191,
+  "W": 1538.9285714285713
+ }
+}

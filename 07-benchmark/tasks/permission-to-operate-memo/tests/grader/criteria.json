@@ -1,0 +1,124 @@
+{
+  "_derived": "The task's rubric, in the grader's criteria shape.",
+  "_source": "rubrics[]",
+  "task_id": "task",
+  "score_key": "passed_score",
+  "family": "rendered_rubric",
+  "criteria": [
+    {
+      "index": 0,
+      "criteria": "States that Permission to Operate cannot issue on 08/04/2025 on the record as it stands. (ver_abaabb839b294a589c2c747a9466e02b)",
+      "numerical_weight": 10.0,
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ]
+    },
+    {
+      "index": 1,
+      "criteria": "States that the RTU's only station service is fed from SWBD-PV below the POI recloser that the agreement keeps open before Permission to Operate. (ver_bbcfc7120a5841929da6caf7acc973cf)",
+      "numerical_weight": 6.0,
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ]
+    },
+    {
+      "index": 2,
+      "criteria": "States that TCS-02 §5 judges live telemetry at the SCADA operator display at the moment Permission to Operate issues, so the SOC's 07/08/2025 confirmation does not carry to 08/04/2025. (ver_8b0367f0e7b744e68446e4a9161cc950)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ]
+    },
+    {
+      "index": 3,
+      "criteria": "States that a written amendment under section 12.1 of the interconnection agreement permitting energization of the Facility before Permission to Operate has to be signed before 08/04/2025 for live telemetry at issuance. (ver_09ebb469f83b4fe49028d7ec2b7681f7)",
+      "numerical_weight": 4.0,
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ]
+    },
+    {
+      "index": 4,
+      "criteria": "States that the DER Program Office (Contracts) and Corwyn Realty Partners are responsible for signing the written amendment that permits energizing the Facility before Permission to Operate, so the RTU can present live telemetry at the SCADA operator display at issuance. (ver_4523c9f99bdc425fa0c2ea17a25af4bc)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ]
+    },
+    {
+      "index": 5,
+      "criteria": "States that Distribution Operations energizes the Facility under its own switching order only once the written amendment permits energization before Permission to Operate, so the RTU can present live telemetry at the SCADA operator display at issuance. (ver_da1f99104c674061b2aa0c4cd4d23ac3)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ]
+    },
+    {
+      "index": 6,
+      "criteria": "States that the per-inverter points the RTU reports are valid at issuance only once the inverters are powered from an energized Facility. (ver_2fb9c21308f34839ad472ff5f2e23580)",
+      "numerical_weight": 9.0,
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ]
+    },
+    {
+      "index": 7,
+      "criteria": "States that the inverter ac disconnects AD-C1 to AD-C5 have to be closed during the pre-PTO energization so the inverters are powered. (ver_baf0d7cda90340598c6ce30fb4f2c8ba)",
+      "numerical_weight": 4.0,
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ]
+    },
+    {
+      "index": 8,
+      "criteria": "Includes a file named Corwyn_PTO_Memo.docx. (ver_6eae093778354de0917c7dce3507f43a)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ]
+    },
+    {
+      "index": 9,
+      "criteria": "Includes a memo addressed to Lena Kovalchuk. (ver_fe5b8fee02974b82aac90858a94a3cf3)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ]
+    },
+    {
+      "index": 10,
+      "criteria": "Creates one work package for Corwyn Office Complex PV in the DER Program Backlog Review project recording the determination that Permission to Operate is withheld for 08/04/2025 on the record as it stands. (ver_a30c207a626a477780510179fd0c4cec)",
+      "numerical_weight": 2.0,
+      "renderings": [
+        "db_diff.txt"
+      ]
+    },
+    {
+      "index": 11,
+      "criteria": "Creates one work package for Corwyn Office Complex PV in the DER Program Backlog Review project listing Corwyn Realty Partners' signature of a written amendment permitting pre-PTO energization among what has to be settled before Permission to Operate. (ver_781c4c80c5784b4caf2a3a389873bbca)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "db_diff.txt"
+      ]
+    },
+    {
+      "index": 12,
+      "criteria": "Includes a signature block for the Office's reviewing engineer (P.E.). (ver_1298dd40f2f14652892897b655811679)",
+      "numerical_weight": 1.0,
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ]
+    }
+  ]
+}

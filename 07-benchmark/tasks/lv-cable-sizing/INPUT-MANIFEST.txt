@@ -1,0 +1,34 @@
+# Input files in this task world. Included in full in this repository.
+
+         0  filesystem/electrical__lv_cable_sizing__blind/output/.keep
+    679283  filesystem/electrical__lv_cable_sizing__blind/project/criteria/UFC_1-200-01_DoD_Building_Code_2024-12-17.pdf
+   1305425  filesystem/electrical__lv_cable_sizing__blind/project/criteria/UFC_3-501-01_Electrical_Engineering_2024-11-27.pdf
+    497113  filesystem/electrical__lv_cable_sizing__blind/project/criteria/UFC_3-520-01_Interior_Electrical_Systems_2025-01-16.pdf
+     38345  filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-401_fire_alarm_riser.dxf
+      2894  filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-601_one_line_REV_A_SUPERSEDED.pdf
+     48605  filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-601_one_line_diagram.dxf
+     49758  filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-611_level_1_power_plan.dxf
+     43234  filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-612_level_2_power_plan.dxf
+     41272  filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-613_roof_power_plan.dxf
+     40202  filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-615_site_electrical_plan.dxf
+     40172  filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-616_building_4212_power_plan.dxf
+     48301  filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-618_riser_diagram.dxf
+     50007  filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-619_duct_bank_sections.dxf
+     39949  filesystem/electrical__lv_cable_sizing__blind/project/drawings/G-001_code_of_record_and_general_notes.dxf
+      2772  filesystem/electrical__lv_cable_sizing__blind/project/owner/NSA-WR_EDS-26_electrical_design_standard_rev2_SUPERSEDED.pdf
+     20666  filesystem/electrical__lv_cable_sizing__blind/project/owner/NSA-WR_EDS-26_electrical_design_standard_rev4.pdf
+      6534  filesystem/electrical__lv_cable_sizing__blind/project/procurement/P-4210_unit_price_book_2026.xlsx
+      8706  filesystem/electrical__lv_cable_sizing__blind/project/schedules/P-4210_connected_load_schedule.xlsx
+      6989  filesystem/electrical__lv_cable_sizing__blind/project/schedules/P-4210_equipment_schedule.xlsx
+      5887  filesystem/electrical__lv_cable_sizing__blind/project/schedules/P-4210_motor_schedule.xlsx
+      4883  filesystem/electrical__lv_cable_sizing__blind/project/site/GEO-4210-T_thermal_resistivity_report.pdf
+      3492  filesystem/electrical__lv_cable_sizing__blind/project/site/M-501-C_ambient_temperature_coordination_memo.pdf
+    610354  filesystem/electrical__lv_cable_sizing__blind/project/site/NOAA_daily_normals_1991-2020_USW00003145.csv
+      2558  filesystem/electrical__lv_cable_sizing__blind/project/site/WRPU_service_availability_letter.pdf
+      3326  filesystem/electrical__lv_cable_sizing__blind/project/specs/26_05_19_low_voltage_conductors.pdf
+      2931  filesystem/electrical__lv_cable_sizing__blind/project/specs/26_05_33_raceways_and_boxes.pdf
+      2654  filesystem/electrical__lv_cable_sizing__blind/project/specs/26_24_16_panelboards.pdf
+     14816  filesystem/electrical__lv_cable_sizing__blind/project/vendor/Cascadia_Wire_engineering_data_2026.pdf
+      2062  filesystem/electrical__lv_cable_sizing__blind/project/vendor/Cascadia_Wire_price_list_2026.csv
+      2908  filesystem/electrical__lv_cable_sizing__blind/project/vendor/Meridian_Cable_building_wire_datasheet.pdf
+     14350  filesystem/electrical__lv_cable_sizing__blind/task.md

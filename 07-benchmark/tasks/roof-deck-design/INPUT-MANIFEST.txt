@@ -1,0 +1,33 @@
+# Input files in this task world. Included in full in this repository.
+
+      4839  filesystem/final_batch4__structural_task7_roof_deck_design__blind/15_model/DC2-A-STR_Model_Note.txt
+    184637  filesystem/final_batch4__structural_task7_roof_deck_design__blind/15_model/DC2-A-STR_Roof_Structure_Model_RevC.ifc
+     78372  filesystem/final_batch4__structural_task7_roof_deck_design__blind/library/29_CFR_1910_Subpart_D_Walking_Working_Surfaces_eCFR.xml
+    100475  filesystem/final_batch4__structural_task7_roof_deck_design__blind/library/29_CFR_1926_Subpart_R_Steel_Erection_eCFR.xml
+       827  filesystem/final_batch4__structural_task7_roof_deck_design__blind/library/SHA256SUMS
+    679283  filesystem/final_batch4__structural_task7_roof_deck_design__blind/library/UFC_1-200-01_DoD_Building_Code_2022_Change4.pdf
+   2690072  filesystem/final_batch4__structural_task7_roof_deck_design__blind/library/UFC_3-301-01_Structural_Engineering_2023_Change6.pdf
+         0  filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/.keep
+     39213  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/00_admin/OBD-DC2-A_Owners_Basis_of_Design_excerpt.docx
+      5273  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/00_admin/T-118_Document_Transmittal.pdf
+     64598  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/10_drawings/architectural/A-201_Roof_Plan_REVC.dxf
+     65234  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/10_drawings/architectural/archive/A-201_Roof_Plan_REVB.dxf
+     67643  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/10_drawings/mechanical/M-401_Roof_Equipment_Plan_REVC.dxf
+     86102  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/10_drawings/structural/S-101_Roof_Framing_Plan_REV3.dxf
+     56184  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/10_drawings/structural/S-501_Roof_Details_and_Edge_Angle_REV2.dxf
+      1439  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/20_site/Met_Station_Records_Canyon_Ferry.csv
+     10432  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/20_site/SNOW-2026-014_Site_Specific_Ground_Snow_Case_Study.pdf
+     21910  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/20_site/usgs_design_maps/USGS_ASCE7-16_RC-II_SiteClass-C_46.6832_-111.9756_(2019_preliminary).json
+     15956  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/20_site/usgs_design_maps/USGS_ASCE7-22_RC-III_SiteClass-D_46.6832_-111.9756.json
+     21413  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/30_structural/EOR-DC-RD-01_Structural_Design_Criteria_Roof_Rev2.pdf
+      8500  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/30_structural/Joist_and_Joist_Girder_Schedule.xlsx
+     17279  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/30_structural/LAT-2026-003_Lateral_Analysis_Report.pdf
+      7229  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/30_structural/archive/EOR-DC-RD-01_Structural_Design_Criteria_Roof_Rev1.pdf
+      6887  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/40_mechanical/Rooftop_Equipment_Schedule.xlsx
+      8587  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/70_procurement/Cost_Plan_CP-RD-2026_Roof_Deck.xlsx
+      6037  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/70_procurement/Deck_Stock_Availability_2026-07.xlsx
+     16013  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/70_procurement/NORDECK_B-36_Steel_Deck_Catalogue_2026.pdf
+      5062  filesystem/final_batch4__structural_task7_roof_deck_design__blind/project/70_procurement/archive/Hall_A_Deck_Design_2019_Butte.pdf
+     10502  filesystem/final_batch4__structural_task7_roof_deck_design__blind/task.md
+      5216  filesystem/final_batch4__structural_task7_roof_deck_design__blind/templates/constraint_register_TEMPLATE.xlsx
+      8756  filesystem/final_batch4__structural_task7_roof_deck_design__blind/templates/deck_design_TEMPLATE.xlsx

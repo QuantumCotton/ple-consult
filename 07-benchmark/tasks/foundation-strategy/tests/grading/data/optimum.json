@@ -1,0 +1,57 @@
+{
+ "lower_bound_usd": 366970.7937412304,
+ "gold_cost_usd": 387929.49116713635,
+ "relaxation_gap_pct": 5.402707941293405,
+ "bound_improved_set": [
+  "CR-P1",
+  "CR-P2",
+  "CR-P4",
+  "CR-P6"
+ ],
+ "bound_rigs": 2,
+ "gold_improved_set": [
+  "CR-P1",
+  "CR-P2",
+  "CR-P4",
+  "CR-P6"
+ ],
+ "gold_rigs": 2,
+ "bound_pads": {
+  "CR-P1": {
+   "Df": 4.0,
+   "improved": true,
+   "cost": 66600.07510890815
+  },
+  "CR-P2": {
+   "Df": 4.0,
+   "improved": true,
+   "cost": 71697.11403089244
+  },
+  "CR-P3": {
+   "Df": 4.0,
+   "improved": false,
+   "cost": 27222.910781770464
+  },
+  "CR-P4": {
+   "Df": 4.0,
+   "improved": true,
+   "cost": 38335.030473500265
+  },
+  "CR-P5": {
+   "Df": 3.5,
+   "improved": false,
+   "cost": 14170.675122077791
+  },
+  "CR-P6": {
+   "Df": 4.0,
+   "improved": true,
+   "cost": 68944.98822408135
+  }
+ },
+ "relaxations": [
+  "R1 angular-distortion coupling dropped",
+  "R2 continuous footing plan dimensions (0.5-in mesh)",
+  "R3 continuous pier count",
+  "R4 continuous treatment depth"
+ ]
+}

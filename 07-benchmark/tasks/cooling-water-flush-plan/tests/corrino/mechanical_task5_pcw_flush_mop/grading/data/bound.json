@@ -1,0 +1,730 @@
+{
+ "circuits": {
+  "C1": {
+   "admissible_configs": [
+    [
+     "FS-1200",
+     1,
+     1294.1
+    ],
+    [
+     "1xFS-1200+2xFS-600",
+     3,
+     1624.1
+    ]
+   ],
+   "cheapest_admissible_day_rate": 430.0,
+   "chemicals_continuous_usd": 1722.0,
+   "chemicals_detail": [
+    [
+     "CL-100",
+     49.475,
+     1120.0
+    ],
+    [
+     "PD-45",
+     0.302,
+     46.0
+    ],
+    [
+     "PS-330",
+     9.357,
+     278.0
+    ],
+    [
+     "PS-330",
+     7.017,
+     278.0
+    ]
+   ],
+   "cost_bound_usd": 7653.3748,
+   "dual_constraint_labels": [
+    "at least one initial flush displacement (23 25 16 3.3)",
+    "rinse displacements to the conductivity endpoint (relaxed to a real number)",
+    "makeup water balance, one displacement cascaded in, retained turnover charge",
+    "everything displaced is discharged except the volume donated to a cascade",
+    "the passivation charge that cannot meet a local limit is hauled",
+    "unit-hours cover the pumping time",
+    "a rented unit-day is 24 unit-hours",
+    "crew hours cover the crew work",
+    "a crew shift is 12 crew-hours",
+    "CUT: makeup water at the whole-displacement minimum",
+    "CUT: discharge at the whole-displacement minimum, less the largest possible donation"
+   ],
+   "dual_feasible": true,
+   "dual_point": [
+    -29.1940068273,
+    -29.1940068273,
+    0.0,
+    0.0,
+    0.0,
+    -17.9166666667,
+    -17.9166666667,
+    -68.3333333333,
+    -68.3333333333,
+    -0.0062,
+    -0.0094
+   ],
+   "duality_gap": -0.0,
+   "lp_dual_objective_usd": 5931.3748,
+   "max_dual_violation": 0.0,
+   "primal_point": {
+    "ch": 27.7078,
+    "d": 1.1545,
+    "h": 0.0,
+    "nf": 1.0,
+    "nr": 6.0,
+    "s": 224478.0,
+    "sh": 2.309,
+    "uh": 27.7078,
+    "w": 230883.8
+   },
+   "q_best_gpm": 1624.09,
+   "rinse_passes_continuous": 5.6038,
+   "rinse_passes_cut": 6
+  },
+  "C2": {
+   "admissible_configs": [
+    [
+     "FS-1200",
+     1,
+     1196.6
+    ],
+    [
+     "FS-600",
+     2,
+     1046.4
+    ],
+    [
+     "1xFS-1200+1xFS-600",
+     2,
+     1046.4
+    ],
+    [
+     "1xFS-1200+2xFS-600",
+     3,
+     1409.7
+    ]
+   ],
+   "cheapest_admissible_day_rate": 430.0,
+   "chemicals_continuous_usd": 660.0,
+   "chemicals_detail": [
+    [
+     "CL-100",
+     11.919,
+     336.0
+    ],
+    [
+     "PD-45",
+     0.073,
+     46.0
+    ],
+    [
+     "PS-330",
+     2.254,
+     139.0
+    ],
+    [
+     "PS-330",
+     1.691,
+     139.0
+    ]
+   ],
+   "cost_bound_usd": 3437.3467,
+   "dual_constraint_labels": [
+    "at least one initial flush displacement (23 25 16 3.3)",
+    "rinse displacements to the conductivity endpoint (relaxed to a real number)",
+    "makeup water balance, one displacement cascaded in, retained turnover charge",
+    "everything displaced is discharged except the volume donated to a cascade",
+    "the passivation charge that cannot meet a local limit is hauled",
+    "unit-hours cover the pumping time",
+    "a rented unit-day is 24 unit-hours",
+    "crew hours cover the crew work",
+    "a crew shift is 12 crew-hours",
+    "CUT: makeup water at the whole-displacement minimum",
+    "CUT: discharge at the whole-displacement minimum, less the largest possible donation"
+   ],
+   "dual_feasible": true,
+   "dual_point": [
+    -5.7062044886,
+    -5.7062044886,
+    0.0,
+    0.0,
+    0.0,
+    -17.9166666667,
+    -17.9166666667,
+    -68.3333333333,
+    -68.3333333333,
+    -0.0062,
+    -0.0094
+   ],
+   "duality_gap": 0.0,
+   "lp_dual_objective_usd": 2777.3467,
+   "max_dual_violation": 0.0,
+   "primal_point": {
+    "ch": 25.5571,
+    "d": 1.0649,
+    "h": 0.0,
+    "nf": 1.0,
+    "nr": 6.0,
+    "s": 33576.0,
+    "sh": 2.1298,
+    "uh": 25.5571,
+    "w": 41522.0
+   },
+   "q_best_gpm": 1409.74,
+   "rinse_passes_continuous": 5.6038,
+   "rinse_passes_cut": 6
+  },
+  "C3": {
+   "admissible_configs": [
+    [
+     "FS-1200",
+     1,
+     1203.4
+    ],
+    [
+     "FS-600",
+     2,
+     1051.7
+    ]
+   ],
+   "cheapest_admissible_day_rate": 430.0,
+   "chemicals_continuous_usd": 660.0,
+   "chemicals_detail": [
+    [
+     "CL-100",
+     12.83,
+     336.0
+    ],
+    [
+     "PD-45",
+     0.078,
+     46.0
+    ],
+    [
+     "PS-330",
+     2.426,
+     139.0
+    ],
+    [
+     "PS-330",
+     1.82,
+     139.0
+    ]
+   ],
+   "cost_bound_usd": 3745.4241,
+   "dual_constraint_labels": [
+    "at least one initial flush displacement (23 25 16 3.3)",
+    "rinse displacements to the conductivity endpoint (relaxed to a real number)",
+    "makeup water balance, one displacement cascaded in, retained turnover charge",
+    "everything displaced is discharged except the volume donated to a cascade",
+    "the passivation charge that cannot meet a local limit is hauled",
+    "unit-hours cover the pumping time",
+    "a rented unit-day is 24 unit-hours",
+    "crew hours cover the crew work",
+    "a crew shift is 12 crew-hours",
+    "CUT: makeup water at the whole-displacement minimum",
+    "CUT: discharge at the whole-displacement minimum, less the largest possible donation"
+   ],
+   "dual_feasible": true,
+   "dual_point": [
+    -7.4101217597,
+    -7.4101217597,
+    0.0,
+    0.0,
+    0.0,
+    -17.9166666667,
+    -17.9166666667,
+    -68.3333333333,
+    -68.3333333333,
+    -0.0062,
+    -0.0094
+   ],
+   "duality_gap": 0.0,
+   "lp_dual_objective_usd": 3085.4241,
+   "max_dual_violation": 0.0,
+   "primal_point": {
+    "ch": 27.7199,
+    "d": 1.0717,
+    "h": 0.0,
+    "nf": 1.0,
+    "nr": 6.0,
+    "s": 43422.4,
+    "sh": 2.31,
+    "uh": 25.7199,
+    "w": 51975.6
+   },
+   "q_best_gpm": 1203.37,
+   "rinse_passes_continuous": 5.6038,
+   "rinse_passes_cut": 6
+  },
+  "C4": {
+   "admissible_configs": [
+    [
+     "FS-1200",
+     1,
+     839.7
+    ],
+    [
+     "FS-600",
+     1,
+     474.7
+    ],
+    [
+     "FS-600",
+     2,
+     736.7
+    ]
+   ],
+   "cheapest_admissible_day_rate": 430.0,
+   "chemicals_continuous_usd": 752.0,
+   "chemicals_detail": [
+    [
+     "CL-100",
+     12.805,
+     336.0
+    ],
+    [
+     "PD-45",
+     0.078,
+     46.0
+    ],
+    [
+     "PS-330",
+     2.422,
+     139.0
+    ],
+    [
+     "PS-330",
+     1.816,
+     139.0
+    ],
+    [
+     "TA-90",
+     0.16,
+     92.0
+    ]
+   ],
+   "cost_bound_usd": 10423.9685,
+   "dual_constraint_labels": [
+    "at least one initial flush displacement (23 25 16 3.3)",
+    "rinse displacements to the conductivity endpoint (relaxed to a real number)",
+    "makeup water balance, one displacement cascaded in, retained turnover charge",
+    "everything displaced is discharged except the volume donated to a cascade",
+    "the passivation charge that cannot meet a local limit is hauled",
+    "the spent solution and rinse exceed an SW-03 local limit (zinc from galvanizing, copper from copper pipe) and are hauled, less the largest possible donation",
+    "unit-hours cover the pumping time",
+    "a rented unit-day is 24 unit-hours",
+    "crew hours cover the crew work",
+    "a crew shift is 12 crew-hours",
+    "CUT: makeup water at the whole-displacement minimum",
+    "CUT: discharge at the whole-displacement minimum, less the largest possible donation"
+   ],
+   "dual_feasible": true,
+   "dual_point": [
+    -10.197373392,
+    -954.914133392,
+    0.0,
+    0.0,
+    0.0,
+    -0.1586,
+    -17.9166666667,
+    -17.9166666667,
+    -68.3333333333,
+    -68.3333333333,
+    -0.0062,
+    -0.0094
+   ],
+   "duality_gap": 0.0,
+   "lp_dual_objective_usd": 9671.9685,
+   "max_dual_violation": 3.375077994860476e-14,
+   "primal_point": {
+    "ch": 26.2335,
+    "d": 1.0931,
+    "h": 41696.2,
+    "nf": 1.0,
+    "nr": 8.0,
+    "s": 5956.6,
+    "sh": 2.1861,
+    "uh": 26.2335,
+    "w": 56189.4
+   },
+   "q_best_gpm": 839.69,
+   "rinse_passes_continuous": 7.7207,
+   "rinse_passes_cut": 8
+  },
+  "C5": {
+   "admissible_configs": [
+    [
+     "FS-1200",
+     1,
+     866.2
+    ],
+    [
+     "FS-600",
+     1,
+     484.7
+    ],
+    [
+     "FS-600",
+     2,
+     760.9
+    ]
+   ],
+   "cheapest_admissible_day_rate": 430.0,
+   "chemicals_continuous_usd": 752.0,
+   "chemicals_detail": [
+    [
+     "CL-100",
+     13.479,
+     336.0
+    ],
+    [
+     "PD-45",
+     0.082,
+     46.0
+    ],
+    [
+     "PS-330",
+     2.549,
+     139.0
+    ],
+    [
+     "PS-330",
+     1.912,
+     139.0
+    ],
+    [
+     "TA-90",
+     0.168,
+     92.0
+    ]
+   ],
+   "cost_bound_usd": 11222.31,
+   "dual_constraint_labels": [
+    "at least one initial flush displacement (23 25 16 3.3)",
+    "rinse displacements to the conductivity endpoint (relaxed to a real number)",
+    "makeup water balance, one displacement cascaded in, retained turnover charge",
+    "everything displaced is discharged except the volume donated to a cascade",
+    "the passivation charge that cannot meet a local limit is hauled",
+    "the spent solution and rinse exceed an SW-03 local limit (zinc from galvanizing, copper from copper pipe) and are hauled, less the largest possible donation",
+    "unit-hours cover the pumping time",
+    "a rented unit-day is 24 unit-hours",
+    "crew hours cover the crew work",
+    "a crew shift is 12 crew-hours",
+    "CUT: makeup water at the whole-displacement minimum",
+    "CUT: discharge at the whole-displacement minimum, less the largest possible donation"
+   ],
+   "dual_feasible": true,
+   "dual_point": [
+    -10.6306340524,
+    -1026.5905140524,
+    0.0,
+    0.0,
+    0.0,
+    -0.1586,
+    -17.9166666667,
+    -17.9166666667,
+    -68.3333333333,
+    -68.3333333333,
+    -0.0062,
+    -0.0094
+   ],
+   "duality_gap": -0.0,
+   "lp_dual_objective_usd": 10470.31,
+   "max_dual_violation": 3.375077994860476e-14,
+   "primal_point": {
+    "ch": 28.2822,
+    "d": 1.0951,
+    "h": 44840.6,
+    "nf": 1.0,
+    "nr": 8.0,
+    "s": 12811.6,
+    "sh": 2.3568,
+    "uh": 26.2822,
+    "w": 66638.0
+   },
+   "q_best_gpm": 866.21,
+   "rinse_passes_continuous": 7.7207,
+   "rinse_passes_cut": 8
+  },
+  "C6": {
+   "admissible_configs": [
+    [
+     "FS-1200",
+     1,
+     800.8
+    ],
+    [
+     "FS-600",
+     1,
+     466.3
+    ],
+    [
+     "FS-600",
+     2,
+     704.8
+    ]
+   ],
+   "cheapest_admissible_day_rate": 430.0,
+   "chemicals_continuous_usd": 800.0,
+   "chemicals_detail": [
+    [
+     "CL-210",
+     11.354,
+     384.0
+    ],
+    [
+     "PD-45",
+     0.052,
+     46.0
+    ],
+    [
+     "PS-330",
+     1.61,
+     139.0
+    ],
+    [
+     "PS-330",
+     1.208,
+     139.0
+    ],
+    [
+     "TA-90",
+     0.106,
+     92.0
+    ]
+   ],
+   "cost_bound_usd": 8493.0109,
+   "dual_constraint_labels": [
+    "at least one initial flush displacement (23 25 16 3.3)",
+    "rinse displacements to the conductivity endpoint (relaxed to a real number)",
+    "makeup water balance, one displacement cascaded in, retained turnover charge",
+    "everything displaced is discharged except the volume donated to a cascade",
+    "the passivation charge that cannot meet a local limit is hauled",
+    "the spent solution and rinse exceed an SW-03 local limit (zinc from galvanizing, copper from copper pipe) and are hauled, less the largest possible donation",
+    "unit-hours cover the pumping time",
+    "a rented unit-day is 24 unit-hours",
+    "crew hours cover the crew work",
+    "a crew shift is 12 crew-hours",
+    "CUT: makeup water at the whole-displacement minimum",
+    "CUT: discharge at the whole-displacement minimum, less the largest possible donation"
+   ],
+   "dual_feasible": true,
+   "dual_point": [
+    -7.5881992296,
+    -678.0062592296,
+    0.0,
+    0.0,
+    0.0,
+    -0.1586,
+    -17.9166666667,
+    -17.9166666667,
+    -68.3333333333,
+    -68.3333333333,
+    -0.0062,
+    -0.0094
+   ],
+   "duality_gap": 0.0,
+   "lp_dual_objective_usd": 7693.0109,
+   "max_dual_violation": 6.217248937900877e-14,
+   "primal_point": {
+    "ch": 27.91,
+    "d": 1.0796,
+    "h": 29589.7,
+    "nf": 1.0,
+    "nr": 8.0,
+    "s": 8454.2,
+    "sh": 2.3258,
+    "uh": 25.91,
+    "w": 43721.0
+   },
+   "q_best_gpm": 800.78,
+   "rinse_passes_continuous": 7.1494,
+   "rinse_passes_cut": 8
+  },
+  "C7": {
+   "admissible_configs": [
+    [
+     "FS-600",
+     1,
+     428.0
+    ]
+   ],
+   "cheapest_admissible_day_rate": 430.0,
+   "chemicals_continuous_usd": 640.0,
+   "chemicals_detail": [
+    [
+     "CL-100",
+     9.054,
+     224.0
+    ],
+    [
+     "PD-45",
+     0.055,
+     46.0
+    ],
+    [
+     "PS-330",
+     1.712,
+     139.0
+    ],
+    [
+     "PS-330",
+     1.284,
+     139.0
+    ],
+    [
+     "TA-90",
+     0.113,
+     92.0
+    ]
+   ],
+   "cost_bound_usd": 8224.0747,
+   "dual_constraint_labels": [
+    "at least one initial flush displacement (23 25 16 3.3)",
+    "rinse displacements to the conductivity endpoint (relaxed to a real number)",
+    "makeup water balance, one displacement cascaded in, retained turnover charge",
+    "everything displaced is discharged except the volume donated to a cascade",
+    "the passivation charge that cannot meet a local limit is hauled",
+    "the spent solution and rinse exceed an SW-03 local limit (zinc from galvanizing, copper from copper pipe) and are hauled, less the largest possible donation",
+    "unit-hours cover the pumping time",
+    "a rented unit-day is 24 unit-hours",
+    "crew hours cover the crew work",
+    "a crew shift is 12 crew-hours",
+    "CUT: makeup water at the whole-displacement minimum",
+    "CUT: discharge at the whole-displacement minimum, less the largest possible donation"
+   ],
+   "dual_feasible": true,
+   "dual_point": [
+    -13.7233862281,
+    -661.7629862281,
+    0.0,
+    0.0,
+    0.0,
+    -0.1586,
+    -17.9166666667,
+    -17.9166666667,
+    -68.3333333333,
+    -68.3333333333,
+    -0.0062,
+    -0.0094
+   ],
+   "duality_gap": 0.0,
+   "lp_dual_objective_usd": 7584.0747,
+   "max_dual_violation": 0.0,
+   "primal_point": {
+    "ch": 28.6671,
+    "d": 1.1111,
+    "h": 28602.0,
+    "nf": 1.0,
+    "nr": 8.0,
+    "s": 8172.0,
+    "sh": 2.3889,
+    "uh": 26.6671,
+    "w": 42810.0
+   },
+   "q_best_gpm": 428.0,
+   "rinse_passes_continuous": 7.7207,
+   "rinse_passes_cut": 8
+  },
+  "C8": {
+   "admissible_configs": [
+    [
+     "FS-1200",
+     1,
+     305.5
+    ],
+    [
+     "FS-600",
+     1,
+     259.7
+    ],
+    [
+     "FS-600",
+     2,
+     280.3
+    ],
+    [
+     "1xFS-1200+1xFS-600",
+     2,
+     280.3
+    ]
+   ],
+   "cheapest_admissible_day_rate": 430.0,
+   "chemicals_continuous_usd": 708.0,
+   "chemicals_detail": [
+    [
+     "CL-210",
+     11.582,
+     384.0
+    ],
+    [
+     "PD-45",
+     0.053,
+     46.0
+    ],
+    [
+     "PS-330",
+     1.643,
+     139.0
+    ],
+    [
+     "PS-330",
+     1.232,
+     139.0
+    ]
+   ],
+   "cost_bound_usd": 8252.2801,
+   "dual_constraint_labels": [
+    "at least one initial flush displacement (23 25 16 3.3)",
+    "rinse displacements to the conductivity endpoint (relaxed to a real number)",
+    "makeup water balance, one displacement cascaded in, retained turnover charge",
+    "everything displaced is discharged except the volume donated to a cascade",
+    "the passivation charge that cannot meet a local limit is hauled",
+    "the spent solution and rinse exceed an SW-03 local limit (zinc from galvanizing, copper from copper pipe) and are hauled, less the largest possible donation",
+    "unit-hours cover the pumping time",
+    "a rented unit-day is 24 unit-hours",
+    "crew hours cover the crew work",
+    "a crew shift is 12 crew-hours",
+    "CUT: makeup water at the whole-displacement minimum",
+    "CUT: discharge at the whole-displacement minimum, less the largest possible donation"
+   ],
+   "dual_feasible": true,
+   "dual_point": [
+    -27.2504846087,
+    -945.6713646087,
+    0.0,
+    0.0,
+    0.0,
+    -0.1586,
+    -17.9166666667,
+    -17.9166666667,
+    -68.3333333333,
+    -68.3333333333,
+    -0.0062,
+    -0.0094
+   ],
+   "duality_gap": 0.0,
+   "lp_dual_objective_usd": 7544.2801,
+   "max_dual_violation": 0.0,
+   "primal_point": {
+    "ch": 27.5276,
+    "d": 1.147,
+    "h": 28954.0,
+    "nf": 1.0,
+    "nr": 6.0,
+    "s": 5790.8,
+    "sh": 2.294,
+    "uh": 27.5276,
+    "w": 40535.6
+   },
+   "q_best_gpm": 305.47,
+   "rinse_passes_continuous": 5.1891,
+   "rinse_passes_cut": 6
+  }
+ },
+ "method": "LP relaxation of the coupled MILP, certified by LP duality; the value reported is the DUAL objective of a dual point re-verified here (weak duality)",
+ "programme_bound_usd": 61451.79
+}

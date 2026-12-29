@@ -1,0 +1,941 @@
+{
+ "storeys": {
+  "Level 1": [
+   0.0,
+   14.0,
+   10.0
+  ],
+  "Level 2": [
+   14.0,
+   14.0,
+   10.0
+  ]
+ },
+ "building": {
+  "x": 240.0,
+  "y": 80.0
+ },
+ "spaces": [
+  {
+   "number": "101",
+   "name": "Staff Duty and Lobby",
+   "storey": "Level 1",
+   "x": 0,
+   "y": 0.0,
+   "w": 30,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "lobby",
+   "lum_type": "L4",
+   "rows": 4,
+   "cols": 5,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "102",
+   "name": "Open Office A",
+   "storey": "Level 1",
+   "x": 30,
+   "y": 0.0,
+   "w": 60,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "open_office",
+   "lum_type": "L1",
+   "rows": 3,
+   "cols": 6,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "140",
+   "name": "Training Room",
+   "storey": "Level 1",
+   "x": 90,
+   "y": 0.0,
+   "w": 35,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "training",
+   "lum_type": "L1",
+   "rows": 5,
+   "cols": 6,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "160",
+   "name": "Break Room",
+   "storey": "Level 1",
+   "x": 125,
+   "y": 0.0,
+   "w": 20,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "break",
+   "lum_type": "L2",
+   "rows": 2,
+   "cols": 5,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "198",
+   "name": "Unit Storage",
+   "storey": "Level 1",
+   "x": 145,
+   "y": 0.0,
+   "w": 50,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "storage",
+   "lum_type": "L5",
+   "rows": 4,
+   "cols": 4,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "120",
+   "name": "Mechanical Room",
+   "storey": "Level 1",
+   "x": 195,
+   "y": 0.0,
+   "w": 45,
+   "d": 36.0,
+   "ceiling": 14.0,
+   "kind": "mechanical",
+   "lum_type": "L5",
+   "rows": 2,
+   "cols": 7,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "103",
+   "name": "Private Office 103",
+   "storey": "Level 1",
+   "x": 0,
+   "y": 44.0,
+   "w": 14,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "office",
+   "lum_type": "L2",
+   "rows": 5,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "104",
+   "name": "Private Office 104",
+   "storey": "Level 1",
+   "x": 14,
+   "y": 44.0,
+   "w": 14,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "office",
+   "lum_type": "L2",
+   "rows": 5,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "105",
+   "name": "Private Office 105",
+   "storey": "Level 1",
+   "x": 28,
+   "y": 44.0,
+   "w": 14,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "office",
+   "lum_type": "L2",
+   "rows": 5,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "116",
+   "name": "Communications Room",
+   "storey": "Level 1",
+   "x": 42,
+   "y": 44.0,
+   "w": 14,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "communications",
+   "lum_type": "L5",
+   "rows": 2,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "118",
+   "name": "Electrical Room",
+   "storey": "Level 1",
+   "x": 56,
+   "y": 44.0,
+   "w": 20,
+   "d": 36.0,
+   "ceiling": 14.0,
+   "kind": "electrical",
+   "lum_type": "L5",
+   "rows": 2,
+   "cols": 4,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "150",
+   "name": "Toilet Room 150",
+   "storey": "Level 1",
+   "x": 76,
+   "y": 44.0,
+   "w": 16,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "toilet",
+   "lum_type": "L4",
+   "rows": 3,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "151",
+   "name": "Toilet Room 151",
+   "storey": "Level 1",
+   "x": 92,
+   "y": 44.0,
+   "w": 16,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "toilet",
+   "lum_type": "L4",
+   "rows": 3,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "190",
+   "name": "Janitor Closet",
+   "storey": "Level 1",
+   "x": 108,
+   "y": 44.0,
+   "w": 8,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "janitor",
+   "lum_type": "L5",
+   "rows": 2,
+   "cols": 1,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "180",
+   "name": "Open Office B",
+   "storey": "Level 1",
+   "x": 116,
+   "y": 44.0,
+   "w": 60,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "open_office",
+   "lum_type": "L1",
+   "rows": 4,
+   "cols": 6,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "130",
+   "name": "Storage 130",
+   "storey": "Level 1",
+   "x": 176,
+   "y": 44.0,
+   "w": 30,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "storage",
+   "lum_type": "L5",
+   "rows": 2,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "195",
+   "name": "Gear Storage",
+   "storey": "Level 1",
+   "x": 206,
+   "y": 44.0,
+   "w": 34,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "storage",
+   "lum_type": "L5",
+   "rows": 2,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "110",
+   "name": "Corridor 110",
+   "storey": "Level 1",
+   "x": 0.0,
+   "y": 36.0,
+   "w": 240.0,
+   "d": 8.0,
+   "ceiling": 10.0,
+   "kind": "corridor",
+   "lum_type": "L4",
+   "rows": 1,
+   "cols": 24,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "201",
+   "name": "Open Office C",
+   "storey": "Level 2",
+   "x": 0,
+   "y": 0.0,
+   "w": 60,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "open_office",
+   "lum_type": "L1",
+   "rows": 4,
+   "cols": 6,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "240",
+   "name": "Training Room 240",
+   "storey": "Level 2",
+   "x": 60,
+   "y": 0.0,
+   "w": 35,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "training",
+   "lum_type": "L1",
+   "rows": 4,
+   "cols": 4,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "260",
+   "name": "Break Room 260",
+   "storey": "Level 2",
+   "x": 95,
+   "y": 0.0,
+   "w": 20,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "break",
+   "lum_type": "L2",
+   "rows": 2,
+   "cols": 5,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "280",
+   "name": "Unit Storage 280",
+   "storey": "Level 2",
+   "x": 115,
+   "y": 0.0,
+   "w": 50,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "storage",
+   "lum_type": "L5",
+   "rows": 4,
+   "cols": 4,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "220",
+   "name": "Conference Room",
+   "storey": "Level 2",
+   "x": 165,
+   "y": 0.0,
+   "w": 30,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "conference",
+   "lum_type": "L3",
+   "rows": 4,
+   "cols": 3,
+   "mounting": "suspended",
+   "drop_ft": 1.5
+  },
+  {
+   "number": "230",
+   "name": "Storage 230",
+   "storey": "Level 2",
+   "x": 195,
+   "y": 0.0,
+   "w": 45,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "storage",
+   "lum_type": "L5",
+   "rows": 2,
+   "cols": 3,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "202",
+   "name": "Private Office 202",
+   "storey": "Level 2",
+   "x": 0,
+   "y": 44.0,
+   "w": 14,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "office",
+   "lum_type": "L2",
+   "rows": 5,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "203",
+   "name": "Private Office 203",
+   "storey": "Level 2",
+   "x": 14,
+   "y": 44.0,
+   "w": 14,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "office",
+   "lum_type": "L2",
+   "rows": 5,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "204",
+   "name": "Private Office 204",
+   "storey": "Level 2",
+   "x": 28,
+   "y": 44.0,
+   "w": 14,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "office",
+   "lum_type": "L2",
+   "rows": 5,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "205",
+   "name": "Private Office 205",
+   "storey": "Level 2",
+   "x": 42,
+   "y": 44.0,
+   "w": 14,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "office",
+   "lum_type": "L2",
+   "rows": 5,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "214",
+   "name": "Electrical Room 214",
+   "storey": "Level 2",
+   "x": 56,
+   "y": 44.0,
+   "w": 20,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "electrical",
+   "lum_type": "L5",
+   "rows": 3,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "250",
+   "name": "Toilet Room 250",
+   "storey": "Level 2",
+   "x": 76,
+   "y": 44.0,
+   "w": 16,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "toilet",
+   "lum_type": "L4",
+   "rows": 3,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "251",
+   "name": "Toilet Room 251",
+   "storey": "Level 2",
+   "x": 92,
+   "y": 44.0,
+   "w": 16,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "toilet",
+   "lum_type": "L4",
+   "rows": 3,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "290",
+   "name": "Janitor Closet 290",
+   "storey": "Level 2",
+   "x": 108,
+   "y": 44.0,
+   "w": 8,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "janitor",
+   "lum_type": "L5",
+   "rows": 2,
+   "cols": 1,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "270",
+   "name": "Open Office D",
+   "storey": "Level 2",
+   "x": 116,
+   "y": 44.0,
+   "w": 60,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "open_office",
+   "lum_type": "L1",
+   "rows": 4,
+   "cols": 6,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "295",
+   "name": "Storage 295",
+   "storey": "Level 2",
+   "x": 176,
+   "y": 44.0,
+   "w": 30,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "storage",
+   "lum_type": "L5",
+   "rows": 2,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "296",
+   "name": "Storage 296",
+   "storey": "Level 2",
+   "x": 206,
+   "y": 44.0,
+   "w": 34,
+   "d": 36.0,
+   "ceiling": 10.0,
+   "kind": "storage",
+   "lum_type": "L5",
+   "rows": 2,
+   "cols": 2,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  },
+  {
+   "number": "210",
+   "name": "Corridor 210",
+   "storey": "Level 2",
+   "x": 0.0,
+   "y": 36.0,
+   "w": 240.0,
+   "d": 8.0,
+   "ceiling": 10.0,
+   "kind": "corridor",
+   "lum_type": "L4",
+   "rows": 1,
+   "cols": 24,
+   "mounting": "recessed",
+   "drop_ft": 0.0
+  }
+ ],
+ "conduit": {
+  "MSB": [
+   4.0,
+   6
+  ],
+  "HM1": [
+   3.0,
+   2
+  ],
+  "H1A": [
+   2.5,
+   1
+  ],
+  "H2A": [
+   2.5,
+   1
+  ],
+  "ATS-E": [
+   2.5,
+   1
+  ],
+  "HE1": [
+   2.5,
+   1
+  ],
+  "ATS-L": [
+   1.5,
+   1
+  ],
+  "T-1A": [
+   3.0,
+   1
+  ],
+  "T-2A": [
+   2.5,
+   1
+  ],
+  "T-C1": [
+   2.0,
+   1
+  ],
+  "T-E1": [
+   1.25,
+   1
+  ],
+  "LP1A": [
+   3.0,
+   2
+  ],
+  "LP2A": [
+   2.5,
+   1
+  ],
+  "LC1": [
+   2.0,
+   1
+  ],
+  "LE1": [
+   1.25,
+   1
+  ],
+  "GEN-ATSL": [
+   1.25,
+   1
+  ],
+  "GEN-ATSE": [
+   2.5,
+   1
+  ]
+ },
+ "feeder_run": {
+  "MSB": [
+   "UTILITY",
+   "MSB"
+  ],
+  "HM1": [
+   "MSB",
+   "HM1"
+  ],
+  "H1A": [
+   "MSB",
+   "H1A"
+  ],
+  "H2A": [
+   "MSB",
+   "H2A"
+  ],
+  "ATS-E": [
+   "MSB",
+   "ATS-E"
+  ],
+  "HE1": [
+   "ATS-E",
+   "HE1"
+  ],
+  "ATS-L": [
+   "MSB",
+   "ATS-L"
+  ],
+  "T-1A": [
+   "H1A",
+   "T-1A"
+  ],
+  "LP1A": [
+   "T-1A",
+   "LP1A"
+  ],
+  "T-2A": [
+   "H2A",
+   "T-2A"
+  ],
+  "LP2A": [
+   "T-2A",
+   "LP2A"
+  ],
+  "T-C1": [
+   "H1A",
+   "T-C1"
+  ],
+  "LC1": [
+   "T-C1",
+   "LC1"
+  ],
+  "T-E1": [
+   "ATS-L",
+   "T-E1"
+  ],
+  "LE1": [
+   "T-E1",
+   "LE1"
+  ],
+  "GEN-ATSL": [
+   "GEN-1",
+   "ATS-L"
+  ],
+  "GEN-ATSE": [
+   "GEN-1",
+   "ATS-E"
+  ]
+ },
+ "route_length_ft": {
+  "MSB": 251.5,
+  "HM1": 195.0,
+  "H1A": 12.0,
+  "H2A": 91.0,
+  "ATS-E": 20.5,
+  "HE1": 16.5,
+  "ATS-L": 26.5,
+  "T-1A": 23.5,
+  "LP1A": 12.0,
+  "T-2A": 19.5,
+  "LP2A": 12.0,
+  "T-C1": 55.5,
+  "LC1": 12.0,
+  "T-E1": 21.0,
+  "LE1": 10.0,
+  "GEN-ATSL": 219.0,
+  "GEN-ATSE": 225.0
+ },
+ "utility": {
+  "letter": "UP-4410 Rev 2",
+  "primary_kv": 12.47,
+  "fault_mva": 250.0,
+  "xr": 12.0,
+  "xfmr_kva": 1000.0,
+  "xfmr_z_pct": 5.75,
+  "xfmr_xr": 6.5,
+  "secondary": "480Y/277"
+ },
+ "buses": [
+  {
+   "tag": "MSB",
+   "kind": "switchboard",
+   "volts": 480,
+   "fed_from": null,
+   "xfmr": null,
+   "bus_a": 2000,
+   "main_a": 1600,
+   "motors_fla": 0.0,
+   "area": "Electrical Room 118",
+   "emergency": false
+  },
+  {
+   "tag": "HM1",
+   "kind": "panelboard",
+   "volts": 480,
+   "fed_from": "MSB",
+   "xfmr": null,
+   "bus_a": 400,
+   "main_a": 400,
+   "motors_fla": 182.0,
+   "area": "Mechanical Room 120",
+   "emergency": false
+  },
+  {
+   "tag": "H1A",
+   "kind": "panelboard",
+   "volts": 480,
+   "fed_from": "MSB",
+   "xfmr": null,
+   "bus_a": 225,
+   "main_a": null,
+   "motors_fla": 0.0,
+   "area": "Electrical Room 118",
+   "emergency": false
+  },
+  {
+   "tag": "H2A",
+   "kind": "panelboard",
+   "volts": 480,
+   "fed_from": "MSB",
+   "xfmr": null,
+   "bus_a": 225,
+   "main_a": null,
+   "motors_fla": 0.0,
+   "area": "Electrical Room 214",
+   "emergency": false
+  },
+  {
+   "tag": "ATS-E",
+   "kind": "ats",
+   "volts": 480,
+   "fed_from": "MSB",
+   "xfmr": null,
+   "bus_a": 260,
+   "main_a": null,
+   "motors_fla": 0.0,
+   "area": "Electrical Room 118",
+   "emergency": false
+  },
+  {
+   "tag": "HE1",
+   "kind": "panelboard",
+   "volts": 480,
+   "fed_from": "ATS-E",
+   "xfmr": null,
+   "bus_a": 225,
+   "main_a": null,
+   "motors_fla": 77.6,
+   "area": "Electrical Room 118",
+   "emergency": false
+  },
+  {
+   "tag": "ATS-L",
+   "kind": "ats",
+   "volts": 480,
+   "fed_from": "MSB",
+   "xfmr": null,
+   "bus_a": 100,
+   "main_a": null,
+   "motors_fla": 0.0,
+   "area": "Electrical Room 118",
+   "emergency": true
+  },
+  {
+   "tag": "LP1A",
+   "kind": "panelboard",
+   "volts": 208,
+   "fed_from": "H1A",
+   "xfmr": {
+    "tag": "T-1A",
+    "kva": 112.5,
+    "z_pct": 4.2,
+    "xr": 2.0
+   },
+   "bus_a": 400,
+   "main_a": 400,
+   "motors_fla": 0.0,
+   "area": "Electrical Room 118",
+   "emergency": false
+  },
+  {
+   "tag": "LP2A",
+   "kind": "panelboard",
+   "volts": 208,
+   "fed_from": "H2A",
+   "xfmr": {
+    "tag": "T-2A",
+    "kva": 75.0,
+    "z_pct": 4.0,
+    "xr": 1.8
+   },
+   "bus_a": 225,
+   "main_a": 225,
+   "motors_fla": 0.0,
+   "area": "Electrical Room 214",
+   "emergency": false
+  },
+  {
+   "tag": "LC1",
+   "kind": "panelboard",
+   "volts": 208,
+   "fed_from": "H1A",
+   "xfmr": {
+    "tag": "T-C1",
+    "kva": 45.0,
+    "z_pct": 3.6,
+    "xr": 1.5,
+    "k_factor": 13
+   },
+   "bus_a": 225,
+   "main_a": 150,
+   "motors_fla": 0.0,
+   "area": "Communications Room 116",
+   "emergency": false
+  },
+  {
+   "tag": "LE1",
+   "kind": "panelboard",
+   "volts": 208,
+   "fed_from": "ATS-L",
+   "xfmr": {
+    "tag": "T-E1",
+    "kva": 45.0,
+    "z_pct": 3.6,
+    "xr": 1.5
+   },
+   "bus_a": 225,
+   "main_a": 150,
+   "motors_fla": 0.0,
+   "area": "Electrical Room 118",
+   "emergency": true
+  }
+ ],
+ "std_sccr": {
+  "480": [
+   14,
+   18,
+   22,
+   25,
+   35,
+   42,
+   50,
+   65,
+   85,
+   100
+  ],
+  "208": [
+   10,
+   22,
+   25,
+   42,
+   65
+  ]
+ }
+}

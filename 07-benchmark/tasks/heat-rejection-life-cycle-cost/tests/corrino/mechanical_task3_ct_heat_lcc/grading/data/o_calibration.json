@@ -1,0 +1,47 @@
+{
+ "ANNEX": {
+  "O_base": 0.0,
+  "O_best_known": 0.6958635619540083,
+  "O_gold": 0.6958635619540083,
+  "O_max_anchor": 0.7028221975735485,
+  "O_naive": 0.0,
+  "gamma": 1.0,
+  "gold_ns": 315354.54546207096,
+  "lcc_lb": 7440612.084231118,
+  "naive_G": 1,
+  "naive_baseline": "rule_of_thumb_feasible",
+  "naive_ns": -190080.49431902077,
+  "note": "O_max = best demonstrated feasible credit x 1.01 buffer; O_base = the credit of the strongest NAMED naive feasible design x 1/1.01 buffer. O' = clip((O - O_base)/(O_max - O_base), 0, 1) ** gamma is reported only and never enters the score; raw O stays in the metrics.",
+  "ns_star": 453184.4498029826
+ },
+ "CUP": {
+  "O_base": 0.2619421994891722,
+  "O_best_known": 0.6605029021948724,
+  "O_gold": 0.6605029021948724,
+  "O_max_anchor": 0.6671079312168211,
+  "O_naive": 0.2645616214840639,
+  "gamma": 1.0,
+  "gold_ns": 243537.83230826817,
+  "lcc_lb": 5521153.316557374,
+  "naive_G": 1,
+  "naive_baseline": "rule_of_thumb_feasible",
+  "naive_ns": 97548.04043113813,
+  "note": "O_max = best demonstrated feasible credit x 1.01 buffer; O_base = the credit of the strongest NAMED naive feasible design x 1/1.01 buffer. O' = clip((O - O_base)/(O_max - O_base), 0, 1) ** gamma is reported only and never enters the score; raw O stays in the metrics.",
+  "ns_star": 368715.76415332034
+ },
+ "LAB": {
+  "O_base": 0.33462814197771484,
+  "O_best_known": 0.6978847699181528,
+  "O_gold": 0.6978847699181528,
+  "O_max_anchor": 0.7048636176173344,
+  "O_naive": 0.337974423397492,
+  "gamma": 1.0,
+  "gold_ns": 407334.9788767239,
+  "lcc_lb": 7482122.373126177,
+  "naive_G": 1,
+  "naive_baseline": "rule_of_thumb_feasible",
+  "naive_ns": 197265.8102735728,
+  "note": "O_max = best demonstrated feasible credit x 1.01 buffer; O_base = the credit of the strongest NAMED naive feasible design x 1/1.01 buffer. O' = clip((O - O_base)/(O_max - O_base), 0, 1) ** gamma is reported only and never enters the score; raw O stays in the metrics.",
+  "ns_star": 583670.8242314784
+ }
+}

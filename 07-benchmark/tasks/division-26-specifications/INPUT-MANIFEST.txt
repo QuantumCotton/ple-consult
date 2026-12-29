@@ -1,0 +1,126 @@
+# Input files in this task world. Not included here (too large); any file is available from Chris on request. The set lives in the public gated dataset google/physical-engineerings-last-exam on Hugging Face.
+
+      6244  filesystem/final_batch4__electrical_task8_electrical_specs__blind/00_contract/65pct_Design_Review_Comments_Electrical.xlsx
+     37579  filesystem/final_batch4__electrical_task8_electrical_specs__blind/00_contract/DD-03_Design_Directive_Service_Transformer.docx
+     42181  filesystem/final_batch4__electrical_task8_electrical_specs__blind/00_contract/SOW_W912XX-27-C-0418_AE_Scope_of_Work_Electrical.docx
+      6047  filesystem/final_batch4__electrical_task8_electrical_specs__blind/00_contract/Transmittal_Log_Building_4410.xlsx
+     11818  filesystem/final_batch4__electrical_task8_electrical_specs__blind/01_owner/IES-26_Fort_Calder_Installation_Electrical_Design_Standard_Rev4.pdf
+     38607  filesystem/final_batch4__electrical_task8_electrical_specs__blind/01_owner/OPR_Building_4410_RevB.docx
+     38301  filesystem/final_batch4__electrical_task8_electrical_specs__blind/01_owner/_superseded/OPR_Building_4410_RevA.docx
+   1723379  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/TM_5-811-6_Electric_Power_Plant_Design_1984.pdf
+    679283  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/UFC_1-200-01_DoD_Building_Code_2022_C4.pdf
+   1305425  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/UFC_3-501-01_Electrical_Engineering_2024.pdf
+    494898  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/UFC_3-520-01_Interior_Electrical_Systems_2025_C1.pdf
+   1604616  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/UFC_3-550-01_Exterior_Electrical_Power_Distribution_2016_C3.pdf
+   1323635  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/UFC_4-010-01_Antiterrorism_2018_C3.pdf
+    418355  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/UFS_1-300-02_UFGS_Format_Standard_2025.pdf
+   2593832  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/_other_agencies/VA_PG-18-10_Lighting_Design_Manual_2022.pdf
+    120165  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/federal/10CFR431_SubpartK_Distribution_Transformers_eCFR_2026-09-09.xml
+     60970  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/federal/10CFR433_Federal_Commercial_Buildings_eCFR_2026-09-09.xml
+    354956  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/federal/10CFR434_Energy_Code_New_Federal_Commercial_Buildings_eCFR_2026-09-17.xml
+     72315  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/federal/10CFR435_Energy_Efficiency_Standards_New_Federal_Low-Rise_Residential_eCFR_2026-09-17.xml
+    286497  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/federal/29CFR1910_SubpartS_Electrical_eCFR_2026-09-09.xml
+      6939  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/federal/48CFR11.002_Policy_Describing_Agency_Needs_eCFR_2026-09-01.xml
+      1056  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/federal/48CFR36.202_Specifications_Construction_eCFR_2026-09-01.xml
+      2235  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/federal/48CFR52.211-6_Brand_Name_or_Equal_eCFR_2026-09-01.xml
+     16541  filesystem/final_batch4__electrical_task8_electrical_specs__blind/10_criteria/federal/48CFR52.225-9_Buy_American_Construction_eCFR_2026-09-01.xml
+    182271  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS 33 71 02.pdf
+     90736  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 05 13.pdf
+     75319  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 05 19.00 10.pdf
+     69064  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 05 33.pdf
+     60461  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 05 48.pdf
+     39360  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 05 73.pdf
+     24675  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 08 00.pdf
+    128116  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 12 19.pdf
+    106301  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 12 21.pdf
+    251640  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 20 00.pdf
+    178667  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 22 00.00 10.pdf
+    121766  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 23 00.pdf
+    105609  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 24 13.pdf
+    173987  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 28 00.00 10.pdf
+     61459  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 29 23.pdf
+    390568  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 32 15.pdf
+     89456  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 36 23.pdf
+    653774  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 41 00.pdf
+    140380  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 51 00.pdf
+    123588  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_PDF/UFGS 26 56 00.pdf
+     77999  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 05 13.SEC
+     63401  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 05 19.00 10.SEC
+     56149  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 05 33.SEC
+     46849  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 05 48.SEC
+     30910  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 05 73.SEC
+     16071  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 08 00.SEC
+    193191  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 11 13.00 20.SEC
+    227727  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 11 14.00 10.SEC
+    136406  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 11 16.SEC
+    115508  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 12 19.SEC
+     91097  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 12 21.SEC
+     40100  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 13 00.SEC
+     37258  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 13 01.SEC
+     50324  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 13 02.SEC
+    107662  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 13 13.SEC
+    107123  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 13 14.SEC
+     96792  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 13 32.SEC
+    208299  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 20 00.SEC
+    164085  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 22 00.00 10.SEC
+    101927  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 23 00.SEC
+     89054  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 24 13.SEC
+     45110  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 27 13.10 30.SEC
+     95789  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 27 14.00 20.SEC
+     68165  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 27 29.SEC
+    162026  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 28 00.00 10.SEC
+     63927  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 29 01.00 10.SEC
+     80419  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 29 02.00 10.SEC
+     50706  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 29 23.SEC
+    134697  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 31 00.SEC
+    374435  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 32 15.SEC
+    166110  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 33 53.SEC
+    147892  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 35 43.SEC
+    125392  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 35 44.SEC
+     74102  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 36 23.SEC
+    364077  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 37 13.SEC
+     38661  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 41 00.SEC
+    209678  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 42 13.SEC
+    152563  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 42 15.SEC
+    222318  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 42 17.SEC
+    125749  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 42 19.00 10.SEC
+    123142  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 51 00.SEC
+     90402  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 55 53.SEC
+     17195  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 55 80.SEC
+    109387  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 56 00.SEC
+    177289  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact/26 56 20.SEC
+     33725  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/_reference_other_agencies/VA_PG-18-1/VA_260526_Grounding_and_Bonding.docx
+     31599  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/_reference_other_agencies/VA_PG-18-1/VA_262200_Low-Voltage_Transformers.docx
+     30386  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/_reference_other_agencies/VA_PG-18-1/VA_262416_Panelboards.docx
+     57503  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/_reference_other_agencies/VA_PG-18-1/VA_263213_Engine_Generators.docx
+     28523  filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/_reference_other_agencies/VA_PG-18-1/VA_264313_Surge_Protective_Devices.docx
+      7891  filesystem/final_batch4__electrical_task8_electrical_specs__blind/30_drawings/A-601_Room_Finish_Schedule.xlsx
+      7549  filesystem/final_batch4__electrical_task8_electrical_specs__blind/30_drawings/E-501_Luminaire_Schedule_RevC.xlsx
+     73122  filesystem/final_batch4__electrical_task8_electrical_specs__blind/30_drawings/E-601_Power_One-Line_Diagram_RevC.dxf
+     23676  filesystem/final_batch4__electrical_task8_electrical_specs__blind/30_drawings/E-701_Panelboard_Schedules_RevC.xlsx
+      2733  filesystem/final_batch4__electrical_task8_electrical_specs__blind/30_drawings/G-001_Code_Analysis_Sheet.pdf
+      2670  filesystem/final_batch4__electrical_task8_electrical_specs__blind/30_drawings/S-001_Structural_General_Notes.pdf
+     70129  filesystem/final_batch4__electrical_task8_electrical_specs__blind/30_drawings/_superseded/E-601_Power_One-Line_Diagram_RevB.dxf
+      3872  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/CDS-7_Copper_Conductor_Data_Sheet.pdf
+   1137553  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/DOE_CCMS_Distribution_Transformers_Low-Voltage_Dry-Type.csv
+      3835  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/GEN-1_Engine-Generator_Data_Sheet.pdf
+      3004  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/RDS-1_Raceway_Data_Sheet.pdf
+      1044  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/photometrics/L1.ies
+       783  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/photometrics/L2.ies
+      1051  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/photometrics/L3.ies
+       773  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/photometrics/L4.ies
+      1042  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/photometrics/L5.ies
+      1863  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/photometrics/P1.ies
+      2272  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/photometrics/README_photometric_files.txt
+      1757  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/photometrics/W1.ies
+      8661  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_studies/FDB-01_Feeder_Design_Basis_Rev1.pdf
+      7036  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_studies/GLC-01_Generator_Load_Calculation.xlsx
+      4949  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_studies/GSB-01_Generator_Step-Load_Basis_Rev1.pdf
+      8525  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_studies/M-601_Mechanical_Equipment_Schedule.xlsx
+      9200  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_studies/PCB-01_Photometric_Calculation_Basis_Rev1.pdf
+      4998  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_studies/SCB-01_Short-Circuit_Study_Basis_Rev1.pdf
+      2651  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_studies/UP-4410_Utility_Service_Letter_Rev1.pdf
+      2666  filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_studies/UP-4410_Utility_Service_Letter_Rev2.pdf
+    274240  filesystem/final_batch4__electrical_task8_electrical_specs__blind/50_bim/BLDG4410-E_RevC.ifc
+         0  filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/.keep
+      6858  filesystem/final_batch4__electrical_task8_electrical_specs__blind/task.md

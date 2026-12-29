@@ -1,0 +1,11 @@
+{
+ "note": "the graded items per split; MECH_COOLING_TOWER_SPLIT=dev grades the dev list, unset grades the held-out list. The same lists live in instance.json[\"splits\"], which is what grader.py reads.",
+ "split_env": "MECH_COOLING_TOWER_SPLIT",
+ "dev": [
+  "CUP"
+ ],
+ "heldout": [
+  "ANNEX",
+  "LAB"
+ ]
+}

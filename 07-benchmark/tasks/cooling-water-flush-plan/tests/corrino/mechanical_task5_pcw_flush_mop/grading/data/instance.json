@@ -1,0 +1,1407 @@
+{
+ "chemicals": {
+  "CL-100": {
+   "active_pct": 22.0,
+   "dose_gal_per_kgal": 1.5,
+   "lead_days": 10,
+   "name": "alkaline pre-operational cleaner",
+   "pack": "5 gal pail",
+   "pack_qty": 5.0,
+   "ph": 10.4,
+   "role": "cleaner",
+   "unit": "gal",
+   "usd": 112.0
+  },
+  "CL-210": {
+   "active_pct": 18.0,
+   "dose_gal_per_kgal": 2.0,
+   "lead_days": 14,
+   "name": "neutral-pH cleaner for galvanized and aluminium systems",
+   "pack": "5 gal pail",
+   "pack_qty": 5.0,
+   "ph": 8.2,
+   "role": "cleaner",
+   "unit": "gal",
+   "usd": 128.0
+  },
+  "MO-500": {
+   "active_pct": 10.0,
+   "density_lb_per_gal": 10.9,
+   "lead_days": 21,
+   "name": "sodium molybdate liquid inhibitor",
+   "pack": "5 gal pail",
+   "pack_qty": 5.0,
+   "role": "inhibitor",
+   "species": "Mo",
+   "unit": "gal",
+   "usd": 172.0
+  },
+  "NB-700": {
+   "active_pct": 68.0,
+   "density_lb_per_gal": 0.0,
+   "lead_days": 10,
+   "name": "nitrite-borax-azole blend (68 % sodium nitrite)",
+   "pack": "50 lb bag",
+   "pack_qty": 50.0,
+   "role": "inhibitor",
+   "species": "NO2",
+   "unit": "lb",
+   "usd": 148.0
+  },
+  "PD-45": {
+   "active_pct": 40.0,
+   "density_lb_per_gal": 9.1,
+   "lead_days": 7,
+   "name": "polyacrylate dispersant",
+   "pack": "1 gal bottle",
+   "pack_qty": 1.0,
+   "role": "dispersant",
+   "species": "polymer",
+   "unit": "gal",
+   "usd": 46.0
+  },
+  "PS-330": {
+   "active_pct": 12.0,
+   "density_lb_per_gal": 9.8,
+   "lead_days": 18,
+   "name": "polysilicate liquid inhibitor",
+   "pack": "5 gal pail",
+   "pack_qty": 5.0,
+   "role": "inhibitor",
+   "species": "SiO2",
+   "unit": "gal",
+   "usd": 139.0
+  },
+  "SA-100": {
+   "active_pct": 99.0,
+   "density_lb_per_gal": 0.0,
+   "lead_days": 5,
+   "name": "soda ash (sodium carbonate)",
+   "pack": "50 lb bag",
+   "pack_qty": 50.0,
+   "role": "ph_adjust",
+   "species": "Na2CO3",
+   "unit": "lb",
+   "usd": 62.0
+  },
+  "TA-90": {
+   "active_pct": 50.0,
+   "density_lb_per_gal": 8.9,
+   "lead_days": 12,
+   "name": "tolyltriazole solution",
+   "pack": "1 gal bottle",
+   "pack_qty": 1.0,
+   "role": "azole",
+   "species": "TTA",
+   "unit": "gal",
+   "usd": 92.0
+  }
+ },
+ "circuits": {
+  "C1": {
+   "admissible_programs": [
+    "molybdate-azole",
+    "polysilicate-azole"
+   ],
+   "clean_ph_hi": 11.0,
+   "clean_ph_lo": 9.0,
+   "cleaner": "CL-100",
+   "design_temp_f": 95.0,
+   "equipment": [
+    {
+     "bypassable": false,
+     "description": "Primary PCW pump set and air separator, 3 x 50 %",
+     "dp_ft_at_rated": 0.0,
+     "holdup_gal": 2400.0,
+     "max_dp_ft": 40.0,
+     "max_particle_um": 800,
+     "max_temp_f": 200.0,
+     "metals": [
+      "carbon steel"
+     ],
+     "pressure_rating_psig": 300.0,
+     "rated_gpm": 1200.0,
+     "tag": "PMP-101"
+    },
+    {
+     "bypassable": false,
+     "description": "Buffer tank, PCW primary",
+     "dp_ft_at_rated": 0.0,
+     "holdup_gal": 5000.0,
+     "max_dp_ft": 15.0,
+     "max_particle_um": 800,
+     "max_temp_f": 200.0,
+     "metals": [
+      "carbon steel"
+     ],
+     "pressure_rating_psig": 300.0,
+     "rated_gpm": 1200.0,
+     "tag": "BT-101"
+    }
+   ],
+   "eta": 0.62,
+   "flush_volume_gal": 32983.4,
+   "governing_segment": "1044",
+   "has_aluminium": false,
+   "has_copper": false,
+   "has_copper_pipe": false,
+   "has_galvanized": false,
+   "holdup_gal": 7400.0,
+   "hydro_tested": true,
+   "id": "C1",
+   "largest_id_in": 11.938,
+   "location": "MER-1",
+   "manifold_class": "single",
+   "metals": [
+    "carbon steel"
+   ],
+   "min_component_rating_psi": 150.0,
+   "min_flow_gpm": 1181.423703250983,
+   "name": "PCW primary header and pump gallery",
+   "passivation": "molybdate",
+   "pipe_volume_gal": 25583.4,
+   "power_kw_available": 150.0,
+   "program": "molybdate-azole",
+   "rinse_min_passes": 6,
+   "segments": [
+    {
+     "area_ft2": 0.7773033481433143,
+     "id_in": 11.938,
+     "is_main": true,
+     "ld_sum": 260,
+     "legs": 1,
+     "length_ft": 1830.0,
+     "line": "1041",
+     "material": "CS",
+     "nps": 12,
+     "share": 1.0,
+     "sheet": "M-PID-101",
+     "volume_gal": 10640.77741012591
+    },
+    {
+     "area_ft2": 0.7773033481433143,
+     "id_in": 11.938,
+     "is_main": true,
+     "ld_sum": 220,
+     "legs": 1,
+     "length_ft": 1620.0,
+     "line": "1042",
+     "material": "CS",
+     "nps": 12,
+     "share": 1.0,
+     "sheet": "M-PID-101",
+     "volume_gal": 9419.704592570477
+    },
+    {
+     "area_ft2": 0.20062682470137855,
+     "id_in": 6.065,
+     "is_main": false,
+     "ld_sum": 210,
+     "legs": 4,
+     "length_ft": 480.0,
+     "line": "1043",
+     "material": "CS",
+     "nps": 6,
+     "share": 0.25,
+     "sheet": "M-PID-101",
+     "volume_gal": 2881.5221262495966
+    },
+    {
+     "area_ft2": 0.20062682470137855,
+     "id_in": 6.065,
+     "is_main": false,
+     "ld_sum": 190,
+     "legs": 4,
+     "length_ft": 440.0,
+     "line": "1044",
+     "material": "CS",
+     "nps": 6,
+     "share": 0.25,
+     "sheet": "M-PID-101",
+     "volume_gal": 2641.3952823954637
+    }
+   ],
+   "spec_velocity_floor_fps": 2.0,
+   "spent_conductivity_us": 2600.0,
+   "spent_ph": 8.4,
+   "static_lift_ft": 26.0,
+   "system_volume_gal": 32983.4,
+   "velocity_class": "general",
+   "velocity_floor_fps": 3.28,
+   "volume_gal": 32983.4
+  },
+  "C2": {
+   "admissible_programs": [
+    "molybdate-azole",
+    "polysilicate-azole"
+   ],
+   "clean_ph_hi": 11.0,
+   "clean_ph_lo": 9.0,
+   "cleaner": "CL-100",
+   "design_temp_f": 95.0,
+   "equipment": [
+    {
+     "bypassable": true,
+     "description": "Plate-and-frame heat exchanger, PHE-450, 2 units",
+     "dp_ft_at_rated": 46.0,
+     "holdup_gal": 2350.0,
+     "max_dp_ft": 58.0,
+     "max_particle_um": 500,
+     "max_temp_f": 185.0,
+     "metals": [
+      "stainless steel",
+      "nitrile"
+     ],
+     "pressure_rating_psig": 230.0,
+     "rated_gpm": 610.0,
+     "tag": "HX-201A"
+    }
+   ],
+   "eta": 0.62,
+   "flush_volume_gal": 5596.0,
+   "governing_segment": "2012",
+   "has_aluminium": false,
+   "has_copper": false,
+   "has_copper_pipe": false,
+   "has_galvanized": false,
+   "holdup_gal": 2350.0,
+   "hydro_tested": true,
+   "id": "C2",
+   "largest_id_in": 7.981,
+   "location": "MER-1",
+   "manifold_class": "single",
+   "metals": [
+    "carbon steel",
+    "nitrile",
+    "stainless steel"
+   ],
+   "min_component_rating_psi": 150.0,
+   "min_flow_gpm": 623.7130737845907,
+   "name": "PCW heat exchanger bay A",
+   "passivation": "molybdate",
+   "pipe_volume_gal": 5596.0,
+   "power_kw_available": 150.0,
+   "program": "molybdate-azole",
+   "rinse_min_passes": 6,
+   "segments": [
+    {
+     "area_ft2": 0.3474097565590337,
+     "id_in": 7.981,
+     "is_main": true,
+     "ld_sum": 240,
+     "legs": 1,
+     "length_ft": 900.0,
+     "line": "2011",
+     "material": "CS",
+     "nps": 8,
+     "share": 1.0,
+     "sheet": "M-PID-102",
+     "volume_gal": 2338.924756252704
+    },
+    {
+     "area_ft2": 0.3474097565590337,
+     "id_in": 7.981,
+     "is_main": true,
+     "ld_sum": 220,
+     "legs": 1,
+     "length_ft": 780.0,
+     "line": "2012",
+     "material": "CS",
+     "nps": 8,
+     "share": 1.0,
+     "sheet": "M-PID-102",
+     "volume_gal": 2027.0681220856768
+    },
+    {
+     "area_ft2": 0.08840461362155762,
+     "id_in": 4.026,
+     "is_main": false,
+     "ld_sum": 300,
+     "legs": 3,
+     "length_ft": 620.0,
+     "line": "2013",
+     "material": "CS",
+     "nps": 4,
+     "share": 0.3333333333333333,
+     "sheet": "M-PID-102",
+     "volume_gal": 1230.0410489037204
+    }
+   ],
+   "spec_velocity_floor_fps": 4.0,
+   "spent_conductivity_us": 2600.0,
+   "spent_ph": 8.4,
+   "static_lift_ft": 22.0,
+   "system_volume_gal": 7946.0,
+   "velocity_class": "hx",
+   "velocity_floor_fps": 4.0,
+   "volume_gal": 7946.0
+  },
+  "C3": {
+   "admissible_programs": [
+    "molybdate-azole",
+    "polysilicate-azole"
+   ],
+   "clean_ph_hi": 11.0,
+   "clean_ph_lo": 9.0,
+   "cleaner": "CL-100",
+   "design_temp_f": 95.0,
+   "equipment": [
+    {
+     "bypassable": true,
+     "description": "Plate-and-frame heat exchanger, PHE-450, 2 units",
+     "dp_ft_at_rated": 46.0,
+     "holdup_gal": 2350.0,
+     "max_dp_ft": 58.0,
+     "max_particle_um": 500,
+     "max_temp_f": 185.0,
+     "metals": [
+      "stainless steel",
+      "nitrile"
+     ],
+     "pressure_rating_psig": 230.0,
+     "rated_gpm": 610.0,
+     "tag": "HX-201B"
+    }
+   ],
+   "eta": 0.62,
+   "flush_volume_gal": 6203.2,
+   "governing_segment": "2023",
+   "has_aluminium": false,
+   "has_copper": false,
+   "has_copper_pipe": false,
+   "has_galvanized": false,
+   "holdup_gal": 2350.0,
+   "hydro_tested": false,
+   "id": "C3",
+   "largest_id_in": 7.981,
+   "location": "MER-2",
+   "manifold_class": "single",
+   "metals": [
+    "carbon steel",
+    "nitrile",
+    "stainless steel"
+   ],
+   "min_component_rating_psi": 150.0,
+   "min_flow_gpm": 720.3803068603555,
+   "name": "PCW heat exchanger bay B",
+   "passivation": "molybdate",
+   "pipe_volume_gal": 6203.2,
+   "power_kw_available": 95.0,
+   "program": "molybdate-azole",
+   "rinse_min_passes": 6,
+   "segments": [
+    {
+     "area_ft2": 0.3474097565590337,
+     "id_in": 7.981,
+     "is_main": true,
+     "ld_sum": 235,
+     "legs": 1,
+     "length_ft": 840.0,
+     "line": "2021",
+     "material": "CS",
+     "nps": 8,
+     "share": 1.0,
+     "sheet": "M-PID-102",
+     "volume_gal": 2182.99643916919
+    },
+    {
+     "area_ft2": 0.3474097565590337,
+     "id_in": 7.981,
+     "is_main": true,
+     "ld_sum": 215,
+     "legs": 1,
+     "length_ft": 750.0,
+     "line": "2022",
+     "material": "CS",
+     "nps": 8,
+     "share": 1.0,
+     "sheet": "M-PID-102",
+     "volume_gal": 1949.10396354392
+    },
+    {
+     "area_ft2": 0.20062682470137855,
+     "id_in": 6.065,
+     "is_main": false,
+     "ld_sum": 260,
+     "legs": 2,
+     "length_ft": 690.0,
+     "line": "2023",
+     "material": "CS",
+     "nps": 6,
+     "share": 0.5,
+     "sheet": "M-PID-102",
+     "volume_gal": 2071.094028241898
+    }
+   ],
+   "spec_velocity_floor_fps": 4.0,
+   "spent_conductivity_us": 2600.0,
+   "spent_ph": 8.4,
+   "static_lift_ft": 22.0,
+   "system_volume_gal": 8553.2,
+   "velocity_class": "hx",
+   "velocity_floor_fps": 4.0,
+   "volume_gal": 8553.2
+  },
+  "C4": {
+   "admissible_programs": [
+    "molybdate-azole",
+    "polysilicate-azole"
+   ],
+   "clean_ph_hi": 11.0,
+   "clean_ph_lo": 9.0,
+   "cleaner": "CL-100",
+   "design_temp_f": 95.0,
+   "equipment": [
+    {
+     "bypassable": true,
+     "description": "Coolant distribution unit, liquid-to-liquid, 4 units",
+     "dp_ft_at_rated": 38.0,
+     "holdup_gal": 1550.0,
+     "max_dp_ft": 48.0,
+     "max_particle_um": 300,
+     "max_temp_f": 160.0,
+     "metals": [
+      "stainless steel",
+      "copper"
+     ],
+     "pressure_rating_psig": 300.0,
+     "rated_gpm": 380.0,
+     "tag": "CDU-301"
+    },
+    {
+     "bypassable": true,
+     "description": "Cold-plate manifold bank, rack rows N1-N6",
+     "dp_ft_at_rated": 52.0,
+     "holdup_gal": 1030.0,
+     "max_dp_ft": 65.0,
+     "max_particle_um": 50,
+     "max_temp_f": 140.0,
+     "metals": [
+      "copper"
+     ],
+     "pressure_rating_psig": 300.0,
+     "rated_gpm": 380.0,
+     "tag": "CP-311"
+    }
+   ],
+   "eta": 0.45,
+   "flush_volume_gal": 5956.6,
+   "governing_segment": "4022",
+   "has_aluminium": false,
+   "has_copper": true,
+   "has_copper_pipe": true,
+   "has_galvanized": false,
+   "holdup_gal": 2580.0,
+   "hydro_tested": true,
+   "id": "C4",
+   "largest_id_in": 6.065,
+   "location": "L3-N",
+   "manifold_class": "manifold",
+   "metals": [
+    "carbon steel",
+    "copper",
+    "stainless steel"
+   ],
+   "min_component_rating_psi": 150.0,
+   "min_flow_gpm": 360.19015343017776,
+   "name": "PCW CDU distribution north",
+   "passivation": "molybdate",
+   "pipe_volume_gal": 5956.6,
+   "power_kw_available": 90.0,
+   "program": "molybdate-azole",
+   "rinse_min_passes": 8,
+   "segments": [
+    {
+     "area_ft2": 0.20062682470137855,
+     "id_in": 6.065,
+     "is_main": true,
+     "ld_sum": 240,
+     "legs": 1,
+     "length_ft": 960.0,
+     "line": "4021",
+     "material": "CS",
+     "nps": 6,
+     "share": 1.0,
+     "sheet": "M-PID-103",
+     "volume_gal": 1440.7610631247983
+    },
+    {
+     "area_ft2": 0.20062682470137855,
+     "id_in": 6.065,
+     "is_main": true,
+     "ld_sum": 220,
+     "legs": 1,
+     "length_ft": 880.0,
+     "line": "4022",
+     "material": "CS",
+     "nps": 6,
+     "share": 1.0,
+     "sheet": "M-PID-103",
+     "volume_gal": 1320.6976411977319
+    },
+    {
+     "area_ft2": 0.08840461362155762,
+     "id_in": 4.026,
+     "is_main": false,
+     "ld_sum": 330,
+     "legs": 2,
+     "length_ft": 1260.0,
+     "line": "4023",
+     "material": "CS",
+     "nps": 4,
+     "share": 0.5,
+     "sheet": "M-PID-103",
+     "volume_gal": 1666.5072275469759
+    },
+    {
+     "area_ft2": 0.047304013236806615,
+     "id_in": 2.945,
+     "is_main": false,
+     "ld_sum": 280,
+     "legs": 4,
+     "length_ft": 1080.0,
+     "line": "4024",
+     "material": "CU",
+     "nps": 3,
+     "share": 0.25,
+     "sheet": "M-PID-103",
+     "volume_gal": 1528.6690215108722
+    }
+   ],
+   "spec_velocity_floor_fps": 4.0,
+   "spent_conductivity_us": 2600.0,
+   "spent_ph": 8.4,
+   "static_lift_ft": 48.0,
+   "system_volume_gal": 8536.6,
+   "velocity_class": "hx",
+   "velocity_floor_fps": 4.0,
+   "volume_gal": 8536.6
+  },
+  "C5": {
+   "admissible_programs": [
+    "molybdate-azole",
+    "polysilicate-azole"
+   ],
+   "clean_ph_hi": 11.0,
+   "clean_ph_lo": 9.0,
+   "cleaner": "CL-100",
+   "design_temp_f": 95.0,
+   "equipment": [
+    {
+     "bypassable": true,
+     "description": "Coolant distribution unit, liquid-to-liquid, 4 units",
+     "dp_ft_at_rated": 38.0,
+     "holdup_gal": 1550.0,
+     "max_dp_ft": 48.0,
+     "max_particle_um": 300,
+     "max_temp_f": 160.0,
+     "metals": [
+      "stainless steel",
+      "copper"
+     ],
+     "pressure_rating_psig": 300.0,
+     "rated_gpm": 360.0,
+     "tag": "CDU-302"
+    },
+    {
+     "bypassable": true,
+     "description": "Cold-plate manifold bank, rack rows S1-S6",
+     "dp_ft_at_rated": 52.0,
+     "holdup_gal": 1030.0,
+     "max_dp_ft": 65.0,
+     "max_particle_um": 50,
+     "max_temp_f": 140.0,
+     "metals": [
+      "copper"
+     ],
+     "pressure_rating_psig": 300.0,
+     "rated_gpm": 360.0,
+     "tag": "CP-321"
+    }
+   ],
+   "eta": 0.45,
+   "flush_volume_gal": 6405.8,
+   "governing_segment": "4033",
+   "has_aluminium": false,
+   "has_copper": true,
+   "has_copper_pipe": true,
+   "has_galvanized": false,
+   "holdup_gal": 2580.0,
+   "hydro_tested": false,
+   "id": "C5",
+   "largest_id_in": 6.065,
+   "location": "L3-S",
+   "manifold_class": "manifold",
+   "metals": [
+    "carbon steel",
+    "copper",
+    "stainless steel"
+   ],
+   "min_component_rating_psi": 150.0,
+   "min_flow_gpm": 476.144773636528,
+   "name": "PCW CDU distribution south",
+   "passivation": "molybdate",
+   "pipe_volume_gal": 6405.8,
+   "power_kw_available": 90.0,
+   "program": "molybdate-azole",
+   "rinse_min_passes": 8,
+   "segments": [
+    {
+     "area_ft2": 0.20062682470137855,
+     "id_in": 6.065,
+     "is_main": true,
+     "ld_sum": 235,
+     "legs": 1,
+     "length_ft": 900.0,
+     "line": "4031",
+     "material": "CS",
+     "nps": 6,
+     "share": 1.0,
+     "sheet": "M-PID-103",
+     "volume_gal": 1350.7134966794983
+    },
+    {
+     "area_ft2": 0.20062682470137855,
+     "id_in": 6.065,
+     "is_main": true,
+     "ld_sum": 215,
+     "legs": 1,
+     "length_ft": 820.0,
+     "line": "4032",
+     "material": "CS",
+     "nps": 6,
+     "share": 1.0,
+     "sheet": "M-PID-103",
+     "volume_gal": 1230.650074752432
+    },
+    {
+     "area_ft2": 0.08840461362155762,
+     "id_in": 4.026,
+     "is_main": false,
+     "ld_sum": 320,
+     "legs": 3,
+     "length_ft": 1200.0,
+     "line": "4033",
+     "material": "CS",
+     "nps": 4,
+     "share": 0.3333333333333333,
+     "sheet": "M-PID-103",
+     "volume_gal": 2380.724610781394
+    },
+    {
+     "area_ft2": 0.047304013236806615,
+     "id_in": 2.945,
+     "is_main": false,
+     "ld_sum": 270,
+     "legs": 4,
+     "length_ft": 1020.0,
+     "line": "4034",
+     "material": "CU",
+     "nps": 3,
+     "share": 0.25,
+     "sheet": "M-PID-103",
+     "volume_gal": 1443.7429647602683
+    }
+   ],
+   "spec_velocity_floor_fps": 4.0,
+   "spent_conductivity_us": 2600.0,
+   "spent_ph": 8.4,
+   "static_lift_ft": 44.0,
+   "system_volume_gal": 8985.8,
+   "velocity_class": "hx",
+   "velocity_floor_fps": 4.0,
+   "volume_gal": 8985.8
+  },
+  "C6": {
+   "admissible_programs": [
+    "polysilicate-azole"
+   ],
+   "clean_ph_hi": 8.5,
+   "clean_ph_lo": 7.5,
+   "cleaner": "CL-210",
+   "design_temp_f": 95.0,
+   "equipment": [
+    {
+     "bypassable": true,
+     "description": "Cold-plate manifold bank, rack rows W1-W4 (aluminium cold plates)",
+     "dp_ft_at_rated": 58.0,
+     "holdup_gal": 1450.0,
+     "max_dp_ft": 72.0,
+     "max_particle_um": 50,
+     "max_temp_f": 130.0,
+     "metals": [
+      "aluminium",
+      "copper"
+     ],
+     "pressure_rating_psig": 300.0,
+     "rated_gpm": 300.0,
+     "tag": "CP-331"
+    }
+   ],
+   "eta": 0.45,
+   "flush_volume_gal": 4227.1,
+   "governing_segment": "4042",
+   "has_aluminium": true,
+   "has_copper": true,
+   "has_copper_pipe": true,
+   "has_galvanized": false,
+   "holdup_gal": 1450.0,
+   "hydro_tested": false,
+   "id": "C6",
+   "largest_id_in": 6.065,
+   "location": "L3-W",
+   "manifold_class": "manifold",
+   "metals": [
+    "aluminium",
+    "carbon steel",
+    "copper"
+   ],
+   "min_component_rating_psi": 150.0,
+   "min_flow_gpm": 360.19015343017776,
+   "name": "PCW CDU distribution west",
+   "passivation": "polysilicate",
+   "pipe_volume_gal": 4227.1,
+   "power_kw_available": 90.0,
+   "program": "polysilicate-azole",
+   "rinse_min_passes": 8,
+   "segments": [
+    {
+     "area_ft2": 0.20062682470137855,
+     "id_in": 6.065,
+     "is_main": true,
+     "ld_sum": 250,
+     "legs": 1,
+     "length_ft": 1140.0,
+     "line": "4041",
+     "material": "CS",
+     "nps": 6,
+     "share": 1.0,
+     "sheet": "M-PID-103",
+     "volume_gal": 1710.9037624606979
+    },
+    {
+     "area_ft2": 0.20062682470137855,
+     "id_in": 6.065,
+     "is_main": true,
+     "ld_sum": 230,
+     "legs": 1,
+     "length_ft": 1040.0,
+     "line": "4042",
+     "material": "CS",
+     "nps": 6,
+     "share": 1.0,
+     "sheet": "M-PID-103",
+     "volume_gal": 1560.824485051865
+    },
+    {
+     "area_ft2": 0.047304013236806615,
+     "id_in": 2.945,
+     "is_main": false,
+     "ld_sum": 250,
+     "legs": 3,
+     "length_ft": 900.0,
+     "line": "4043",
+     "material": "CU",
+     "nps": 3,
+     "share": 0.3333333333333333,
+     "sheet": "M-PID-103",
+     "volume_gal": 955.4181384442952
+    }
+   ],
+   "spec_velocity_floor_fps": 4.0,
+   "spent_conductivity_us": 2150.0,
+   "spent_ph": 8.1,
+   "static_lift_ft": 48.0,
+   "system_volume_gal": 5677.1,
+   "velocity_class": "hx",
+   "velocity_floor_fps": 4.0,
+   "volume_gal": 5677.1
+  },
+  "C7": {
+   "admissible_programs": [
+    "molybdate-azole",
+    "polysilicate-azole"
+   ],
+   "clean_ph_hi": 11.0,
+   "clean_ph_lo": 9.0,
+   "cleaner": "CL-100",
+   "design_temp_f": 95.0,
+   "equipment": [
+    {
+     "bypassable": true,
+     "description": "Fan-wall chilled-water coil bank, 12 modules",
+     "dp_ft_at_rated": 41.0,
+     "holdup_gal": 1950.0,
+     "max_dp_ft": 52.0,
+     "max_particle_um": 800,
+     "max_temp_f": 200.0,
+     "metals": [
+      "copper",
+      "aluminium fin (dry)"
+     ],
+     "pressure_rating_psig": 300.0,
+     "rated_gpm": 250.0,
+     "tag": "CL-401"
+    }
+   ],
+   "eta": 0.45,
+   "flush_volume_gal": 4086.0,
+   "governing_segment": "5012",
+   "has_aluminium": false,
+   "has_copper": true,
+   "has_copper_pipe": true,
+   "has_galvanized": false,
+   "holdup_gal": 1950.0,
+   "hydro_tested": false,
+   "id": "C7",
+   "largest_id_in": 6.065,
+   "location": "ROOF",
+   "manifold_class": "manifold",
+   "metals": [
+    "aluminium fin (dry)",
+    "carbon steel",
+    "copper"
+   ],
+   "min_component_rating_psi": 150.0,
+   "min_flow_gpm": 295.35592581274574,
+   "name": "PCW fan-wall coil branch",
+   "passivation": "molybdate",
+   "pipe_volume_gal": 4086.0,
+   "power_kw_available": 45.0,
+   "program": "molybdate-azole",
+   "rinse_min_passes": 8,
+   "segments": [
+    {
+     "area_ft2": 0.20062682470137855,
+     "id_in": 6.065,
+     "is_main": true,
+     "ld_sum": 270,
+     "legs": 1,
+     "length_ft": 990.0,
+     "line": "5011",
+     "material": "CS",
+     "nps": 6,
+     "share": 1.0,
+     "sheet": "M-PID-101",
+     "volume_gal": 1485.7848463474481
+    },
+    {
+     "area_ft2": 0.20062682470137855,
+     "id_in": 6.065,
+     "is_main": true,
+     "ld_sum": 250,
+     "legs": 1,
+     "length_ft": 900.0,
+     "line": "5012",
+     "material": "CS",
+     "nps": 6,
+     "share": 1.0,
+     "sheet": "M-PID-101",
+     "volume_gal": 1350.7134966794983
+    },
+    {
+     "area_ft2": 0.033140666356872635,
+     "id_in": 2.465,
+     "is_main": false,
+     "ld_sum": 360,
+     "legs": 4,
+     "length_ft": 1260.0,
+     "line": "5013",
+     "material": "CU",
+     "nps": 2.5,
+     "share": 0.25,
+     "sheet": "M-PID-101",
+     "volume_gal": 1249.4632971504425
+    }
+   ],
+   "spec_velocity_floor_fps": 2.0,
+   "spent_conductivity_us": 2600.0,
+   "spent_ph": 8.4,
+   "static_lift_ft": 72.0,
+   "system_volume_gal": 6036.0,
+   "velocity_class": "general",
+   "velocity_floor_fps": 3.28,
+   "volume_gal": 6036.0
+  },
+  "C8": {
+   "admissible_programs": [
+    "polysilicate-azole"
+   ],
+   "clean_ph_hi": 8.5,
+   "clean_ph_lo": 7.5,
+   "cleaner": "CL-210",
+   "design_temp_f": 95.0,
+   "equipment": [
+    {
+     "bypassable": false,
+     "description": "Makeup break tank and fill station",
+     "dp_ft_at_rated": 6.0,
+     "holdup_gal": 3750.0,
+     "max_dp_ft": 25.0,
+     "max_particle_um": 800,
+     "max_temp_f": 140.0,
+     "metals": [
+      "galvanized steel"
+     ],
+     "pressure_rating_psig": 150.0,
+     "rated_gpm": 120.0,
+     "tag": "ST-601"
+    }
+   ],
+   "eta": 0.62,
+   "flush_volume_gal": 5790.8,
+   "governing_segment": "6013",
+   "has_aluminium": false,
+   "has_copper": false,
+   "has_copper_pipe": false,
+   "has_galvanized": true,
+   "holdup_gal": 3750.0,
+   "hydro_tested": true,
+   "id": "C8",
+   "largest_id_in": 4.026,
+   "location": "YARD",
+   "manifold_class": "single",
+   "metals": [
+    "galvanized steel"
+   ],
+   "min_component_rating_psi": 150.0,
+   "min_flow_gpm": 151.15578897460904,
+   "name": "PCW makeup and fill riser",
+   "passivation": "polysilicate",
+   "pipe_volume_gal": 2040.8,
+   "power_kw_available": 120.0,
+   "program": "polysilicate-azole",
+   "rinse_min_passes": 6,
+   "segments": [
+    {
+     "area_ft2": 0.08840461362155762,
+     "id_in": 4.026,
+     "is_main": true,
+     "ld_sum": 300,
+     "legs": 1,
+     "length_ft": 1140.0,
+     "line": "6011",
+     "material": "GALV",
+     "nps": 4,
+     "share": 1.0,
+     "sheet": "M-PID-104",
+     "volume_gal": 753.8961267474415
+    },
+    {
+     "area_ft2": 0.08840461362155762,
+     "id_in": 4.026,
+     "is_main": true,
+     "ld_sum": 280,
+     "legs": 1,
+     "length_ft": 1040.0,
+     "line": "6012",
+     "material": "GALV",
+     "nps": 4,
+     "share": 1.0,
+     "sheet": "M-PID-104",
+     "volume_gal": 687.7648875590694
+    },
+    {
+     "area_ft2": 0.0513379000163246,
+     "id_in": 3.068,
+     "is_main": false,
+     "ld_sum": 260,
+     "legs": 2,
+     "length_ft": 780.0,
+     "line": "6013",
+     "material": "GALV",
+     "nps": 3,
+     "share": 0.5,
+     "sheet": "M-PID-104",
+     "volume_gal": 599.0932529278577
+    }
+   ],
+   "spec_velocity_floor_fps": 2.0,
+   "spent_conductivity_us": 2150.0,
+   "spent_ph": 8.1,
+   "static_lift_ft": 14.0,
+   "system_volume_gal": 5790.8,
+   "velocity_class": "general",
+   "velocity_floor_fps": 3.28,
+   "volume_gal": 5790.8
+  }
+ },
+ "eta": {
+  "manifold": 0.45,
+  "single": 0.62
+ },
+ "order": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8"
+ ],
+ "passivation_for": {
+  "molybdate-azole": "molybdate",
+  "nitrite-azole": "molybdate",
+  "nitrite-molybdate-azole": "molybdate",
+  "polysilicate-azole": "polysilicate"
+ },
+ "passivation_table": {
+  "molybdate": {
+   "as": "Mo",
+   "hi": 60.0,
+   "lo": 40.0,
+   "ph_hi": 8.5,
+   "ph_lo": 7.5,
+   "table": "5-15"
+  },
+  "polyphosphate": {
+   "as": "PO4",
+   "hi": 60.0,
+   "lo": 40.0,
+   "ph_hi": 7.9,
+   "ph_lo": 6.5,
+   "table": "5-14"
+  },
+  "polysilicate": {
+   "as": "SiO2",
+   "hi": 50.0,
+   "lo": 40.0,
+   "ph_hi": 8.5,
+   "ph_lo": 7.5,
+   "table": "5-15"
+  },
+  "tolyltriazole": {
+   "as": "TTA",
+   "hi": 20.0,
+   "lo": 10.0,
+   "ph_hi": 7.9,
+   "ph_lo": 6.5,
+   "table": "5-14"
+  },
+  "zinc": {
+   "as": "Zn",
+   "hi": 20.0,
+   "lo": 10.0,
+   "ph_hi": 7.5,
+   "ph_lo": 6.5,
+   "table": "5-15"
+  }
+ },
+ "programs": {
+  "molybdate-azole": {
+   "aluminium_ok": false,
+   "cl_so4_max": null,
+   "clause": "6-2.2.3",
+   "hi": 125.0,
+   "lo": 100.0,
+   "ph_hi": 9.5,
+   "ph_lo": 8.5,
+   "species": "Mo"
+  },
+  "nitrite-azole": {
+   "aluminium_ok": false,
+   "cl_so4_max": 800.0,
+   "clause": "6-2.2.2",
+   "hi": 1000.0,
+   "lo": 600.0,
+   "ph_hi": 9.5,
+   "ph_lo": 8.5,
+   "species": "NO2"
+  },
+  "nitrite-molybdate-azole": {
+   "aluminium_ok": false,
+   "cl_so4_max": null,
+   "clause": "6-2.2.4",
+   "hi": 400.0,
+   "lo": 300.0,
+   "ph_hi": 9.5,
+   "ph_lo": 8.5,
+   "species": "NO2+Mo"
+  },
+  "polysilicate-azole": {
+   "aluminium_ok": true,
+   "cl_so4_max": null,
+   "clause": "6-2.2.5",
+   "hi": 100.0,
+   "lo": 80.0,
+   "ph_hi": 8.9,
+   "ph_lo": 7.5,
+   "species": "SiO2"
+  }
+ },
+ "project": {
+  "aluminium_ph_max": 8.5,
+  "amendments": {
+   "sewer": {
+    "programme_cap_gal": 500000.0,
+    "ref": "SW-03 Rev B cl.2"
+   },
+   "skid_availability": {
+    "FS-1200-A": {
+     "from_h": 48.0,
+     "ref": "SI-05 (VD-02 delivery delayed 2 days)",
+     "to_h": null
+    }
+   },
+   "water_by_day": {
+    "2": {
+     "daily_allocation_gal": 31000.0,
+     "ref": "SI-04 cl.1 (main flushing, 50 % allocation)"
+    },
+    "3": {
+     "daily_allocation_gal": 31000.0,
+     "ref": "SI-04 cl.1 (main flushing, 50 % allocation)"
+    },
+    "6": {
+     "daily_allocation_gal": 0.0,
+     "ref": "SI-04 cl.2 (main isolated for valve repair; tanker only)"
+    }
+   }
+  },
+  "crew_usd_per_shift": 820.0,
+  "dose_tol": 0.03,
+  "duration_tol": 0.05,
+  "flow_tol": 0.02,
+  "flush_stages": [
+   "HYDRO",
+   "INITIAL_FLUSH",
+   "CHEM_CLEAN",
+   "DRAIN_RINSE",
+   "PASSIVATE",
+   "HOLD",
+   "FINAL_FILL"
+  ],
+  "head_tol": 0.03,
+  "hose": {
+   "FS-1200": {
+    "id_in": 7.981,
+    "len_ft": 300.0,
+    "rating_psi": 150.0
+   },
+   "FS-600": {
+    "id_in": 4.026,
+    "len_ft": 300.0,
+    "rating_psi": 150.0
+   }
+  },
+  "hydro": {
+   "factor": 1.5,
+   "hold_min": 120.0,
+   "min_psi": 125.0,
+   "operating_psi": 85.0
+  },
+  "initial_flush_passes_min": 1,
+  "makeup": {
+   "chloride_ppm": 505.0,
+   "cl_plus_so4": 860.0,
+   "conductivity_us": 615.0,
+   "iron_ppm": 0.09,
+   "ph": 7.6,
+   "silica_ppm": 11.0,
+   "sulfate_ppm": 355.0,
+   "temp_f": 68.0,
+   "total_hardness_ppm": 288.0
+  },
+  "max_crews": 2,
+  "name": "Tull Creek Data Hall - Process Cooling Water turnover",
+  "nu_ft2_s": 1.08e-05,
+  "power": {
+   "L3-N": 90.0,
+   "L3-S": 90.0,
+   "L3-W": 90.0,
+   "MER-1": 150.0,
+   "MER-2": 95.0,
+   "ROOF": 45.0,
+   "YARD": 120.0
+  },
+  "rho_lbm_ft3": 62.3,
+  "sewer": {
+   "copper_mg_l": 1.0,
+   "haul_usd_per_kgal": 168.0,
+   "molybdenum_mg_l": 0.5,
+   "ph_hi": 9.0,
+   "ph_lo": 6.0,
+   "programme_cap_gal": 540000.0,
+   "temp_max_f": 104.0,
+   "usd_per_kgal": 9.4,
+   "zinc_mg_l": 1.0
+  },
+  "shift_h": 12.0,
+  "skid_stages": [
+   "INITIAL_FLUSH",
+   "CHEM_CLEAN",
+   "DRAIN_RINSE",
+   "PASSIVATE",
+   "FINAL_FILL"
+  ],
+  "softener": {
+   "capacity_grains": 88000.0,
+   "id": "SF-1",
+   "mg_l_per_gpg": 17.12,
+   "outlet": "SV-2",
+   "residual_mg_l": 20.0
+  },
+  "strainer": {
+   "dp_ft_at_rated": 11.0,
+   "mesh": 40,
+   "opening_um": 380.0,
+   "rated_gpm": 600.0,
+   "removal_milestone": "TM-4"
+  },
+  "turnover_methods": [
+   "RETAIN_AND_TOP_UP",
+   "DRAIN_AND_REFILL"
+  ],
+  "volume_tol": 0.02,
+  "water": {
+   "daily_allocation_gal": 62000.0,
+   "municipal_usd_per_kgal": 6.2,
+   "truck_max_gal_per_day": 30000.0,
+   "truck_usd_per_kgal": 19.8
+  },
+  "water_temp_f": 68.0,
+  "window_h": 1128.0
+ },
+ "roughness_ft": {
+  "CS": 0.00015,
+  "CU": 5e-06,
+  "GALV": 0.0005,
+  "HOSE": 0.0008
+ },
+ "skid_units": {
+  "FS-1200-A": "FS-1200",
+  "FS-600-A": "FS-600",
+  "FS-600-B": "FS-600"
+ },
+ "skids": {
+  "FS-1200": {
+   "curve": [
+    [
+     0,
+     212
+    ],
+    [
+     300,
+     204
+    ],
+    [
+     600,
+     188
+    ],
+    [
+     900,
+     159
+    ],
+    [
+     1200,
+     117
+    ],
+    [
+     1400,
+     82
+    ]
+   ],
+   "kw": 75.0,
+   "max_temp_f": 180.0,
+   "units": [
+    "FS-1200-A"
+   ],
+   "usd_per_day": 790.0
+  },
+  "FS-600": {
+   "curve": [
+    [
+     0,
+     182
+    ],
+    [
+     150,
+     176
+    ],
+    [
+     300,
+     163
+    ],
+    [
+     450,
+     141
+    ],
+    [
+     600,
+     106
+    ],
+    [
+     700,
+     74
+    ]
+   ],
+   "kw": 30.0,
+   "max_temp_f": 180.0,
+   "units": [
+    "FS-600-A",
+    "FS-600-B"
+   ],
+   "usd_per_day": 430.0
+  }
+ },
+ "spec_velocity_floor": {
+  "general": 2.0,
+  "hx": 4.0
+ },
+ "spent_conductivity": {
+  "CL-100": 2600.0,
+  "CL-210": 2150.0
+ },
+ "spent_copper_pipe": {
+  "CL-100": 3.4,
+  "CL-210": 1.6
+ },
+ "spent_ph": {
+  "CL-100": 8.4,
+  "CL-210": 8.1
+ },
+ "spent_zinc_galvanized": {
+  "CL-100": 9.0,
+  "CL-210": 5.5
+ },
+ "splits": {
+  "dev": [
+   "C1",
+   "C2"
+  ],
+  "heldout": [
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8"
+  ]
+ },
+ "standards": {
+  "aerobic_cfu_max": 1000.0,
+  "cl_so4_nitrite_max": 800.0,
+  "clean_circulation_h": 24.0,
+  "clean_ph_hi": 11.0,
+  "clean_ph_lo": 9.0,
+  "dispersant_ppm_hi": 5.0,
+  "dispersant_ppm_lo": 4.0,
+  "film_days_hi": 21,
+  "film_days_lo": 14,
+  "flashpoint_min_f": 140.0,
+  "hardness_soften_ppm": 250.0,
+  "ph_floor": 5.0,
+  "potw_temp_max_f": 104.0,
+  "program_temp_max_f": 250.0,
+  "re_turbulent": 3500.0,
+  "refill_recirc_min": 30.0,
+  "rinse_cond_frac": 0.1,
+  "rinse_ph_band": 0.3,
+  "rinse_ph_hi": 8.5,
+  "rinse_ph_lo": 7.5,
+  "sensitive_metal_ph_max": 8.5,
+  "suspension_velocity_fps": 3.28,
+  "tta_min_ppm": 10.0
+ }
+}
