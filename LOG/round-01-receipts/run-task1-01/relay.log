@@ -1,0 +1,7 @@
+task sent: workdir /app, 599 s left, 0 MCP server(s)
+exec {"command": "mkdir -p /tmp/coord-ccf6d2cadb0f5947/work", "timeout_sec": 120} -> 'exit_code=0\n' (0.1s)
+exec {"command": "find . -maxdepth 6 \\( -name '.*' ! -name . -o -name artifacts -o -name tests -o -name evaluator -o -name grader -o -name reference_answers \\) -prune -o -type f -printf '%P\\n' | LC_ALL=C sort | head -n 1500", "timeout_sec": 120} -> 'exit_code=0\n' (0.1s)
+harness: Control transferred to seat 1
+harness: Stopped at a mandatory check. budget after seat 1
+exec {"command": "rm -rf -- /tmp/coord-ccf6d2cadb0f5947", "timeout_sec": 120} -> 'exit_code=0\n' (0.4s)
+done after 3 request(s)

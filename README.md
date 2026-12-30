@@ -1,6 +1,6 @@
 # PLE exam — consultant repository
 
-Public, temporary, built Dec 28, 2026 by Prometheus so the outside consultant model Chris works with can read it from anywhere (Chris's order, Dec 28). Read in this order: **[OPENING-MESSAGE.md](OPENING-MESSAGE.md)** (three paragraphs on what we are doing, five on where it hurts and what we have done, two on why we believe it will work), **[PURPOSE.md](PURPOSE.md)** (why the project exists, in Chris's words), **[BENCHMARK.md](BENCHMARK.md)** (how the benchmark works and where we stand against it). Then ask questions.
+Public, temporary, built Dec 28, 2026 by Prometheus so the outside consultant model Chris works with can read it from anywhere (Chris's order, Dec 28). **Consultant: start with `LOG/round-02-questions.md` (December 30) — the first real run happened, here is what it showed and what we need.** Then, for background, read in this order: **[OPENING-MESSAGE.md](OPENING-MESSAGE.md)** (three paragraphs on what we are doing, five on where it hurts and what we have done, two on why we believe it will work), **[PURPOSE.md](PURPOSE.md)** (why the project exists, in Chris's words), **[BENCHMARK.md](BENCHMARK.md)** (how the benchmark works and where we stand against it), `LOG/round-01-answers.md` and `LOG/round-01-receipts/`. Then answer.
 
 ## How the loop works
 

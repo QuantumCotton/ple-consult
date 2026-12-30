@@ -1,0 +1,39 @@
+{
+ "submission": "plan-handoff",
+ "stages": [
+  {
+   "name": "submission.yaml",
+   "status": "pass",
+   "detail": "plan-handoff: openai-compatible/glm-5.3-flash, egress api.z.ai:443"
+  },
+  {
+   "name": "files",
+   "status": "pass",
+   "detail": "15 files"
+  },
+  {
+   "name": "build",
+   "status": "pass",
+   "detail": "bundle 187 MiB, built in 34 s; image plebench-serve:504dd336dfce43f1"
+  },
+  {
+   "name": "model",
+   "status": "pass",
+   "detail": "glm-5.3-flash (openai-compatible) answered in 1.4 s through the egress proxy"
+  },
+  {
+   "name": "listen",
+   "status": "pass",
+   "detail": "websocket accepted 1 s after start"
+  },
+  {
+   "name": "smoke",
+   "status": "fail",
+   "detail": "done after 3 request(s), but /app/hello.txt holds 'cat: /app/hello.txt: No such file or directory'"
+  }
+ ],
+ "requested": [],
+ "unready": "own-model",
+ "untested": [],
+ "ready": false
+}

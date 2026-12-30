@@ -1,0 +1,33 @@
+{
+  "submission": "plan-handoff",
+  "model": "openai-compatible/glm-5.3-flash",
+  "score": 0.0,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "glm-5.3-flash",
+  "date": "2026-12-29T19:53:43Z",
+  "submission_dir": "/root/plan-entry",
+  "model_base_url": null,
+  "no_export": true,
+  "tasks_dir": "/root/ple-tasks",
+  "tasks": [
+    {
+      "id": "data-hall-mep-routing",
+      "score": 0.0,
+      "reward": 0.0,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 1823,
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing__AViKshx",
+      "tokens": {
+        "input": 35790,
+        "cache": 128,
+        "output": 130539
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}

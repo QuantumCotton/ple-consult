@@ -1,0 +1,9 @@
+name: plan-handoff
+model_api: openai-compatible/glm-5.3-flash
+model_base_url: https://api.z.ai/api/coding/paas/v4
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+serve: /opt/harness/venv/bin/python {src}/serve.py
+env:
+  MODEL_DEBUG_LOG: "stderr"

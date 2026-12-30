@@ -1,0 +1,26 @@
+--- /root/ple-work/gateway.py.consultant-original	2026-12-29 10:51:29.287015294 -0800
++++ /root/plan-entry/gateway.py	2026-12-29 10:51:29.302664171 -0800
+@@ -13,6 +13,9 @@
+     pass
+ 
+ 
++MIN_STAGE_SEC = 240
++
++
+ class Model:
+     def __init__(self, session):
+         self.s = session
+@@ -28,7 +31,12 @@
+         self.key = os.environ["MODEL_API_KEY"]
+ 
+     def stage(self, fraction):
+-        self.cut = min(self.deadline, self.started + self.duration * fraction)
++        # Prometheus 2026-12-29: floor a stage at MIN_STAGE_SEC. The kit's smoke task runs 599 s, so a
++        # proportional 10 percent gave intake 60 s and a reasoning model's first answer took 30 s.
++        self.cut = min(
++            self.deadline,
++            self.started + max(self.duration * fraction, MIN_STAGE_SEC),
++        )
+ 
+     async def __call__(self, role, prompt, images=()):
+         content = [dict(type="text", text=prompt)]
