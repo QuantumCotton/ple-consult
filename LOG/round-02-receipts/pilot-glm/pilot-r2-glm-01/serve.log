@@ -1,0 +1,8 @@
+listening on 8765
+ROLE_V2 {"call":1,"attempt":0,"role":"Lead","seconds":21.836,"status":"ok","prompt_tokens":1764,"completion_tokens":1390,"reasoning_tokens":74,"max_tokens":13000,"effort":"low"}
+ROLE_V2 {"call":2,"attempt":0,"role":"Sheet index","seconds":4.909,"status":"ok","prompt_tokens":2507,"completion_tokens":209,"reasoning_tokens":34,"max_tokens":13000,"effort":"low"}
+ROLE_V2 {"call":3,"attempt":0,"role":"Transcription","seconds":58.92,"status":"invalid-json","prompt_tokens":5648,"completion_tokens":3755,"reasoning_tokens":26,"max_tokens":32768,"effort":"low"}
+ROLE_V2 {"call":4,"attempt":1,"role":"Transcription","seconds":44.014,"status":"invalid-json","prompt_tokens":5648,"completion_tokens":2739,"reasoning_tokens":13,"max_tokens":32768,"effort":"low"}
+ROLE_V2 {"call":5,"attempt":2,"role":"Transcription","seconds":5.164,"status":"ok","prompt_tokens":5648,"completion_tokens":216,"reasoning_tokens":140,"max_tokens":32768,"effort":"low"}
+ROLE_V2 {"call":6,"attempt":0,"role":"Transcription","seconds":46.252,"status":"ok","prompt_tokens":5665,"completion_tokens":2896,"reasoning_tokens":19,"max_tokens":32768,"effort":"low"}
+PLE_PROOF_V2_END 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855

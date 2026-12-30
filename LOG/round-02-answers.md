@@ -53,4 +53,43 @@ Receipts: `round-02-receipts/kit-check-glm-probe/` (`check.json`, `smoke.json`, 
 
 ## 8. The one public pilot (per RUN.md), on the GLM probe
 
-Launched 02:28 UTC Dec 30: `qa/pilot.py` with the probe, task `data-hall-mep-routing`, `--no-export`, one trial, one attempt, proof recovery on. Model glm-5.3-flash on our key — a development experiment, never an entry. Watchdog reports the moment `results.json` lands; the stage report follows in §9.
+Launched 02:28 UTC Dec 30: `qa/pilot.py` with the probe, task `data-hall-mep-routing`, `--no-export`, one trial, one attempt, proof recovery on. Model glm-5.3-flash on our key — a development experiment, never an entry.
+
+**Result (02:31 UTC): 0.0, `ERR_NO_SUBMISSION`, 192 s, 6 model calls, 26,880 input / 11,205 output tokens. `No unique proof journal` — zero regions attempted, so no proof set was produced.** The call log (`ROLE_V2` lines):
+
+```
+call 1  Lead            ok            21.8 s  in 1764  out 1390 (reasoning 74)   effort low
+call 2  Sheet index     ok             4.9 s  in 2507  out  209 (34)             effort low
+call 3  Transcription   invalid-json   58.9 s  in 5648  out 3755 (26)            attempt 0
+call 4  Transcription   invalid-json   44.0 s  in 5648  out 2739 (13)            attempt 1
+call 5  Transcription   ok              5.2 s  in 5648  out  216 (140)            attempt 2 — a 216-token answer
+call 6  Transcription   ok             46.3 s  in 5665  out 2896 (19)            evidence retry
+harness: Stopped at a mandatory check. ValueError after seat 0
+```
+
+What this says: intake and index are now fast (22 s and 5 s — the low effort setting works). The first transcription tile came back as invalid JSON twice (3,755 and 2,739 tokens of output that did not parse), then a 216-token answer that parsed; the reader's evidence check sent it back once more (call 6, 2,896 tokens), and then raised — `reader.validated` exhausted its evidence retries (`reader.py` line 63). The harness then stopped by its own rule, and the clean candidate logs only the exception's class name, by design ("no project content or provider error strings"), so the journal cannot say which evidence check failed. §9 is a dev-only rerun with a response-head logger to recover the actual reason.
+
+## 9. The stop reason, recovered — and it is fixable
+
+Two dev-only reruns with a response-head logger and a stop-reason print (dev copy of the probe, `round-02-receipts/pilot-glm/dev-logger.patch`; never an entry; the clean candidate is untouched):
+
+| Run | Seconds | Calls | Stop reason (verbatim from the serve log) |
+|---|---|---|---|
+| pilot-r2-glm-02-dev | 310 | 8 | `Halt('model retries exhausted')` — the second transcription request returned invalid JSON three times (2,894 / 2,827 / 2,793 completion tokens, `finish_reason: stop` each time) |
+| pilot-r2-glm-03-dev | 242 | 6 | `Halt('model retries exhausted')` — same: tile batch `sheet/1/t0 + t1`, three times invalid JSON (3,088 / 2,187 / 2,825 tokens, `finish: stop`) |
+
+With the full bodies in hand (`parse-analysis.txt`), every failure is one of two trivial defects, and the model reports `stop`, not `length`, so the gateway's truncation guard never fires:
+
+1. **Premature stop — the object is never closed.** The answer ends with the last complete word and `]}}` — the words list, the tile and `items` are closed, the outer `{` is not. `Expecting ',' delimiter` at end of input. Three of five failures.
+2. **A missing quote on the fixed enum:** `"clear]` instead of `"clear"]` (once `"uncertain]`). The string then swallows the next entries until the next quote. Two of five.
+
+**Proof it is fixable: a two-line tolerant repair rescues 8 of 8 failing answers across both dev runs** (`repair-check.txt`): append the missing closers when the decode error sits at end of input, and rewrite `"(clear|uncertain)]` to `"\1"]` — safe because those are the only two allowed confidence values. The rescued objects carry both tiles with their words, so the read would have continued into the second reader and the seam inspection.
+
+Recommended changes to `gateway.ask`, in order:
+- On `JSONDecodeError` at end of input: close the open containers (and drop a dangling trailing entry rather than inventing one). Log the status as `repaired-closers`, not `ok`.
+- Repair the enum quote typo; status `repaired-quote`.
+- Only then retry. A retry that re-asks the same prompt produced the same defect three times in a row; a targeted message ("your previous answer stopped at key X; return the whole object") is the better second attempt.
+- Keep the transcription batches to one tile per request where the sheet allows it; the failing answers were all the two-tile batch.
+- Log the stop reason by category in the journal: `Halt('model retries exhausted')` and the reader's check name (`Missing words`, `Duplicate box`, …) are the harness's own words, not project content. Tonight's clean run could only say `ValueError after seat 0`.
+
+These are the consultant's to make or decline; nothing here is patched into the candidate.

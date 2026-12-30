@@ -1,0 +1,29 @@
+--- /root/ple-work/r2/glm-probe/gateway.py	2026-12-29 18:19:18.425276875 -0800
++++ gateway.py	2026-12-29 18:41:28.848283534 -0800
+@@ -142,6 +142,8 @@
+                 result = d["choices"][0]
+                 finish = result.get("finish_reason")
+                 body = (result.get("message") or {}).get("content") or ""
++                if os.environ.get("MODEL_DEBUG_LOG"):
++                    print("CALL " + json.dumps(dict(call=self.calls, attempt=attempt, role=role, finish=finish, body=body), ensure_ascii=False), flush=True)
+                 if finish in ("content_filter", "safety", "blocked"):
+                     status = "filtered"
+                     raise Halt("filtered response")
+--- /root/ple-work/r2/glm-probe/serve.py	2026-12-29 18:19:18.429310025 -0800
++++ serve.py	2026-12-29 18:34:00.879950895 -0800
+@@ -636,6 +636,7 @@
+             return await director.process()
+     except Exception as e:
+         # Log only a fixed category. No project content or provider error strings.
++        print("harness: stop reason: " + repr(e)[:600], flush=True)  # dev only
+         category = str(e) if isinstance(e, Halt) else type(e).__name__
+         await s.log(
+             "Stopped at a mandatory check. "
+--- /root/ple-work/r2/glm-probe/submission.yaml	2026-12-29 18:19:18.486834273 -0800
++++ submission.yaml	2026-12-29 18:34:10.004563661 -0800
+@@ -5,3 +5,5 @@
+   uv venv --python 3.12 /opt/harness/venv
+   && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+ serve: /opt/harness/venv/bin/python {src}/public_probe.py
++env:
++  MODEL_DEBUG_LOG: "1"

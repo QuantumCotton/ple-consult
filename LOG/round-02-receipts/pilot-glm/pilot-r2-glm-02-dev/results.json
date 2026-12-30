@@ -1,0 +1,33 @@
+{
+  "submission": "public-proof-probe",
+  "model": "openai-compatible/glm-5.3-flash",
+  "score": 0.0,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "glm-5.3-flash",
+  "date": "2026-12-30T02:41:07Z",
+  "submission_dir": "/root/ple-work/r2/glm-dev",
+  "model_base_url": null,
+  "no_export": true,
+  "tasks_dir": "/root/ple-tasks",
+  "tasks": [
+    {
+      "id": "data-hall-mep-routing",
+      "score": 0.0,
+      "reward": 0.0,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 310,
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing__VkUdVjN",
+      "tokens": {
+        "input": 35098,
+        "cache": 25024,
+        "output": 18499
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+-glm-03-dev call 3 attempt 0 | gateway status None | parses as-is
+-glm-03-dev call 4 attempt 0 | gateway status None | RESCUED by closers(1) -> keys sheet/1/t0,sheet/1/t1
+-glm-03-dev call 5 attempt 1 | gateway status None | RESCUED by quote-fix -> keys sheet/1/t0,sheet/1/t1
+-glm-03-dev call 6 attempt 2 | gateway status invalid-json | RESCUED by closers(1) -> keys sheet/1/t0,sheet/1/t1
+-glm-02-dev call 4 attempt 0 | gateway status None | RESCUED by closers(6) -> keys sheet/1/t0
+-glm-02-dev call 5 attempt 1 | gateway status None | RESCUED by closers(5) -> keys sheet/1/t0
+-glm-02-dev call 6 attempt 0 | gateway status None | RESCUED by closers(6) -> keys sheet/1/t0
+-glm-02-dev call 7 attempt 1 | gateway status None | RESCUED by closers(6) -> keys sheet/1/t0
+-glm-02-dev call 8 attempt 2 | gateway status None | RESCUED by closers(6) -> keys sheet/1/t0
