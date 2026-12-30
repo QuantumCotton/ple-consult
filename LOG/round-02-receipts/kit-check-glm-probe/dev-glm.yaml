@@ -1,0 +1,2 @@
+model_api: openai-compatible/glm-5.3-flash
+model_base_url: https://api.z.ai/api/coding/paas/v4

@@ -1,0 +1,116 @@
+[
+  {
+    "source": "A-101.png",
+    "path": "sheet/1/r0/attempt-1",
+    "status": "offline-only",
+    "name": "equipment-plan"
+  },
+  {
+    "source": "A-101.png",
+    "path": "sheet/1/r1/attempt-1",
+    "status": "offline-only",
+    "name": "aisle-end"
+  },
+  {
+    "source": "A-301.png",
+    "path": "sheet/2/r0/attempt-1",
+    "status": "offline-only",
+    "name": "section"
+  },
+  {
+    "source": "A-301.png",
+    "path": "sheet/2/r1/attempt-1",
+    "status": "offline-only",
+    "name": "floor"
+  },
+  {
+    "source": "A-301.png",
+    "path": "sheet/2/r2/attempt-1",
+    "status": "offline-only",
+    "name": "containment"
+  },
+  {
+    "source": "A-301.png",
+    "path": "sheet/2/r3/attempt-1",
+    "status": "offline-only",
+    "name": "unit"
+  },
+  {
+    "source": "A-601.png",
+    "path": "sheet/3/r0/attempt-1",
+    "status": "offline-only",
+    "name": "elevation"
+  },
+  {
+    "source": "A-601.png",
+    "path": "sheet/3/r1/attempt-1",
+    "status": "offline-only",
+    "name": "sequence"
+  },
+  {
+    "source": "A-601.png",
+    "path": "sheet/3/r2/attempt-1",
+    "status": "offline-only",
+    "name": "key-plan"
+  },
+  {
+    "source": "A-602.png",
+    "path": "sheet/4/r0/attempt-1",
+    "status": "offline-only",
+    "name": "vertical-budget"
+  },
+  {
+    "source": "A-602.png",
+    "path": "sheet/4/r1/attempt-1",
+    "status": "offline-only",
+    "name": "types"
+  },
+  {
+    "source": "A-602.png",
+    "path": "sheet/4/r2/attempt-1",
+    "status": "offline-only",
+    "name": "key-plan"
+  },
+  {
+    "source": "E-101.png",
+    "path": "sheet/5/r0/attempt-1",
+    "status": "offline-only",
+    "name": "plan"
+  },
+  {
+    "source": "E-101.png",
+    "path": "sheet/5/r1/attempt-1",
+    "status": "offline-only",
+    "name": "one-line"
+  },
+  {
+    "source": "E-101.png",
+    "path": "sheet/5/r2/attempt-1",
+    "status": "offline-only",
+    "name": "clearance"
+  },
+  {
+    "source": "F-101.png",
+    "path": "sheet/6/r0/attempt-1",
+    "status": "offline-only",
+    "name": "plan"
+  },
+  {
+    "source": "F-101.png",
+    "path": "sheet/6/r1/attempt-1",
+    "status": "offline-only",
+    "name": "relocation"
+  },
+  {
+    "source": "M-101.png",
+    "path": "sheet/7/r0/attempt-1",
+    "status": "offline-only",
+    "name": "plan"
+  },
+  {
+    "source": "M-101.png",
+    "path": "sheet/7/r1/attempt-1",
+    "status": "offline-only",
+    "name": "detail"
+  }
+]

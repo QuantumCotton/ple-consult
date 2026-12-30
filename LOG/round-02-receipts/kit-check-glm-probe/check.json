@@ -1,0 +1,49 @@
+{
+ "submission": "public-proof-probe",
+ "stages": [
+  {
+   "name": "submission.yaml",
+   "status": "pass",
+   "detail": "public-proof-probe: openai-compatible/glm-5.3-flash, egress api.z.ai:443"
+  },
+  {
+   "name": "files",
+   "status": "warn",
+   "detail": "not committed (the server builds a commit): .gitignore, LICENSE, NOTICE, README.md, control.py and 11 more"
+  },
+  {
+   "name": "build",
+   "status": "pass",
+   "detail": "bundle 187 MiB, built in 37 s; image plebench-serve:11a66d37cd3cce6e"
+  },
+  {
+   "name": "model",
+   "status": "pass",
+   "detail": "glm-5.3-flash (openai-compatible) answered in 3.3 s through the egress proxy"
+  },
+  {
+   "name": "listen",
+   "status": "pass",
+   "detail": "websocket accepted 1 s after start"
+  },
+  {
+   "name": "smoke",
+   "status": "pass",
+   "detail": "hello.txt written, done in 6 s with 8 request(s), 433 in / 215 out tokens; final message 'done'"
+  },
+  {
+   "name": "mcp",
+   "status": "warn",
+   "detail": "done after 6 request(s), but /app/mcp.txt holds 'cat: /app/mcp.txt: No such file or directory'; held-out tasks can expose MCP servers like this one (docs/protocol.md)"
+  },
+  {
+   "name": "artifacts",
+   "status": "warn",
+   "detail": "no artifacts/ yet: `uv run python eval/run.py /root/ple-work/r2/glm-probe` writes it"
+  }
+ ],
+ "requested": [],
+ "unready": "own-model",
+ "untested": [],
+ "ready": false
+}
