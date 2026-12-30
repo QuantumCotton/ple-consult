@@ -1,0 +1,46 @@
+== sha256sum -c ==
+SUMS OK
+== entry changed vs round 1 (expect gateway/reader/serve/wire only) ==
+  CHANGED  gateway.py
+  CHANGED  reader.py
+  CHANGED  serve.py
+  CHANGED  wire.py
+  same     control.py
+  same     desk.py
+  same     papers.py
+  same     solid.py
+  same     taskbridge.py
+  same     submission.yaml
+  same     requirements.txt
+== venv ==
+== qa/run.sh (offline tests) ==
+test_real_inputs_never_take_shortcut (test_round2.ShortPath.test_real_inputs_never_take_shortcut) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 2.197s
+
+OK
+Saved 1 region attempts under /tmp/tmpdzhu8dr2/run/output/proof . Evaluator exit code 1
+Scripted model 27 calls, verified publication 1
+== prepare clean + probe ==
+New local candidate staged. No commit, push, model call or evaluation performed.
+New local candidate staged. No commit, push, model call or evaluation performed.
+Dev only. Keep this checkout separate. Run only on public drawings with --no-export.
+LICENSE NOTICE README.md control.py desk.py gateway.py papers.py reader.py requirements.txt serve.py solid.py submission.yaml taskbridge.py wire.py 
+LICENSE NOTICE README.md control.py desk.py gateway.py papers.py public_probe.py reader.py requirements.txt serve.py solid.py submission.yaml taskbridge.py wire.py 
+== kit validate (clean, probe) ==
+ok: plan-handoff, google-cloud/gemini-3.8-flash (Gemini 3.8 Flash); egress none
+ok: public-proof-probe, google-cloud/gemini-3.8-flash (Gemini 3.8 Flash); egress none
+== regenerate the 19 offline proof sets ==
+Recovered 19 attempts in /root/ple-work/r2/offline/output/proof
+index.json
+sheet
+index.json entries: 19 | head: [{"source": "A-101.png", "path": "sheet/1/r0/attempt-1", "status": "offline-only", "name": "equipment-plan"}, {"source": "A-101.png", "path": "sheet/1/r1/attempt-1", "status": "offline-only", "name": "aisle-end"}, {"source": "A-301.png", "path": "sheet/2/r0/attempt-1", "status": "offline-only", "nam
+== sheets used ==
+263547 A-101.png
+178834 A-301.png
+245266 A-601.png
+187581 A-602.png
+164921 E-101.png
+183788 F-101.png
+181176 M-101.png

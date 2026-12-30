@@ -1,0 +1,36 @@
+New local candidate staged. No commit, push, model call or evaluation performed.
+Dev only. Keep this checkout separate. Run only on public drawings with --no-export.
+name: public-proof-probe
+model_api: openai-compatible/glm-5.3-flash
+model_base_url: https://api.z.ai/api/coding/paas/v4
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+serve: /opt/harness/venv/bin/python {src}/public_probe.py
+== kit check on the GLM probe ==
+[PASS] submission.yaml: public-proof-probe: openai-compatible/glm-5.3-flash, egress api.z.ai:443
+[WARN] files: not committed (the server builds a commit): .gitignore, LICENSE, NOTICE, README.md, control.py and 11 more
+[PASS] build: bundle 187 MiB, built in 37 s; image plebench-serve:11a66d37cd3cce6e
+[PASS] model: glm-5.3-flash (openai-compatible) answered in 3.3 s through the egress proxy
+[PASS] listen: websocket accepted 1 s after start
+[PASS] smoke: hello.txt written, done in 6 s with 8 request(s), 433 in / 215 out tokens; final message 'done'
+[WARN] mcp: done after 6 request(s), but /app/mcp.txt holds 'cat: /app/mcp.txt: No such file or directory'; held-out tasks can expose MCP servers like this one (docs/protocol.md)
+[WARN] artifacts: no artifacts/ yet: `uv run python eval/run.py /root/ple-work/r2/glm-probe` writes it
+
+the stages that ran pass, but model_api names a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md) (logs in /root/.cache/plebench/public-proof-probe)
+kit check exit: 0
+== stage json ==
+PASS submission.yaml - public-proof-probe: openai-compatible/glm-5.3-flash, egress api.z.ai:443
+WARN files - not committed (the server builds a commit): .gitignore, LICENSE, NOTICE, README.md, control.py and 11 more
+PASS build - bundle 187 MiB, built in 37 s; image plebench-serve:11a66d37cd3cce6e
+PASS model - glm-5.3-flash (openai-compatible) answered in 3.3 s through the egress proxy
+PASS listen - websocket accepted 1 s after start
+PASS smoke - hello.txt written, done in 6 s with 8 request(s), 433 in / 215 out tokens; final message 'done'
+WARN mcp - done after 6 request(s), but /app/mcp.txt holds 'cat: /app/mcp.txt: No such file or directory'; held-out tasks can expose MCP servers like this one (docs/protoc
+WARN artifacts - no artifacts/ yet: `uv run python eval/run.py /root/ple-work/r2/glm-probe` writes it
+== smoke / mcp outcomes ==
+--- smoke
+completed done | requests 8 | usage {'input_tokens': 433, 'output_tokens': 215, 'cache_read_tokens': 0} | final: done
+--- mcp
+completed done | requests 6 | usage {'input_tokens': 2779, 'output_tokens': 11097, 'cache_read_tokens': 960} | final: Incomplete. Required evidence or verification is missing. No approval was issued.
+== harness log lines ==
