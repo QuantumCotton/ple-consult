@@ -30,7 +30,7 @@ The five answers as written: the evidence classes (edge spans ≥ 95 % within 1 
 
 ## 5. Independent check
 
-Appended when the agent reports.
+A separate agent (no shared context, read-only) verified, by command: archive digest `0973547e…` matches the header and the Telegram backup; 40-member zip, 39/39 SHA256SUMS entries OK; the unpacked bundle, the repository copy and the backup are byte-identical (the repository copy's only extra is the expected `PLE-Round-02.txt`); entry diff against Round 1 — changed exactly `gateway.py`, `reader.py`, `serve.py`, `wire.py`, 11 files identical; `submission.yaml` line 2 is exactly `model_api: google-cloud/gemini-3.8-flash`, zero `model_base_url` and zero debug-logger hits in `entry/`; zero secret hits across the bundle; `prepare.sh` whitelists exactly 15 files. Verdict: **ALL VERIFIED**. Its one scratch file (`verify_backup_r02.py`, the replay script) is kept under the rig's scratch, not in this repository.
 
 ## 6. The model question, for Chris
 
