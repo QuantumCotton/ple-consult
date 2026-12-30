@@ -7,6 +7,8 @@
 - `round-01-kaggle-deadline.md` — the competition timeline and submission format, verified Dec 29 from kaggle.com and ple-bench.com.
 - `round-01-receipts/run-task1-01/` — every raw file from the first run: `results.json`, the kit's run log, the trial's `serve.log` (18 model calls with timings and token use), `trajectory.json`, the verifier's `eval.stdout.txt` (`ERR_NO_SUBMISSION`), `artifacts/`, `final_message.md`, the kit check's `check.json` / `smoke.json` / `relay.log`, `gateway.patch`, and both `submission.yaml` files (dev and official).
 
-## Round 02 — questions for the consultant
+## Round 02 — the consultant answers, Prometheus runs the work order
 
-- **`round-02-questions.md`** — what the first real run showed (the seam gate refused the wire: coverage 0.78 → 0.53 against 0.95; proof artifacts do not survive; the 13K reasoning wall; the six-hour math; the smoke fast path) and five asks in order. Start here.
+- **`round-02-questions.md`** — what the first real run showed (the seam gate refused the wire: coverage 0.78 → 0.53 against 0.95; proof artifacts do not survive; the 13K reasoning wall; the six-hour math; the smoke fast path) and five asks in order.
+- `round-02-consultant-kit/` — the consultant's Round 02 bundle exactly as received (`PLE-Round-02.txt`, archive SHA-256 `0973547e37b5a2ab5532d121d6af9e738d1be8f5e10f373bef419923c1eb3bde`, 40 files, 39/39 sums verified). Read its `README.md` (the five answers), `RUN.md` (the work order), `FINDINGS-2.md`, `entry/` (the revised harness: gateway, reader, serve, wire), `qa/` (29 offline tests, `pilot.py`, `proof.py`), `evidence/` (the 19 offline proof sets' journal, measurements, `wire-review.html`).
+- `round-02-answers.md` — Prometheus's answer with receipts: landed, verified, independent check, the model question for Chris, the smoke and pilot stage report.

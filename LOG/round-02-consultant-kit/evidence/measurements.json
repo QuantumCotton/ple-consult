@@ -1,0 +1,4196 @@
+{
+  "summary": {
+    "original": {
+      "regions": 19,
+      "screen_met": 9,
+      "spans": 36,
+      "spans_met": 17,
+      "min_span_fraction": 0.0,
+      "min_wire_support": 0.767136,
+      "min_axis_coverage": 0.0
+    },
+    "revised": {
+      "regions": 19,
+      "screen_met": 19,
+      "spans": 36,
+      "spans_met": 36,
+      "min_span_fraction": 0.9927272727272727,
+      "min_wire_support": 0.993605,
+      "min_axis_coverage": 1.0
+    },
+    "recovered_attempts": 19,
+    "journal_bytes": 99686,
+    "source_sha256": {
+      "A-101.png": "3b7f861d29d6355b5c2bd61608bc2d019ada19b3cd384f230ae6ffa21bb8069a",
+      "A-301.png": "28e06c02a73c41b9507acb370a34b177da9d4d2de72a10b18ff51d192fd243c6",
+      "A-601.png": "73a987b96a5e0f432f7a1924e27b31e376747839a909ecd6577a19cb07545083",
+      "A-602.png": "58b826d54dcc55380f44816c9c6900f50d416e9890d188fe7e04d4b547f4aeb1",
+      "E-101.png": "78840e8698d23f7f00f48b5ffc28b705ece15c60a275e79862d1f2778166b910",
+      "F-101.png": "75be375cbfcbcdddf11df8a4cee5163173988351a74060604fcdcd50c92cbca0",
+      "M-101.png": "45944326d92c520cfbef7eb1dcb4a00eea2c54bfc42362712bad0f10eb9384ea"
+    }
+  },
+  "views": {
+    "A-101/equipment-plan": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 3799,
+              "miss_px": 24,
+              "coverage": 0.993683
+            },
+            "V": {
+              "ink_px": 1769,
+              "miss_px": 32,
+              "coverage": 0.981911
+            },
+            "wire_px": 23699,
+            "extra_px": 1563,
+            "precision": 0.934048
+          },
+          "NW": {
+            "H": {
+              "ink_px": 1123,
+              "miss_px": 13,
+              "coverage": 0.988424
+            },
+            "V": {
+              "ink_px": 445,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 6635,
+            "extra_px": 351,
+            "precision": 0.947099
+          },
+          "NE": {
+            "H": {
+              "ink_px": 854,
+              "miss_px": 11,
+              "coverage": 0.987119
+            },
+            "V": {
+              "ink_px": 414,
+              "miss_px": 30,
+              "coverage": 0.927536
+            },
+            "wire_px": 4732,
+            "extra_px": 262,
+            "precision": 0.944632
+          },
+          "SW": {
+            "H": {
+              "ink_px": 1127,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 502,
+              "miss_px": 2,
+              "coverage": 0.996016
+            },
+            "wire_px": 7401,
+            "extra_px": 513,
+            "precision": 0.930685
+          },
+          "SE": {
+            "H": {
+              "ink_px": 695,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 408,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4931,
+            "extra_px": 450,
+            "precision": 0.908741
+          }
+        },
+        "failures": [
+          "NE missing V edge"
+        ],
+        "original_mask": {
+          "ink_px": 19414,
+          "wire_px": 23699,
+          "miss_px": 2570,
+          "extra_px": 1572,
+          "coverage": 0.867621,
+          "precision": 0.933668
+        },
+        "own_mask": {
+          "ink_px": 19414,
+          "wire_px": 23699,
+          "miss_px": 2570,
+          "extra_px": 1572,
+          "coverage": 0.867621,
+          "precision": 0.933668
+        },
+        "control": {
+          "north wall, east segment": {
+            "covered": 155,
+            "length": 155,
+            "pass": true
+          },
+          "west wall": {
+            "covered": 244,
+            "length": 244,
+            "pass": true
+          },
+          "row F face": {
+            "covered": 238,
+            "length": 238,
+            "pass": true
+          },
+          "row A bottom": {
+            "covered": 225,
+            "length": 225,
+            "pass": true
+          },
+          "row F first divider": {
+            "covered": 14,
+            "length": 14,
+            "pass": true
+          },
+          "row A first divider": {
+            "covered": 15,
+            "length": 15,
+            "pass": true
+          },
+          "south wall": {
+            "covered": 349,
+            "length": 349,
+            "pass": true
+          }
+        }
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 3799,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1769,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 14857,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 1123,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 445,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4276,
+            "extra_px": 12,
+            "precision": 0.997194
+          },
+          "NE": {
+            "H": {
+              "ink_px": 854,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 414,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 3201,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 1127,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 502,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4399,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 695,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 408,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2981,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 19414,
+          "wire_px": 14857,
+          "miss_px": 3186,
+          "extra_px": 22,
+          "coverage": 0.835892,
+          "precision": 0.998519
+        },
+        "own_mask": {
+          "ink_px": 19442,
+          "wire_px": 14857,
+          "miss_px": 3186,
+          "extra_px": 0,
+          "coverage": 0.836128,
+          "precision": 1.0
+        },
+        "control": {
+          "north wall, east segment": {
+            "covered": 155,
+            "length": 155,
+            "pass": true
+          },
+          "west wall": {
+            "covered": 244,
+            "length": 244,
+            "pass": true
+          },
+          "row F face": {
+            "covered": 238,
+            "length": 238,
+            "pass": true
+          },
+          "row A bottom": {
+            "covered": 225,
+            "length": 225,
+            "pass": true
+          },
+          "row F first divider": {
+            "covered": 14,
+            "length": 14,
+            "pass": true
+          },
+          "row A first divider": {
+            "covered": 15,
+            "length": 15,
+            "pass": true
+          },
+          "south wall": {
+            "covered": 349,
+            "length": 349,
+            "pass": true
+          }
+        }
+      }
+    },
+    "A-101/aisle-end": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 525,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 962,
+              "miss_px": 223,
+              "coverage": 0.768191
+            },
+            "wire_px": 4903,
+            "extra_px": 551,
+            "precision": 0.88762
+          },
+          "NW": {
+            "H": {
+              "ink_px": 58,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 201,
+              "miss_px": 91,
+              "coverage": 0.547264
+            },
+            "wire_px": 963,
+            "extra_px": 153,
+            "precision": 0.841121
+          },
+          "NE": {
+            "H": {
+              "ink_px": 194,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 237,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1658,
+            "extra_px": 70,
+            "precision": 0.95778
+          },
+          "SW": {
+            "H": {
+              "ink_px": 79,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 242,
+              "miss_px": 132,
+              "coverage": 0.454545
+            },
+            "wire_px": 1065,
+            "extra_px": 248,
+            "precision": 0.767136
+          },
+          "SE": {
+            "H": {
+              "ink_px": 194,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 282,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1217,
+            "extra_px": 80,
+            "precision": 0.934265
+          }
+        },
+        "failures": [
+          "NW missing V edge",
+          "NW unsupported wire",
+          "SW missing V edge",
+          "SW unsupported wire"
+        ],
+        "original_mask": {
+          "ink_px": 3156,
+          "wire_px": 4903,
+          "miss_px": 96,
+          "extra_px": 551,
+          "coverage": 0.969582,
+          "precision": 0.88762
+        },
+        "own_mask": {
+          "ink_px": 3156,
+          "wire_px": 4903,
+          "miss_px": 96,
+          "extra_px": 551,
+          "coverage": 0.969582,
+          "precision": 0.88762
+        },
+        "control": {}
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 525,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 962,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2768,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 58,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 201,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 527,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 194,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 237,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1036,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 79,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 242,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 502,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 194,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 282,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 703,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 3156,
+          "wire_px": 2768,
+          "miss_px": 110,
+          "extra_px": 0,
+          "coverage": 0.965146,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 3156,
+          "wire_px": 2768,
+          "miss_px": 110,
+          "extra_px": 0,
+          "coverage": 0.965146,
+          "precision": 1.0
+        },
+        "control": {}
+      }
+    },
+    "A-301/section": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 3006,
+              "miss_px": 2287,
+              "coverage": 0.239188
+            },
+            "V": {
+              "ink_px": 1399,
+              "miss_px": 1275,
+              "coverage": 0.088635
+            },
+            "wire_px": 11089,
+            "extra_px": 2126,
+            "precision": 0.808278
+          },
+          "NW": {
+            "H": {
+              "ink_px": 568,
+              "miss_px": 440,
+              "coverage": 0.225352
+            },
+            "V": {
+              "ink_px": 72,
+              "miss_px": 72,
+              "coverage": 0.0
+            },
+            "wire_px": 2069,
+            "extra_px": 354,
+            "precision": 0.828903
+          },
+          "NE": {
+            "H": {
+              "ink_px": 1017,
+              "miss_px": 787,
+              "coverage": 0.226155
+            },
+            "V": {
+              "ink_px": 246,
+              "miss_px": 240,
+              "coverage": 0.02439
+            },
+            "wire_px": 2828,
+            "extra_px": 588,
+            "precision": 0.792079
+          },
+          "SW": {
+            "H": {
+              "ink_px": 710,
+              "miss_px": 536,
+              "coverage": 0.24507
+            },
+            "V": {
+              "ink_px": 377,
+              "miss_px": 264,
+              "coverage": 0.299735
+            },
+            "wire_px": 3090,
+            "extra_px": 686,
+            "precision": 0.777994
+          },
+          "SE": {
+            "H": {
+              "ink_px": 711,
+              "miss_px": 524,
+              "coverage": 0.26301
+            },
+            "V": {
+              "ink_px": 704,
+              "miss_px": 699,
+              "coverage": 0.007102
+            },
+            "wire_px": 3102,
+            "extra_px": 502,
+            "precision": 0.838169
+          }
+        },
+        "failures": [
+          "NW missing H edge",
+          "NW missing V edge",
+          "NW unsupported wire",
+          "NE missing H edge",
+          "NE missing V edge",
+          "NE unsupported wire",
+          "SW missing H edge",
+          "SW missing V edge",
+          "SW unsupported wire",
+          "SE missing H edge",
+          "SE missing V edge",
+          "SE unsupported wire"
+        ],
+        "original_mask": {
+          "ink_px": 23933,
+          "wire_px": 11089,
+          "miss_px": 14476,
+          "extra_px": 2295,
+          "coverage": 0.395145,
+          "precision": 0.793038
+        },
+        "own_mask": {
+          "ink_px": 23933,
+          "wire_px": 11089,
+          "miss_px": 14476,
+          "extra_px": 2295,
+          "coverage": 0.395145,
+          "precision": 0.793038
+        },
+        "control": {
+          "ceiling slab upper edge": {
+            "covered": 0,
+            "length": 351,
+            "pass": false
+          },
+          "soffit": {
+            "covered": 0,
+            "length": 275,
+            "pass": false
+          },
+          "containment roof": {
+            "covered": 0,
+            "length": 186,
+            "pass": false
+          },
+          "cabinet left edge": {
+            "covered": 0,
+            "length": 153,
+            "pass": false
+          },
+          "cabinet right edge": {
+            "covered": 0,
+            "length": 153,
+            "pass": false
+          },
+          "cabinet internal division": {
+            "covered": 0,
+            "length": 151,
+            "pass": false
+          },
+          "access floor top": {
+            "covered": 0,
+            "length": 351,
+            "pass": false
+          },
+          "structural slab top": {
+            "covered": 0,
+            "length": 351,
+            "pass": false
+          },
+          "structural slab bottom": {
+            "covered": 0,
+            "length": 351,
+            "pass": false
+          }
+        }
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 3006,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1399,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 8712,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 568,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 72,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1631,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 1017,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 246,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2348,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 710,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 377,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2025,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 711,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 704,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2708,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 23933,
+          "wire_px": 8712,
+          "miss_px": 14281,
+          "extra_px": 33,
+          "coverage": 0.403293,
+          "precision": 0.996212
+        },
+        "own_mask": {
+          "ink_px": 23967,
+          "wire_px": 8712,
+          "miss_px": 14281,
+          "extra_px": 0,
+          "coverage": 0.404139,
+          "precision": 1.0
+        },
+        "control": {
+          "ceiling slab upper edge": {
+            "covered": 351,
+            "length": 351,
+            "pass": true
+          },
+          "soffit": {
+            "covered": 273,
+            "length": 275,
+            "pass": true
+          },
+          "containment roof": {
+            "covered": 186,
+            "length": 186,
+            "pass": true
+          },
+          "cabinet left edge": {
+            "covered": 153,
+            "length": 153,
+            "pass": true
+          },
+          "cabinet right edge": {
+            "covered": 153,
+            "length": 153,
+            "pass": true
+          },
+          "cabinet internal division": {
+            "covered": 151,
+            "length": 151,
+            "pass": true
+          },
+          "access floor top": {
+            "covered": 351,
+            "length": 351,
+            "pass": true
+          },
+          "structural slab top": {
+            "covered": 351,
+            "length": 351,
+            "pass": true
+          },
+          "structural slab bottom": {
+            "covered": 351,
+            "length": 351,
+            "pass": true
+          }
+        }
+      }
+    },
+    "A-301/floor": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 254,
+              "miss_px": 254,
+              "coverage": 0.0
+            },
+            "V": {
+              "ink_px": 439,
+              "miss_px": 304,
+              "coverage": 0.307517
+            },
+            "wire_px": 2197,
+            "extra_px": 137,
+            "precision": 0.937642
+          },
+          "NW": {
+            "H": {
+              "ink_px": 49,
+              "miss_px": 49,
+              "coverage": 0.0
+            },
+            "V": {
+              "ink_px": 130,
+              "miss_px": 89,
+              "coverage": 0.315385
+            },
+            "wire_px": 522,
+            "extra_px": 41,
+            "precision": 0.921456
+          },
+          "NE": {
+            "H": {
+              "ink_px": 49,
+              "miss_px": 49,
+              "coverage": 0.0
+            },
+            "V": {
+              "ink_px": 128,
+              "miss_px": 83,
+              "coverage": 0.351562
+            },
+            "wire_px": 587,
+            "extra_px": 11,
+            "precision": 0.981261
+          },
+          "SW": {
+            "H": {
+              "ink_px": 73,
+              "miss_px": 73,
+              "coverage": 0.0
+            },
+            "V": {
+              "ink_px": 89,
+              "miss_px": 66,
+              "coverage": 0.258427
+            },
+            "wire_px": 549,
+            "extra_px": 49,
+            "precision": 0.910747
+          },
+          "SE": {
+            "H": {
+              "ink_px": 83,
+              "miss_px": 83,
+              "coverage": 0.0
+            },
+            "V": {
+              "ink_px": 92,
+              "miss_px": 66,
+              "coverage": 0.282609
+            },
+            "wire_px": 539,
+            "extra_px": 39,
+            "precision": 0.927644
+          }
+        },
+        "failures": [
+          "NW missing H edge",
+          "NW missing V edge",
+          "NE missing H edge",
+          "NE missing V edge",
+          "SW missing H edge",
+          "SW missing V edge",
+          "SE missing H edge",
+          "SE missing V edge"
+        ],
+        "original_mask": {
+          "ink_px": 3289,
+          "wire_px": 2197,
+          "miss_px": 1415,
+          "extra_px": 148,
+          "coverage": 0.569778,
+          "precision": 0.932635
+        },
+        "own_mask": {
+          "ink_px": 3289,
+          "wire_px": 2197,
+          "miss_px": 1415,
+          "extra_px": 148,
+          "coverage": 0.569778,
+          "precision": 0.932635
+        },
+        "control": {
+          "access panel": {
+            "covered": 0,
+            "length": 94,
+            "pass": false
+          },
+          "pedestal": {
+            "covered": 0,
+            "length": 65,
+            "pass": false
+          },
+          "slab base": {
+            "covered": 0,
+            "length": 91,
+            "pass": false
+          }
+        }
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 254,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 439,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1569,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 49,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 130,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 367,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 49,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 128,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 391,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 73,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 89,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 408,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 83,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 92,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 403,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 3289,
+          "wire_px": 1569,
+          "miss_px": 1432,
+          "extra_px": 0,
+          "coverage": 0.564609,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 3289,
+          "wire_px": 1569,
+          "miss_px": 1432,
+          "extra_px": 0,
+          "coverage": 0.564609,
+          "precision": 1.0
+        },
+        "control": {
+          "access panel": {
+            "covered": 94,
+            "length": 94,
+            "pass": true
+          },
+          "pedestal": {
+            "covered": 65,
+            "length": 65,
+            "pass": true
+          },
+          "slab base": {
+            "covered": 91,
+            "length": 91,
+            "pass": true
+          }
+        }
+      }
+    },
+    "A-301/containment": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 1009,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 497,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2977,
+            "extra_px": 188,
+            "precision": 0.936849
+          },
+          "NW": {
+            "H": {
+              "ink_px": 355,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 122,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 992,
+            "extra_px": 73,
+            "precision": 0.926411
+          },
+          "NE": {
+            "H": {
+              "ink_px": 372,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 122,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1031,
+            "extra_px": 115,
+            "precision": 0.888458
+          },
+          "SW": {
+            "H": {
+              "ink_px": 140,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 93,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 499,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 142,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 160,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 455,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [
+          "NE unsupported wire"
+        ],
+        "original_mask": {
+          "ink_px": 1854,
+          "wire_px": 2977,
+          "miss_px": 58,
+          "extra_px": 188,
+          "coverage": 0.968716,
+          "precision": 0.936849
+        },
+        "own_mask": {
+          "ink_px": 1854,
+          "wire_px": 2977,
+          "miss_px": 58,
+          "extra_px": 188,
+          "coverage": 0.968716,
+          "precision": 0.936849
+        },
+        "control": {}
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 1009,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 497,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2067,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 355,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 122,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 656,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 372,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 122,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 672,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 140,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 93,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 357,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 142,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 160,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 382,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 1854,
+          "wire_px": 2067,
+          "miss_px": 69,
+          "extra_px": 0,
+          "coverage": 0.962783,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 1854,
+          "wire_px": 2067,
+          "miss_px": 69,
+          "extra_px": 0,
+          "coverage": 0.962783,
+          "precision": 1.0
+        },
+        "control": {}
+      }
+    },
+    "A-301/unit": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 231,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 463,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1625,
+            "extra_px": 2,
+            "precision": 0.998769
+          },
+          "NW": {
+            "H": {
+              "ink_px": 39,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 142,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 356,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 41,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 109,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 341,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 74,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 117,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 510,
+            "extra_px": 1,
+            "precision": 0.998039
+          },
+          "SE": {
+            "H": {
+              "ink_px": 77,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 95,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 418,
+            "extra_px": 1,
+            "precision": 0.997608
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 1408,
+          "wire_px": 1625,
+          "miss_px": 204,
+          "extra_px": 2,
+          "coverage": 0.855114,
+          "precision": 0.998769
+        },
+        "own_mask": {
+          "ink_px": 1408,
+          "wire_px": 1625,
+          "miss_px": 204,
+          "extra_px": 2,
+          "coverage": 0.855114,
+          "precision": 0.998769
+        },
+        "control": {}
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 231,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 463,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1425,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 39,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 142,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 295,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 41,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 109,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 275,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 74,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 117,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 479,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 77,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 95,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 376,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 1408,
+          "wire_px": 1425,
+          "miss_px": 183,
+          "extra_px": 0,
+          "coverage": 0.870028,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 1408,
+          "wire_px": 1425,
+          "miss_px": 183,
+          "extra_px": 0,
+          "coverage": 0.870028,
+          "precision": 1.0
+        },
+        "control": {}
+      }
+    },
+    "A-601/elevation": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 128,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 469,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1104,
+            "extra_px": 2,
+            "precision": 0.998188
+          },
+          "NW": {
+            "H": {
+              "ink_px": 27,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 138,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 236,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 25,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 69,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 278,
+            "extra_px": 1,
+            "precision": 0.996403
+          },
+          "SW": {
+            "H": {
+              "ink_px": 38,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 175,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 272,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 38,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 87,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 318,
+            "extra_px": 1,
+            "precision": 0.996855
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 1362,
+          "wire_px": 1104,
+          "miss_px": 489,
+          "extra_px": 2,
+          "coverage": 0.640969,
+          "precision": 0.998188
+        },
+        "own_mask": {
+          "ink_px": 1362,
+          "wire_px": 1104,
+          "miss_px": 489,
+          "extra_px": 2,
+          "coverage": 0.640969,
+          "precision": 0.998188
+        },
+        "control": {}
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 128,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 469,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 946,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 27,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 138,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 236,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 25,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 69,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 208,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 38,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 175,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 272,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 38,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 87,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 230,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 1362,
+          "wire_px": 946,
+          "miss_px": 489,
+          "extra_px": 0,
+          "coverage": 0.640969,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 1362,
+          "wire_px": 946,
+          "miss_px": 489,
+          "extra_px": 0,
+          "coverage": 0.640969,
+          "precision": 1.0
+        },
+        "control": {}
+      }
+    },
+    "A-601/sequence": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 913,
+              "miss_px": 13,
+              "coverage": 0.985761
+            },
+            "V": {
+              "ink_px": 1193,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 3151,
+            "extra_px": 263,
+            "precision": 0.916534
+          },
+          "NW": {
+            "H": {
+              "ink_px": 180,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 291,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 827,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 156,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 259,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 427,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 306,
+              "miss_px": 13,
+              "coverage": 0.957516
+            },
+            "V": {
+              "ink_px": 340,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1292,
+            "extra_px": 263,
+            "precision": 0.79644
+          },
+          "SE": {
+            "H": {
+              "ink_px": 271,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 303,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 605,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [
+          "SW unsupported wire"
+        ],
+        "original_mask": {
+          "ink_px": 2440,
+          "wire_px": 3151,
+          "miss_px": 154,
+          "extra_px": 263,
+          "coverage": 0.936885,
+          "precision": 0.916534
+        },
+        "own_mask": {
+          "ink_px": 2440,
+          "wire_px": 3151,
+          "miss_px": 154,
+          "extra_px": 263,
+          "coverage": 0.936885,
+          "precision": 0.916534
+        },
+        "control": {
+          "west block bottom": {
+            "covered": 132,
+            "length": 132,
+            "pass": true
+          },
+          "heavy divider": {
+            "covered": 36,
+            "length": 36,
+            "pass": true
+          },
+          "east block top": {
+            "covered": 68,
+            "length": 68,
+            "pass": true
+          }
+        }
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 913,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1193,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2335,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 180,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 291,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 553,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 156,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 259,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 427,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 306,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 340,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 756,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 271,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 303,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 599,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 2440,
+          "wire_px": 2335,
+          "miss_px": 169,
+          "extra_px": 0,
+          "coverage": 0.930738,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 2440,
+          "wire_px": 2335,
+          "miss_px": 169,
+          "extra_px": 0,
+          "coverage": 0.930738,
+          "precision": 1.0
+        },
+        "control": {
+          "west block bottom": {
+            "covered": 132,
+            "length": 132,
+            "pass": true
+          },
+          "heavy divider": {
+            "covered": 36,
+            "length": 36,
+            "pass": true
+          },
+          "east block top": {
+            "covered": 68,
+            "length": 68,
+            "pass": true
+          }
+        }
+      }
+    },
+    "A-601/key-plan": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 824,
+              "miss_px": 477,
+              "coverage": 0.421117
+            },
+            "V": {
+              "ink_px": 286,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4458,
+            "extra_px": 197,
+            "precision": 0.95581
+          },
+          "NW": {
+            "H": {
+              "ink_px": 252,
+              "miss_px": 157,
+              "coverage": 0.376984
+            },
+            "V": {
+              "ink_px": 77,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1367,
+            "extra_px": 77,
+            "precision": 0.943672
+          },
+          "NE": {
+            "H": {
+              "ink_px": 187,
+              "miss_px": 98,
+              "coverage": 0.475936
+            },
+            "V": {
+              "ink_px": 77,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 883,
+            "extra_px": 22,
+            "precision": 0.975085
+          },
+          "SW": {
+            "H": {
+              "ink_px": 231,
+              "miss_px": 146,
+              "coverage": 0.367965
+            },
+            "V": {
+              "ink_px": 66,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1359,
+            "extra_px": 76,
+            "precision": 0.944077
+          },
+          "SE": {
+            "H": {
+              "ink_px": 154,
+              "miss_px": 76,
+              "coverage": 0.506494
+            },
+            "V": {
+              "ink_px": 66,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 849,
+            "extra_px": 22,
+            "precision": 0.974087
+          }
+        },
+        "failures": [
+          "NW missing H edge",
+          "NE missing H edge",
+          "SW missing H edge",
+          "SE missing H edge"
+        ],
+        "original_mask": {
+          "ink_px": 2943,
+          "wire_px": 4458,
+          "miss_px": 113,
+          "extra_px": 197,
+          "coverage": 0.961604,
+          "precision": 0.95581
+        },
+        "own_mask": {
+          "ink_px": 2943,
+          "wire_px": 4458,
+          "miss_px": 113,
+          "extra_px": 197,
+          "coverage": 0.961604,
+          "precision": 0.95581
+        },
+        "control": {}
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 824,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 286,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2446,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 252,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 77,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 718,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 187,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 77,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 489,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 231,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 66,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 741,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 154,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 66,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 498,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 2943,
+          "wire_px": 2446,
+          "miss_px": 171,
+          "extra_px": 0,
+          "coverage": 0.941896,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 2943,
+          "wire_px": 2446,
+          "miss_px": 171,
+          "extra_px": 0,
+          "coverage": 0.941896,
+          "precision": 1.0
+        },
+        "control": {}
+      }
+    },
+    "A-602/vertical-budget": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 729,
+              "miss_px": 387,
+              "coverage": 0.469136
+            },
+            "V": {
+              "ink_px": 286,
+              "miss_px": 51,
+              "coverage": 0.821678
+            },
+            "wire_px": 3700,
+            "extra_px": 101,
+            "precision": 0.972703
+          },
+          "NW": {
+            "H": {
+              "ink_px": 108,
+              "miss_px": 108,
+              "coverage": 0.0
+            },
+            "V": {
+              "ink_px": 15,
+              "miss_px": 15,
+              "coverage": 0.0
+            },
+            "wire_px": 761,
+            "extra_px": 18,
+            "precision": 0.976347
+          },
+          "NE": {
+            "H": {
+              "ink_px": 82,
+              "miss_px": 82,
+              "coverage": 0.0
+            },
+            "V": {
+              "ink_px": 133,
+              "miss_px": 14,
+              "coverage": 0.894737
+            },
+            "wire_px": 647,
+            "extra_px": 6,
+            "precision": 0.990726
+          },
+          "SW": {
+            "H": {
+              "ink_px": 309,
+              "miss_px": 117,
+              "coverage": 0.621359
+            },
+            "V": {
+              "ink_px": 11,
+              "miss_px": 11,
+              "coverage": 0.0
+            },
+            "wire_px": 1241,
+            "extra_px": 51,
+            "precision": 0.958904
+          },
+          "SE": {
+            "H": {
+              "ink_px": 230,
+              "miss_px": 80,
+              "coverage": 0.652174
+            },
+            "V": {
+              "ink_px": 127,
+              "miss_px": 11,
+              "coverage": 0.913386
+            },
+            "wire_px": 1051,
+            "extra_px": 26,
+            "precision": 0.975262
+          }
+        },
+        "failures": [
+          "NW missing H edge",
+          "NW missing V edge",
+          "NE missing H edge",
+          "NE missing V edge",
+          "SW missing H edge",
+          "SW missing V edge",
+          "SE missing H edge",
+          "SE missing V edge"
+        ],
+        "original_mask": {
+          "ink_px": 6240,
+          "wire_px": 3700,
+          "miss_px": 2156,
+          "extra_px": 101,
+          "coverage": 0.654487,
+          "precision": 0.972703
+        },
+        "own_mask": {
+          "ink_px": 6240,
+          "wire_px": 3700,
+          "miss_px": 2156,
+          "extra_px": 101,
+          "coverage": 0.654487,
+          "precision": 0.972703
+        },
+        "control": {
+          "ceiling slab top": {
+            "covered": 0,
+            "length": 154,
+            "pass": false
+          },
+          "ceiling slab soffit": {
+            "covered": 0,
+            "length": 154,
+            "pass": false
+          },
+          "finished floor": {
+            "covered": 154,
+            "length": 154,
+            "pass": true
+          },
+          "structural slab": {
+            "covered": 0,
+            "length": 154,
+            "pass": false
+          }
+        }
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 729,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 286,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2870,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 108,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 15,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 460,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 82,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 133,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 480,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 309,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 11,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 953,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 230,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 127,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 977,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 6240,
+          "wire_px": 2870,
+          "miss_px": 2649,
+          "extra_px": 68,
+          "coverage": 0.575481,
+          "precision": 0.976307
+        },
+        "own_mask": {
+          "ink_px": 6298,
+          "wire_px": 2870,
+          "miss_px": 2649,
+          "extra_px": 0,
+          "coverage": 0.57939,
+          "precision": 1.0
+        },
+        "control": {
+          "ceiling slab top": {
+            "covered": 154,
+            "length": 154,
+            "pass": true
+          },
+          "ceiling slab soffit": {
+            "covered": 154,
+            "length": 154,
+            "pass": true
+          },
+          "finished floor": {
+            "covered": 154,
+            "length": 154,
+            "pass": true
+          },
+          "structural slab": {
+            "covered": 154,
+            "length": 154,
+            "pass": true
+          }
+        }
+      }
+    },
+    "A-602/types": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 562,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 669,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1630,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 48,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 181,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 257,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 126,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 240,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 553,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 140,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 108,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 271,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 248,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 140,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 549,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 1380,
+          "wire_px": 1630,
+          "miss_px": 33,
+          "extra_px": 0,
+          "coverage": 0.976087,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 1380,
+          "wire_px": 1630,
+          "miss_px": 33,
+          "extra_px": 0,
+          "coverage": 0.976087,
+          "precision": 1.0
+        },
+        "control": {}
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 562,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 669,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1473,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 48,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 181,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 243,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 126,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 240,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 490,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 140,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 108,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 262,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 248,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 140,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 478,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 1380,
+          "wire_px": 1473,
+          "miss_px": 57,
+          "extra_px": 0,
+          "coverage": 0.958696,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 1380,
+          "wire_px": 1473,
+          "miss_px": 57,
+          "extra_px": 0,
+          "coverage": 0.958696,
+          "precision": 1.0
+        },
+        "control": {}
+      }
+    },
+    "A-602/key-plan": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 824,
+              "miss_px": 572,
+              "coverage": 0.305825
+            },
+            "V": {
+              "ink_px": 284,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4618,
+            "extra_px": 329,
+            "precision": 0.928757
+          },
+          "NW": {
+            "H": {
+              "ink_px": 218,
+              "miss_px": 123,
+              "coverage": 0.43578
+            },
+            "V": {
+              "ink_px": 67,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1212,
+            "extra_px": 65,
+            "precision": 0.94637
+          },
+          "NE": {
+            "H": {
+              "ink_px": 167,
+              "miss_px": 78,
+              "coverage": 0.532934
+            },
+            "V": {
+              "ink_px": 67,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 791,
+            "extra_px": 20,
+            "precision": 0.974716
+          },
+          "SW": {
+            "H": {
+              "ink_px": 265,
+              "miss_px": 229,
+              "coverage": 0.135849
+            },
+            "V": {
+              "ink_px": 75,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1600,
+            "extra_px": 158,
+            "precision": 0.90125
+          },
+          "SE": {
+            "H": {
+              "ink_px": 174,
+              "miss_px": 142,
+              "coverage": 0.183908
+            },
+            "V": {
+              "ink_px": 75,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1015,
+            "extra_px": 86,
+            "precision": 0.915271
+          }
+        },
+        "failures": [
+          "NW missing H edge",
+          "NE missing H edge",
+          "SW missing H edge",
+          "SE missing H edge"
+        ],
+        "original_mask": {
+          "ink_px": 2971,
+          "wire_px": 4618,
+          "miss_px": 98,
+          "extra_px": 329,
+          "coverage": 0.967014,
+          "precision": 0.928757
+        },
+        "own_mask": {
+          "ink_px": 2971,
+          "wire_px": 4618,
+          "miss_px": 98,
+          "extra_px": 329,
+          "coverage": 0.967014,
+          "precision": 0.928757
+        },
+        "control": {}
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 824,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 284,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2518,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 218,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 67,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 679,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 167,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 67,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 478,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 265,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 75,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 819,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 174,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 75,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 542,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 2971,
+          "wire_px": 2518,
+          "miss_px": 164,
+          "extra_px": 0,
+          "coverage": 0.9448,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 2971,
+          "wire_px": 2518,
+          "miss_px": 164,
+          "extra_px": 0,
+          "coverage": 0.9448,
+          "precision": 1.0
+        },
+        "control": {}
+      }
+    },
+    "E-101/plan": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 7261,
+              "miss_px": 12,
+              "coverage": 0.998347
+            },
+            "V": {
+              "ink_px": 7104,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 22156,
+            "extra_px": 859,
+            "precision": 0.961229
+          },
+          "NW": {
+            "H": {
+              "ink_px": 2010,
+              "miss_px": 12,
+              "coverage": 0.99403
+            },
+            "V": {
+              "ink_px": 2077,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 6332,
+            "extra_px": 180,
+            "precision": 0.971573
+          },
+          "NE": {
+            "H": {
+              "ink_px": 1603,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1480,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4807,
+            "extra_px": 183,
+            "precision": 0.961931
+          },
+          "SW": {
+            "H": {
+              "ink_px": 2112,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 2167,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 6355,
+            "extra_px": 300,
+            "precision": 0.952793
+          },
+          "SE": {
+            "H": {
+              "ink_px": 1536,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1380,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4662,
+            "extra_px": 196,
+            "precision": 0.957958
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 20252,
+          "wire_px": 22156,
+          "miss_px": 1803,
+          "extra_px": 859,
+          "coverage": 0.910972,
+          "precision": 0.961229
+        },
+        "own_mask": {
+          "ink_px": 20252,
+          "wire_px": 22156,
+          "miss_px": 1803,
+          "extra_px": 859,
+          "coverage": 0.910972,
+          "precision": 0.961229
+        },
+        "control": {}
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 7261,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 7104,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 17422,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 2010,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 2077,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4851,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 1603,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1480,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 3942,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 2112,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 2167,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4801,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 1536,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1380,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 3828,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 20252,
+          "wire_px": 17422,
+          "miss_px": 2266,
+          "extra_px": 12,
+          "coverage": 0.88811,
+          "precision": 0.999311
+        },
+        "own_mask": {
+          "ink_px": 20264,
+          "wire_px": 17422,
+          "miss_px": 2266,
+          "extra_px": 0,
+          "coverage": 0.888176,
+          "precision": 1.0
+        },
+        "control": {}
+      }
+    },
+    "E-101/one-line": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 5815,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 949,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 9699,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 1039,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 301,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1760,
+            "extra_px": 11,
+            "precision": 0.99375
+          },
+          "NE": {
+            "H": {
+              "ink_px": 1410,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 150,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2152,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 1321,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 338,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2430,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 2045,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 160,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 3357,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 8841,
+          "wire_px": 9699,
+          "miss_px": 1444,
+          "extra_px": 0,
+          "coverage": 0.83667,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 8841,
+          "wire_px": 9699,
+          "miss_px": 1444,
+          "extra_px": 0,
+          "coverage": 0.83667,
+          "precision": 1.0
+        },
+        "control": {}
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 5815,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 949,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 9470,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 1039,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 301,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1720,
+            "extra_px": 11,
+            "precision": 0.993605
+          },
+          "NE": {
+            "H": {
+              "ink_px": 1410,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 150,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2115,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 1321,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 338,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2350,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 2045,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 160,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 3285,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 8841,
+          "wire_px": 9470,
+          "miss_px": 1444,
+          "extra_px": 0,
+          "coverage": 0.83667,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 8841,
+          "wire_px": 9470,
+          "miss_px": 1444,
+          "extra_px": 0,
+          "coverage": 0.83667,
+          "precision": 1.0
+        },
+        "control": {}
+      }
+    },
+    "E-101/clearance": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 120,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 129,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1485,
+            "extra_px": 1,
+            "precision": 0.999327
+          },
+          "NW": {
+            "H": {
+              "ink_px": 58,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 58,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 976,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 3,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 58,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 183,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 56,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 6,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 270,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 3,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 7,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 56,
+            "extra_px": 1,
+            "precision": 0.982143
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 1667,
+          "wire_px": 1485,
+          "miss_px": 195,
+          "extra_px": 1,
+          "coverage": 0.883023,
+          "precision": 0.999327
+        },
+        "own_mask": {
+          "ink_px": 1667,
+          "wire_px": 1485,
+          "miss_px": 195,
+          "extra_px": 1,
+          "coverage": 0.883023,
+          "precision": 0.999327
+        },
+        "control": {
+          "PDU upper edge": {
+            "covered": 57,
+            "length": 57,
+            "pass": true
+          },
+          "PDU right edge": {
+            "covered": 60,
+            "length": 60,
+            "pass": true
+          }
+        }
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 120,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 129,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1273,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 58,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 58,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 833,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 3,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 58,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 179,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 56,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 6,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 210,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 3,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 7,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 51,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 1667,
+          "wire_px": 1273,
+          "miss_px": 256,
+          "extra_px": 9,
+          "coverage": 0.846431,
+          "precision": 0.99293
+        },
+        "own_mask": {
+          "ink_px": 1676,
+          "wire_px": 1273,
+          "miss_px": 256,
+          "extra_px": 0,
+          "coverage": 0.847255,
+          "precision": 1.0
+        },
+        "control": {
+          "PDU upper edge": {
+            "covered": 57,
+            "length": 57,
+            "pass": true
+          },
+          "PDU right edge": {
+            "covered": 60,
+            "length": 60,
+            "pass": true
+          }
+        }
+      }
+    },
+    "F-101/plan": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 7082,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 6963,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 25613,
+            "extra_px": 1220,
+            "precision": 0.952368
+          },
+          "NW": {
+            "H": {
+              "ink_px": 2085,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 2167,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 7508,
+            "extra_px": 333,
+            "precision": 0.955647
+          },
+          "NE": {
+            "H": {
+              "ink_px": 1475,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1323,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 5081,
+            "extra_px": 283,
+            "precision": 0.944302
+          },
+          "SW": {
+            "H": {
+              "ink_px": 2118,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 2228,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 7761,
+            "extra_px": 311,
+            "precision": 0.959928
+          },
+          "SE": {
+            "H": {
+              "ink_px": 1404,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1245,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 5263,
+            "extra_px": 294,
+            "precision": 0.944138
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 22139,
+          "wire_px": 25613,
+          "miss_px": 1297,
+          "extra_px": 1220,
+          "coverage": 0.941416,
+          "precision": 0.952368
+        },
+        "own_mask": {
+          "ink_px": 22139,
+          "wire_px": 25613,
+          "miss_px": 1297,
+          "extra_px": 1220,
+          "coverage": 0.941416,
+          "precision": 0.952368
+        },
+        "control": {}
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 7082,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 6963,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 19254,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 2085,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 2167,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 5336,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 1475,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1323,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 3965,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 2118,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 2228,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 5718,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 1404,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1245,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4235,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 22139,
+          "wire_px": 19254,
+          "miss_px": 2115,
+          "extra_px": 0,
+          "coverage": 0.904467,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 22139,
+          "wire_px": 19254,
+          "miss_px": 2115,
+          "extra_px": 0,
+          "coverage": 0.904467,
+          "precision": 1.0
+        },
+        "control": {}
+      }
+    },
+    "F-101/relocation": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 384,
+              "miss_px": 62,
+              "coverage": 0.838542
+            },
+            "V": {
+              "ink_px": 492,
+              "miss_px": 62,
+              "coverage": 0.873984
+            },
+            "wire_px": 1634,
+            "extra_px": 36,
+            "precision": 0.977968
+          },
+          "NW": {
+            "H": {
+              "ink_px": 153,
+              "miss_px": 15,
+              "coverage": 0.901961
+            },
+            "V": {
+              "ink_px": 278,
+              "miss_px": 21,
+              "coverage": 0.92446
+            },
+            "wire_px": 707,
+            "extra_px": 12,
+            "precision": 0.983027
+          },
+          "NE": {
+            "H": {
+              "ink_px": 57,
+              "miss_px": 16,
+              "coverage": 0.719298
+            },
+            "V": {
+              "ink_px": 21,
+              "miss_px": 21,
+              "coverage": 0.0
+            },
+            "wire_px": 249,
+            "extra_px": 12,
+            "precision": 0.951807
+          },
+          "SW": {
+            "H": {
+              "ink_px": 142,
+              "miss_px": 15,
+              "coverage": 0.894366
+            },
+            "V": {
+              "ink_px": 183,
+              "miss_px": 10,
+              "coverage": 0.945355
+            },
+            "wire_px": 536,
+            "extra_px": 8,
+            "precision": 0.985075
+          },
+          "SE": {
+            "H": {
+              "ink_px": 32,
+              "miss_px": 16,
+              "coverage": 0.5
+            },
+            "V": {
+              "ink_px": 10,
+              "miss_px": 10,
+              "coverage": 0.0
+            },
+            "wire_px": 142,
+            "extra_px": 4,
+            "precision": 0.971831
+          }
+        },
+        "failures": [
+          "NW missing H edge",
+          "NW missing V edge",
+          "NE missing H edge",
+          "NE missing V edge",
+          "SW missing H edge",
+          "SW missing V edge",
+          "SE missing H edge",
+          "SE missing V edge"
+        ],
+        "original_mask": {
+          "ink_px": 2347,
+          "wire_px": 1634,
+          "miss_px": 806,
+          "extra_px": 36,
+          "coverage": 0.656583,
+          "precision": 0.977968
+        },
+        "own_mask": {
+          "ink_px": 2347,
+          "wire_px": 1634,
+          "miss_px": 806,
+          "extra_px": 36,
+          "coverage": 0.656583,
+          "precision": 0.977968
+        },
+        "control": {
+          "cabinet edge": {
+            "covered": 108,
+            "length": 108,
+            "pass": true
+          },
+          "column west": {
+            "covered": 0,
+            "length": 30,
+            "pass": false
+          },
+          "column east": {
+            "covered": 0,
+            "length": 30,
+            "pass": false
+          },
+          "column top": {
+            "covered": 0,
+            "length": 28,
+            "pass": false
+          },
+          "column bottom": {
+            "covered": 0,
+            "length": 28,
+            "pass": false
+          }
+        }
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 384,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 492,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1297,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 153,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 278,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 516,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 57,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 21,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 153,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 142,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 183,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 456,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 32,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 10,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 172,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 2347,
+          "wire_px": 1297,
+          "miss_px": 908,
+          "extra_px": 10,
+          "coverage": 0.613123,
+          "precision": 0.99229
+        },
+        "own_mask": {
+          "ink_px": 2357,
+          "wire_px": 1297,
+          "miss_px": 908,
+          "extra_px": 0,
+          "coverage": 0.614765,
+          "precision": 1.0
+        },
+        "control": {
+          "cabinet edge": {
+            "covered": 108,
+            "length": 108,
+            "pass": true
+          },
+          "column west": {
+            "covered": 30,
+            "length": 30,
+            "pass": true
+          },
+          "column east": {
+            "covered": 30,
+            "length": 30,
+            "pass": true
+          },
+          "column top": {
+            "covered": 28,
+            "length": 28,
+            "pass": true
+          },
+          "column bottom": {
+            "covered": 28,
+            "length": 28,
+            "pass": true
+          }
+        }
+      }
+    },
+    "M-101/plan": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 7401,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 8006,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 32383,
+            "extra_px": 1581,
+            "precision": 0.951178
+          },
+          "NW": {
+            "H": {
+              "ink_px": 2139,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 2388,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 9086,
+            "extra_px": 426,
+            "precision": 0.953115
+          },
+          "NE": {
+            "H": {
+              "ink_px": 1531,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1547,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 6288,
+            "extra_px": 464,
+            "precision": 0.926209
+          },
+          "SW": {
+            "H": {
+              "ink_px": 2250,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 2573,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 10233,
+            "extra_px": 293,
+            "precision": 0.971367
+          },
+          "SE": {
+            "H": {
+              "ink_px": 1481,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1498,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 6776,
+            "extra_px": 398,
+            "precision": 0.941263
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 25961,
+          "wire_px": 32383,
+          "miss_px": 2590,
+          "extra_px": 1581,
+          "coverage": 0.900235,
+          "precision": 0.951178
+        },
+        "own_mask": {
+          "ink_px": 25961,
+          "wire_px": 32383,
+          "miss_px": 2590,
+          "extra_px": 1581,
+          "coverage": 0.900235,
+          "precision": 0.951178
+        },
+        "control": {}
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 7401,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 8006,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 21887,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 2139,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 2388,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 6068,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NE": {
+            "H": {
+              "ink_px": 1531,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1547,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4272,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 2250,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 2573,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 6756,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 1481,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 1498,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4791,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 25961,
+          "wire_px": 21887,
+          "miss_px": 3724,
+          "extra_px": 0,
+          "coverage": 0.856554,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 25961,
+          "wire_px": 21887,
+          "miss_px": 3724,
+          "extra_px": 0,
+          "coverage": 0.856554,
+          "precision": 1.0
+        },
+        "control": {}
+      }
+    },
+    "M-101/detail": {
+      "original": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 584,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 898,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 4416,
+            "extra_px": 7,
+            "precision": 0.998415
+          },
+          "NW": {
+            "H": {
+              "ink_px": 151,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 331,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1417,
+            "extra_px": 5,
+            "precision": 0.996471
+          },
+          "NE": {
+            "H": {
+              "ink_px": 148,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 331,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 1437,
+            "extra_px": 2,
+            "precision": 0.998608
+          },
+          "SW": {
+            "H": {
+              "ink_px": 147,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 118,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 772,
+            "extra_px": 4,
+            "precision": 0.994819
+          },
+          "SE": {
+            "H": {
+              "ink_px": 138,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 118,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 790,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 3283,
+          "wire_px": 4416,
+          "miss_px": 146,
+          "extra_px": 7,
+          "coverage": 0.955528,
+          "precision": 0.998415
+        },
+        "own_mask": {
+          "ink_px": 3283,
+          "wire_px": 4416,
+          "miss_px": 146,
+          "extra_px": 7,
+          "coverage": 0.955528,
+          "precision": 0.998415
+        },
+        "control": {
+          "row base": {
+            "covered": 275,
+            "length": 275,
+            "pass": true
+          },
+          "row end division": {
+            "covered": 89,
+            "length": 89,
+            "pass": true
+          },
+          "unit west edge below label": {
+            "covered": 37,
+            "length": 37,
+            "pass": true
+          }
+        }
+      },
+      "revised": {
+        "axis": {
+          "all": {
+            "H": {
+              "ink_px": 584,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 898,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 2538,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "NW": {
+            "H": {
+              "ink_px": 151,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 331,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 908,
+            "extra_px": 4,
+            "precision": 0.995595
+          },
+          "NE": {
+            "H": {
+              "ink_px": 148,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 331,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 811,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SW": {
+            "H": {
+              "ink_px": 147,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 118,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 414,
+            "extra_px": 0,
+            "precision": 1.0
+          },
+          "SE": {
+            "H": {
+              "ink_px": 138,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "V": {
+              "ink_px": 118,
+              "miss_px": 0,
+              "coverage": 1.0
+            },
+            "wire_px": 405,
+            "extra_px": 0,
+            "precision": 1.0
+          }
+        },
+        "failures": [],
+        "original_mask": {
+          "ink_px": 3283,
+          "wire_px": 2538,
+          "miss_px": 285,
+          "extra_px": 0,
+          "coverage": 0.913189,
+          "precision": 1.0
+        },
+        "own_mask": {
+          "ink_px": 3283,
+          "wire_px": 2538,
+          "miss_px": 285,
+          "extra_px": 0,
+          "coverage": 0.913189,
+          "precision": 1.0
+        },
+        "control": {
+          "row base": {
+            "covered": 275,
+            "length": 275,
+            "pass": true
+          },
+          "row end division": {
+            "covered": 89,
+            "length": 89,
+            "pass": true
+          },
+          "unit west edge below label": {
+            "covered": 37,
+            "length": 37,
+            "pass": true
+          }
+        }
+      }
+    }
+  }
+}

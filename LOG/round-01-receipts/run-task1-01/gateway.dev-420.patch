@@ -1,0 +1,69 @@
+--- /root/ple-work/gateway.py.consultant-original	2026-12-29 10:51:29.287015294 -0800
++++ gateway.py	2026-12-29 11:10:23.326045702 -0800
+@@ -13,6 +13,22 @@
+     pass
+ 
+ 
++def _debug(model, role, attempt, elapsed, status, usage, head):
++    """Dev-only call log. Off unless MODEL_DEBUG_LOG is set; never set for the official run."""
++    if not os.getenv("MODEL_DEBUG_LOG"):
++        return
++    import sys
++    line = json.dumps(dict(t=round(time.monotonic() - model.started, 1),
++                           left=round(model.cut - time.monotonic(), 1),
++                           calls=model.calls, used=model.used, role=role, attempt=attempt,
++                           sec=round(elapsed, 1), status=status, usage=usage, head=head),
++                      separators=(",", ":"), ensure_ascii=False)
++    print("CALL " + line, flush=True)
++
++
++MIN_STAGE_SEC = 420
++
++
+ class Model:
+     def __init__(self, session):
+         self.s = session
+@@ -28,7 +44,13 @@
+         self.key = os.environ["MODEL_API_KEY"]
+ 
+     def stage(self, fraction):
+-        self.cut = min(self.deadline, self.started + self.duration * fraction)
++        # Prometheus 2026-12-29: floor a stage at MIN_STAGE_SEC. The kit's smoke task runs 599 s and a
++        # reasoning model takes 20-60 s a call; proportional cuts starved intake at 60 s and the foundation at 245 s.
++        # In a six-hour task every proportional stage is far above the floor, so nothing changes there.
++        self.cut = min(
++            self.deadline,
++            self.started + max(self.duration * fraction, MIN_STAGE_SEC),
++        )
+ 
+     async def __call__(self, role, prompt, images=()):
+         content = [dict(type="text", text=prompt)]
+@@ -55,6 +77,7 @@
+             if left < 4 or self.calls >= 300 or self.used >= self.cap:
+                 raise Halt("budget")
+             self.calls += 1
++            t_call = time.monotonic()
+             try:
+                 async with asyncio.timeout(min(left, 480)):
+                     async with httpx.AsyncClient(
+@@ -85,8 +108,10 @@
+                 )
+                 result = d["choices"][0]
+                 if result.get("finish_reason") != "stop":
++                    _debug(self, role, attempt, time.monotonic() - t_call, "finish=" + str(result.get("finish_reason")), usage, "")
+                     raise ValueError("incomplete generation")
+                 body = result["message"]["content"].strip()
++                _debug(self, role, attempt, time.monotonic() - t_call, "ok", usage, body[:300])
+                 body = re.sub(r"^\x60\x60\x60(?:json)?\s*|\s*\x60\x60\x60$", "", body)
+                 obj = json.loads(
+                     body, parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x))
+@@ -102,7 +127,8 @@
+                 TypeError,
+                 IndexError,
+                 AttributeError,
+-            ):
++            ) as _e:
++                _debug(self, role, attempt, time.monotonic() - t_call, "error " + type(_e).__name__ + " " + str(_e)[:200], {}, "")
+                 if attempt == 2:
+                     raise Halt("model retries exhausted")
+                 await asyncio.sleep(

@@ -1,0 +1,46 @@
+{
+ "A-101/equipment-plan":{
+    "north wall, east segment":[195,0,349,0],
+    "west wall":[0,3,0,246],
+    "row F face":[27,48,264,48],
+    "row A bottom":[27,245,251,245],
+    "row F first divider":[33,50,33,63],
+    "row A first divider":[33,230,33,244],
+    "south wall":[3,275,351,275]},
+ "A-301/section":{
+    "ceiling slab upper edge":[6,5,356,5],
+    "soffit":[82,30,356,30],
+    "containment roof":[147,152,332,152],
+    "cabinet left edge":[145,159,145,311],
+    "cabinet right edge":[334,159,334,311],
+    "cabinet internal division":[240,160,240,310],
+    "access floor top":[6,314,356,314],
+    "structural slab top":[6,385,356,385],
+    "structural slab bottom":[6,412,356,412]},
+ "A-301/floor":{
+    "access panel":[18,8,111,8],
+    "pedestal":[16,14,16,78],
+    "slab base":[20,100,110,100]},
+ "A-601/sequence":{
+    "west block bottom":[10,51,141,51],
+    "heavy divider":[138,14,138,49],
+    "east block top":[291,12,358,12]},
+ "A-602/vertical-budget":{
+    "ceiling slab top":[13,7,166,7],
+    "ceiling slab soffit":[13,20,166,20],
+    "finished floor":[13,209,166,209],
+    "structural slab":[13,256,166,256]},
+ "E-101/clearance":{
+    "PDU upper edge":[8,9,64,9],
+    "PDU right edge":[66,11,66,70]},
+ "F-101/relocation":{
+    "cabinet edge":[1,49,108,49],
+    "column west":[125,66,125,95],
+    "column east":[156,66,156,95],
+    "column top":[127,65,154,65],
+    "column bottom":[127,96,154,96]},
+ "M-101/detail":{
+    "row base":[4,96,278,96],
+    "row end division":[22,5,22,93],
+    "unit west edge below label":[118,57,118,93]}
+}
